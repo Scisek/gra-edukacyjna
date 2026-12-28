@@ -11,6 +11,9 @@ import { cities, VOIVODESHIPS } from "../js/data/poland.js";
 import { MAP_BOX, project, regionAt } from "../js/data/poland-map.js";
 import { cityPool } from "../js/modules/poland.js";
 import { presentLevel } from "../js/audience.js";
+import { natureItems } from "../js/data/nature.js";
+import { natureCredits } from "../js/data/nature-credits.js";
+import { makeNatureQuestion, natureExamLevels, natureLevels, natureModules } from "../js/modules/nature.js";
 
 const errors = [];
 const fail = (message) => errors.push(message);
@@ -208,8 +211,64 @@ for (const name of ["Warszawa", "Kraków", "Szczecin", "Rzeszów"]) {
   if (regionAt(spot.x, spot.y) !== item.voi) fail(`${name} wypadło poza województwo`);
 }
 
+const natureIds = new Set();
+const natureNames = new Set();
+for (const item of natureItems) {
+  if (natureIds.has(item.id)) fail(`powtórzony gatunek ${item.id}`);
+  natureIds.add(item.id);
+  const nameKey = `${item.module}:${item.name}`;
+  if (natureNames.has(nameKey)) fail(`powtórzona nazwa ${nameKey}`);
+  natureNames.add(nameKey);
+  if (!item.fact || !item.where || !item.group || !item.photo) fail(`niepełna karta ${item.id}`);
+  if (![1, 2, 3, 4].includes(item.band)) fail(`zły band ${item.id}`);
+  try {
+    await access(item.photo);
+  } catch {
+    fail(`brak zdjęcia ${item.photo}`);
+  }
+}
+for (const moduleId of natureModules()) {
+  const count = natureItems.filter((item) => item.module === moduleId).length;
+  const min = moduleId === "zwierzeta" ? 100 : 30;
+  if (count < min) fail(`za mało w module ${moduleId}: ${count}`);
+  for (const band of [1, 2, 3, 4]) {
+    const bandCount = natureItems.filter((item) => item.module === moduleId && item.band === band).length;
+    if (bandCount < 6) fail(`za mało ${moduleId} na poziomie ${band}: ${bandCount}`);
+  }
+}
+if (natureCredits.length !== natureItems.length) fail(`kredyty ${natureCredits.length} != gatunki ${natureItems.length}`);
+for (const credit of natureCredits) {
+  if (!credit.author || !credit.license || !credit.source || !credit.change) fail(`niepełny kredyt ${credit.id}`);
+}
+for (const moduleId of [...natureModules(), "mix"]) {
+  const levels = moduleId === "mix" ? natureExamLevels() : natureLevels(moduleId);
+  for (const level of levels) {
+    const pool = natureItems.filter((item) => (moduleId === "mix" || item.module === moduleId) && level.where(item));
+    if (pool.length < Math.max(level.questions, level.options)) fail(`za mała pula ${moduleId} ${level.id}: ${pool.length}`);
+    const used = new Set();
+    const directions = new Set();
+    for (let index = 0; index < level.questions; index += 1) {
+      const question = makeNatureQuestion(moduleId, level, used);
+      checkQuestion(question, level);
+      directions.add(question.choiceStyle === "photo" ? "name" : "photo");
+      const answer = natureItems.find((item) => item.id === question.correctId);
+      if (!answer) fail(`brak odpowiedzi ${question.correctId}`);
+      for (const option of question.options) {
+        const other = natureItems.find((item) => item.id === option.id);
+        if (!other || other.module !== answer.module) fail(`dystraktor spoza modułu ${question.review}`);
+      }
+      if (question.choiceStyle === "photo" && question.options.some((option) => !option.image)) {
+        fail(`brak zdjęcia w opcji ${question.review}`);
+      }
+    }
+    if (directions.size < 2) fail(`jeden kierunek pytań w ${moduleId} ${level.id}`);
+  }
+}
+const adultNature = presentLevel({ audience: "dorosly" }, natureLevels("zwierzeta")[0], "przyroda");
+if (adultNature.options !== 3 || adultNature.band !== 1) fail("dorosły łatwy przyroda nie jest łagodny");
+
 if (errors.length) {
   console.error(errors.join("\n"));
   process.exit(1);
 }
-console.log(`OK kraje=${countries.length} słowa=${words.length} przedmioty=${subjects.length}`);
+console.log(`OK kraje=${countries.length} słowa=${words.length} przyroda=${natureItems.length} przedmioty=${subjects.length}`);

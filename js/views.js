@@ -35,6 +35,8 @@ import { artFor, collectionById, collectionMenu, rarityOf } from "./data/breeds.
 import { badgesOf, earnedBreeds, playerLevelOf, xpInto, xpToNext } from "./xp.js";
 import { topMisses } from "./review.js";
 import { countryById } from "./data/countries.js";
+import { natureById } from "./data/nature.js";
+import { natureCredits } from "./data/nature-credits.js";
 import { VOIVODESHIPS } from "./data/poland.js";
 import { MAP_BOX, project, REGIONS, unproject } from "./data/poland-map.js";
 import { areaText, peopleText } from "./geo-info.js";
@@ -118,7 +120,7 @@ function goBack() {
     return;
   }
   if (route.name === "levels") go("subject", { subjectId: route.subjectId });
-  else if (route.name === "subject" || route.name === "collection") go("home");
+  else if (route.name === "subject" || route.name === "collection" || route.name === "credits") go("home");
   else if (route.name === "theme") go("home");
   else if (route.name === "stats" || route.name === "create") go("profiles");
   else go("home");
@@ -388,6 +390,11 @@ function viewSubject() {
         el("span", { class: "tile__meta", text: `Otwarte podpoziomy: ${open} z ${module.levels.length}` }),
       ]);
     })),
+    subject.id === "przyroda" ? el("button", {
+      type: "button",
+      class: "btn btn-ghost btn-block",
+      onClick: () => go("credits"),
+    }, "Autorzy zdjęć") : null,
   ]);
 }
 
@@ -543,7 +550,7 @@ function figureBlock(figure, question, round) {
   if (!figure) return null;
   if (figure.type === "pl-map") return polandMap(figure, question, round);
   if (figure.type === "image") {
-    return el("div", { class: "flag-frame" }, [
+    return el("div", { class: figure.photo ? "flag-frame photo-frame" : "flag-frame" }, [
       el("img", { src: figure.src, alt: figure.alt || "" }),
     ]);
   }
@@ -581,6 +588,31 @@ function factCard(country) {
   ]);
 }
 
+function natureFactCard(item) {
+  const place = item.kind === "animal" ? "Gdzie żyje" : "Gdzie rośnie";
+  const groupLabel = item.kind === "animal" ? "Grupa" : "Rodzaj";
+  return el("section", { class: "fact-card" }, [
+    el("p", { class: "fact-card__title", text: item.name }),
+    factRow(groupLabel, item.group),
+    factRow(place, item.where),
+    el("p", { class: "fact-card__fact", text: `Ciekawostka: ${item.fact}` }),
+  ]);
+}
+
+function viewCredits() {
+  return screen([
+    back("Przyroda", () => go("subject", { subjectId: "przyroda" })),
+    el("h1", { text: "Autorzy zdjęć" }),
+    el("p", { class: "lede", text: "Zdjęcia zwierząt i roślin pochodzą z Wikimedia Commons. Każde zostało przeskalowane i zapisane jako WebP." }),
+    el("ul", { class: "credit-list" }, natureCredits.map((credit) => el("li", {}, [
+      el("strong", { text: credit.name }),
+      el("span", { text: `${credit.author} · ${credit.license}` }),
+      el("a", { href: credit.source, target: "_blank", rel: "noreferrer", text: "Źródło" }),
+      el("small", { text: credit.change }),
+    ]))),
+  ]);
+}
+
 function viewQuiz() {
   const round = app.round;
   const profile = activeProfile();
@@ -591,8 +623,10 @@ function viewQuiz() {
   const module = findModule(subject, round.moduleId);
   const hintLevel = round.hintLevels?.[round.index] || 0;
   const country = question.countryId ? countryById(question.countryId) : null;
+  const nature = question.natureId ? natureById(question.natureId) : null;
   const visibleOptions = question.options.filter((option) => !(question.hiddenIds || []).includes(option.id));
   const odd = visibleOptions.length % 2 === 1;
+  const photoChoices = question.choiceStyle === "photo";
   return screen([
     el("div", { class: "quiz-top" }, [
       el("p", { class: "kicker", text: `${module.title} · ${round.level.title}` }),
@@ -606,7 +640,7 @@ function viewQuiz() {
       ]),
     ]) : null,
     el("div", { class: "prompt-row" }, [
-      country ? el("button", {
+      country || nature ? el("button", {
         type: "button",
         class: "hint-mini",
         disabled: round.locked || hintLevel >= 2,
@@ -617,16 +651,27 @@ function viewQuiz() {
     ]),
     figureBlock(question.figure, question, round),
     country && hintLevel >= 1 ? el("p", { class: "hint-line", text: `Kontynent: ${country.continent}` }) : null,
-    question.figure?.tap ? null : el("div", { class: odd ? "choices is-odd" : "choices" }, visibleOptions.map((option) => {
+    nature && hintLevel >= 1 ? el("p", { class: "hint-line", text: question.hint }) : null,
+    question.figure?.tap ? null : el("div", {
+      class: `${photoChoices ? "choices photo-choices" : "choices"}${odd ? " is-odd" : ""}`,
+    }, visibleOptions.map((option, index) => {
       const correct = round.locked && option.id === question.correctId;
       const wrong = round.locked && round.picked === option.id && option.id !== question.correctId;
       return el("button", {
         type: "button",
-        class: `choice${correct ? " is-correct" : ""}${wrong ? " is-wrong" : ""}`,
+        class: `choice${photoChoices ? " choice-photo" : ""}${correct ? " is-correct" : ""}${wrong ? " is-wrong" : ""}`,
         "data-choice": option.id,
+        "aria-label": photoChoices
+          ? (round.locked ? option.label : `Zdjęcie ${index + 1}`)
+          : option.label,
         disabled: round.locked,
         onClick: () => pickAnswer(option.id),
-      }, [
+      }, photoChoices ? [
+        el("img", { src: option.image, alt: "" }),
+        round.locked ? el("span", { class: "choice-photo__name", text: option.label }) : null,
+        correct ? el("span", { class: "mark", "aria-hidden": "true", text: "✓" }) : null,
+        wrong ? el("span", { class: "mark", "aria-hidden": "true", text: "✕" }) : null,
+      ] : [
         el("span", { text: option.label }),
         correct ? el("span", { class: "mark", "aria-hidden": "true", text: "✓" }) : null,
         wrong ? el("span", { class: "mark", "aria-hidden": "true", text: "✕" }) : null,
@@ -646,6 +691,7 @@ function viewQuiz() {
       el("button", { type: "button", class: "btn btn-primary btn-block", onClick: nextQuestion }, round.index + 1 >= round.questions.length ? "Zobacz wynik" : "Dalej"),
     ]) : null,
     round.locked && country ? factCard(country) : null,
+    round.locked && nature ? natureFactCard(nature) : null,
   ], quizClass);
 }
 
@@ -920,6 +966,7 @@ export function renderApp() {
   else if (route === "collection") main = viewCollection();
   else if (route === "theme") main = viewTheme();
   else if (route === "stats") main = viewStats();
+  else if (route === "credits") main = viewCredits();
   const shell = el("div", { class: "shell" }, [header(), main]);
   const dialog = modal();
   if (dialog) shell.append(dialog);

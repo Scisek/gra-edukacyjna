@@ -237,7 +237,7 @@ export function pickMapPoint(lat, lon) {
 export function useHint() {
   const round = app.round;
   const question = currentQuestion();
-  if (!round || !question || round.locked || !question.countryId) return;
+  if (!round || !question || round.locked || !(question.countryId || question.natureId)) return;
   const level = round.hintLevels[round.index] || 0;
   if (level >= 2) return;
   round.hintLevels[round.index] = level + 1;

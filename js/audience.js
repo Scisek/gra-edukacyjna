@@ -90,5 +90,53 @@ export function presentLevel(profile, level, subjectId) {
   if (subjectId === "polski") {
     return { ...level, adult: true, options: 4, detail: "Trudne słowa, kilka pułapek" };
   }
+  if (subjectId === "przyroda") {
+    const tier = level.tier || 1;
+    if (tier <= 1) {
+      return {
+        ...level,
+        adult: true,
+        band: 1,
+        options: 3,
+        preferLike: false,
+        where: (item) => item.band === 1,
+        detail: "Znane gatunki · 3 odpowiedzi",
+        seconds: 0,
+      };
+    }
+    if (tier === 2) {
+      return {
+        ...level,
+        adult: true,
+        band: 2,
+        options: 4,
+        where: (item) => item.band === 2,
+        detail: "Gatunki średnio znane · 4 odpowiedzi",
+        seconds: 0,
+      };
+    }
+    if (tier === 3) {
+      return {
+        ...level,
+        adult: true,
+        band: 3,
+        options: 4,
+        preferLike: true,
+        where: (item) => item.band >= 3,
+        detail: "Rzadsze gatunki i podobne odpowiedzi",
+        seconds: 0,
+      };
+    }
+    return {
+      ...level,
+      adult: true,
+      band: 4,
+      options: 4,
+      preferLike: true,
+      where: () => true,
+      detail: "Cała przyroda na czas",
+      seconds: level.seconds || 20,
+    };
+  }
   return { ...level, adult: true, options: 4 };
 }

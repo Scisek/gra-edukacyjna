@@ -53,6 +53,17 @@ Gra nie odtwarza żadnych dźwięków.
 
 Przy stolicach, o które łatwo się pomylić (Ankara, Ottawa, Canberra, Brasília, Wellington, Pretoria, Dodoma, Abudża, Astana, Berno, Amsterdam, Rabat i kilka innych), po odpowiedzi pojawia się krótka notatka.
 
+### Przyroda
+
+**Przyroda** to rozpoznawanie ze zdjęć. Moduły nauki: **Zwierzęta**, **Drzewa**, **Kwiaty**, **Warzywa** i **Owoce**. **Mix** jest egzaminem i miesza wszystkie te grupy.
+
+W każdej rundzie pytania idą w dwie strony: zdjęcie i wybór nazwy albo nazwa i wybór zdjęcia. Błędne odpowiedzi pochodzą z tego samego modułu. Po odpowiedzi jest krótka karta z grupą, miejscem i ciekawostką. Autorzy zdjęć są na ekranie przedmiotu, pod przyciskiem **Autorzy zdjęć**.
+
+- **Łatwy** — znane gatunki, 3 odpowiedzi
+- **Średni** — szersza pula, 4 odpowiedzi
+- **Trudny** — rzadsze gatunki, 4 odpowiedzi
+- **Mistrz** — podobne odpowiedzi obok siebie i limit czasu
+
 ### Język polski
 
 Moduł **Ortografia**:
