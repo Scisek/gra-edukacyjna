@@ -1,5 +1,5 @@
 /* Skarby wiedzy. Nowa wersja zmienia VERSION, żeby stary schowek zszedł z drogi. */
-const VERSION = "skarb-v7";
+const VERSION = "skarb-v10";
 const SHELL_CACHE = `${VERSION}-shell`;
 const PHOTO_CACHE = `${VERSION}-photos`;
 
@@ -32,7 +32,10 @@ const SHELL = [
   "./js/data/spelling.js",
   "./js/data/spelling-hard.js",
   "./js/data/spelling-more.js",
+  "./js/data/nature.js",
+  "./js/data/nature-credits.js",
   "./js/modules/geography.js",
+  "./js/modules/nature.js",
   "./js/modules/math.js",
   "./js/modules/poland.js",
   "./js/modules/spelling.js",

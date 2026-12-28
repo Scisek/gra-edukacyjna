@@ -10,6 +10,7 @@ import { makeCapitalQuestion, makeCountryQuestion, makeFlagQuestion, makeGeoMixQ
 import { makeSpellingMixQuestion, makeSpellingQuestion, spellingExamLevels, spellingLevels } from "./modules/spelling.js";
 import { makeAddSubQuestion, makeMathMixQuestion, makeMathQuestion, mathExamLevels, mathLevels } from "./modules/math.js";
 import { makePolandCapitalQuestion, makePolandCityQuestion, makePolandMixQuestion, makePolandVoiQuestion, polandCapitalLevels, polandCityLevels, polandExamLevels, polandVoiLevels } from "./modules/poland.js";
+import { makeNatureQuestion, natureExamLevels, natureLevels } from "./modules/nature.js";
 
 function mathModule(id, title, blurb) {
   return {
@@ -179,9 +180,65 @@ export const subjects = [
   {
     id: "przyroda",
     title: "Przyroda",
-    blurb: "Zwierzęta i rośliny",
+    blurb: "Zwierzęta, drzewa, kwiaty, warzywa i owoce",
     art: "assets/art/przedmiot-przyroda.svg",
-    status: "soon",
+    status: "ready",
+    modules: [
+      {
+        id: "zwierzeta",
+        title: "Zwierzęta",
+        blurb: "Rozpoznaj zwierzę na zdjęciu albo wskaż zdjęcie",
+        status: "ready",
+        role: "nauka",
+        levels: natureLevels("zwierzeta"),
+        makeQuestion: (level, used, memory) => makeNatureQuestion("zwierzeta", level, used, memory),
+      },
+      {
+        id: "drzewa",
+        title: "Drzewa",
+        blurb: "Drzewa i krzewy ze zdjęcia albo z nazwy",
+        status: "ready",
+        role: "nauka",
+        levels: natureLevels("drzewa"),
+        makeQuestion: (level, used, memory) => makeNatureQuestion("drzewa", level, used, memory),
+      },
+      {
+        id: "kwiaty",
+        title: "Kwiaty",
+        blurb: "Rozpoznaj kwiat na zdjęciu albo wskaż zdjęcie",
+        status: "ready",
+        role: "nauka",
+        levels: natureLevels("kwiaty"),
+        makeQuestion: (level, used, memory) => makeNatureQuestion("kwiaty", level, used, memory),
+      },
+      {
+        id: "warzywa",
+        title: "Warzywa",
+        blurb: "Warzywa i rośliny uprawne",
+        status: "ready",
+        role: "nauka",
+        levels: natureLevels("warzywa"),
+        makeQuestion: (level, used, memory) => makeNatureQuestion("warzywa", level, used, memory),
+      },
+      {
+        id: "owoce",
+        title: "Owoce",
+        blurb: "Rozpoznaj owoc na zdjęciu albo wskaż zdjęcie",
+        status: "ready",
+        role: "nauka",
+        levels: natureLevels("owoce"),
+        makeQuestion: (level, used, memory) => makeNatureQuestion("owoce", level, used, memory),
+      },
+      {
+        id: "mix",
+        title: "Mix",
+        blurb: "Egzamin: zwierzęta, drzewa, kwiaty, warzywa i owoce",
+        status: "ready",
+        role: "egzamin",
+        levels: natureExamLevels(),
+        makeQuestion: (level, used, memory) => makeNatureQuestion("mix", level, used, memory),
+      },
+    ],
   },
   {
     id: "historia",

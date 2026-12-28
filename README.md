@@ -53,6 +53,22 @@ Gra nie odtwarza żadnych dźwięków.
 
 Przy stolicach, o które łatwo się pomylić (Ankara, Ottawa, Canberra, Brasília, Wellington, Pretoria, Dodoma, Abudża, Astana, Berno, Amsterdam, Rabat i kilka innych), po odpowiedzi pojawia się krótka notatka.
 
+### Przyroda
+
+**Przyroda** to rozpoznawanie ze zdjęć. Moduły nauki: **Zwierzęta**, **Drzewa**, **Kwiaty**, **Warzywa** i **Owoce**. **Mix** jest egzaminem i miesza wszystkie te grupy.
+
+W każdej rundzie pytania idą w dwie strony: zdjęcie i wybór nazwy albo nazwa i wybór zdjęcia. Błędne odpowiedzi pochodzą z tego samego modułu, a przy rasach i odmianach najpierw z tej samej grupy. Po odpowiedzi jest krótka karta z grupą, miejscem i ciekawostką. Autorzy zdjęć są na ekranie przedmiotu, pod przyciskiem **Autorzy zdjęć**.
+
+Trudność rośnie pasami. Każdy moduł ma cztery pasy, a poziom ma cztery podpoziomy.
+- **Łatwy (1.1–1.4)** — wyraźne rasy i gatunki, które siedmiolatek może rozróżnić ze zdjęcia, na przykład labrador, koń arabski albo jabłko Granny Smith. Nie ma tu najbardziej oczywistych nazw w rodzaju „pies” czy „banan”. Podpoziomy 1.1 i 1.2 biorą po połowie łatwego pasa, 1.3 i 1.4 powtarzają cały łatwy pas. Trzy odpowiedzi.
+- **Średni (2.1–2.4)** — kolejne odmiany i pospolite gatunki. 2.1 i 2.2 wprowadzają nowe pozycje z pasa 2, 2.3 i 2.4 mieszają pasy 1–2. Cztery odpowiedzi.
+- **Trudny (3.1–3.4)** — rzadsze gatunki i mniej oczywiste odmiany. 3.1 i 3.2 biorą pas 3, 3.3 i 3.4 pasy 1–3. Od 3.4 błędne odpowiedzi częściej pochodzą z podobnej grupy.
+- **Mistrz (4.1–4.4)** — najrzadsze pozycje, potem cała pula. 4.2 i 4.4 stawiają obok siebie podobne odpowiedzi, a 4.4 ma limit 20 sekund.
+
+Egzamin Mix idzie tymi samymi pasami, ale pytania pochodzą ze wszystkich modułów.
+
+Znane rzeczy są wcześniej. Pas 1 to podwórko i kuchnia: labrador, kot brytyjski, koń arabski, krowa holsztyńska, kura leghorn, świnia wielka biała, dąb, róża, marchew pomarańczowa, jabłko Szampion, banan Cavendish, truskawka. Pas 2 dokłada kolejne odmiany i pospolite gatunki: koń huculski, krowa highland, lew, jarzębina, aksamitka, brokuł, brzoskwinia, czereśnia, jabłko Red Delicious. Pas 3 schodzi do rzadszych, na przykład sfinks, kura jedwabista, hipopotam, cyprys, lotos i kiwi. Pas 4 zostawia najrzadsze: okapi, morwa, piwonia, pasternak, aronia.
+
 ### Język polski
 
 Moduł **Ortografia**:

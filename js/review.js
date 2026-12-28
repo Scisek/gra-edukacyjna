@@ -1,4 +1,5 @@
 import { countryById } from "./data/countries.js";
+import { natureById } from "./data/nature.js";
 import { wordById } from "./data/spelling.js";
 
 const MATH_NAMES = {
@@ -17,6 +18,11 @@ export function describeMiss(key) {
       detail: country.capital,
       image: `assets/flags/${country.code}.svg`,
     };
+  }
+  if (key.startsWith("nature:")) {
+    const item = natureById(key.slice(7));
+    if (!item) return null;
+    return { title: item.name, detail: item.where, image: item.photo };
   }
   if (key.startsWith("spell:")) {
     const word = wordById(key.slice(6));
