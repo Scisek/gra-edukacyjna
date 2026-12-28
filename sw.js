@@ -1,5 +1,5 @@
 /* Skarby wiedzy. Nowa wersja zmienia VERSION, żeby stary schowek zszedł z drogi. */
-const VERSION = "skarb-v8";
+const VERSION = "skarb-v10";
 const SHELL_CACHE = `${VERSION}-shell`;
 const PHOTO_CACHE = `${VERSION}-photos`;
 

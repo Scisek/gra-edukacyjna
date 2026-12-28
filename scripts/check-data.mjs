@@ -213,12 +213,14 @@ for (const name of ["Warszawa", "Kraków", "Szczecin", "Rzeszów"]) {
 
 const natureIds = new Set();
 const natureNames = new Set();
+const trivialNames = new Set(["pies", "kot", "koń", "krowa", "jabłko", "banan", "świnia", "kura", "owca", "koza"]);
 for (const item of natureItems) {
   if (natureIds.has(item.id)) fail(`powtórzony gatunek ${item.id}`);
   natureIds.add(item.id);
   const nameKey = `${item.module}:${item.name}`;
   if (natureNames.has(nameKey)) fail(`powtórzona nazwa ${nameKey}`);
   natureNames.add(nameKey);
+  if (trivialNames.has(item.name)) fail(`zbyt oczywista nazwa ${item.name}`);
   if (!item.fact || !item.where || !item.group || !item.photo) fail(`niepełna karta ${item.id}`);
   if (![1, 2, 3, 4].includes(item.band)) fail(`zły band ${item.id}`);
   try {
@@ -226,6 +228,9 @@ for (const item of natureItems) {
   } catch {
     fail(`brak zdjęcia ${item.photo}`);
   }
+}
+for (const needed of ["labrador", "kon-arabski", "kon-huculski", "krowa-holsztynska", "jablko-granny", "banan-cavendish"]) {
+  if (!natureIds.has(needed)) fail(`brak rasy albo odmiany ${needed}`);
 }
 for (const moduleId of natureModules()) {
   const count = natureItems.filter((item) => item.module === moduleId).length;

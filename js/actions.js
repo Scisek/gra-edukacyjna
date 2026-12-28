@@ -72,6 +72,7 @@ export function go(name, extra = {}) {
   app.route = { name, ...extra };
   app.modal = null;
   render();
+  window.scrollTo(0, 0);
   if (name === "quiz") armTimer();
 }
 

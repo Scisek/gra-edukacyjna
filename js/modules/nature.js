@@ -32,12 +32,12 @@ function chooseAnswer(source, used, level, memory) {
 
 function distractors(source, answer, count, preferLike) {
   const others = source.filter((item) => item.id !== answer.id && item.module === answer.module);
-  const preferred = preferLike && answer.like
+  const sameLike = answer.like
     ? shuffle(others.filter((item) => item.like === answer.like))
     : [];
-  const sameBand = shuffle(others.filter((item) => item.band === answer.band && !preferred.includes(item)));
-  const rest = shuffle(others.filter((item) => !preferred.includes(item) && !sameBand.includes(item)));
-  return preferred.concat(sameBand, rest).slice(0, count);
+  const sameBand = shuffle(others.filter((item) => item.band === answer.band && !sameLike.includes(item)));
+  const rest = shuffle(others.filter((item) => !sameLike.includes(item) && !sameBand.includes(item)));
+  return sameLike.concat(sameBand, rest).slice(0, count);
 }
 
 function promptFor(item, direction) {
@@ -113,8 +113,9 @@ function step(tier, index, group, detail, where, extra = {}) {
 function sliceBand(moduleId, bandNo, part, parts) {
   const ids = natureItems
     .filter((item) => (moduleId === "mix" || item.module === moduleId) && item.band === bandNo)
-    .map((item) => item.id)
-    .sort();
+    .slice()
+    .sort((a, b) => `${a.like}:${a.name}`.localeCompare(`${b.like}:${b.name}`, "pl"))
+    .map((item) => item.id);
   const size = Math.max(1, Math.ceil(ids.length / parts));
   const slice = ids.slice((part - 1) * size, part * size);
   const group = new Set(slice.length >= 5 ? slice : ids);
@@ -134,11 +135,11 @@ export function natureLevels(moduleId) {
     owoce: "owoce",
   }[moduleId];
   return [
-    step(1, 1, "Łatwy", `Najbardziej znane ${label} · 5 pytań`, sliceBand(moduleId, 1, 1, 2)),
-    step(1, 2, "Łatwy", `Kolejne znane ${label} · 5 pytań`, sliceBand(moduleId, 1, 2, 2)),
-    step(1, 3, "Łatwy", `Powtórka znanych · 5 pytań`, band(1)),
-    step(1, 4, "Łatwy", `Znane, zdjęcie albo nazwa · 5 pytań`, band(1)),
-    step(2, 1, "Średni", `Nowe ${label} · 5 pytań`, sliceBand(moduleId, 2, 1, 2), { options: 4 }),
+    step(1, 1, "Łatwy", `Wyraźne rasy i gatunki · 5 pytań`, sliceBand(moduleId, 1, 1, 2)),
+    step(1, 2, "Łatwy", `Kolejne wyraźne ${label} · 5 pytań`, sliceBand(moduleId, 1, 2, 2)),
+    step(1, 3, "Łatwy", `Powtórka łatwego pasa · 5 pytań`, band(1)),
+    step(1, 4, "Łatwy", `Łatwe, zdjęcie albo nazwa · 5 pytań`, band(1)),
+    step(2, 1, "Średni", `Nowe odmiany i gatunki · 5 pytań`, sliceBand(moduleId, 2, 1, 2), { options: 4 }),
     step(2, 2, "Średni", `Kolejne średnie · 5 pytań`, sliceBand(moduleId, 2, 2, 2), { options: 4 }),
     step(2, 3, "Średni", `Powtórka do średniego · 5 pytań`, upTo(2), { options: 4 }),
     step(2, 4, "Średni", `Średnie, zdjęcie albo nazwa · 5 pytań`, upTo(2), { options: 4 }),
@@ -162,7 +163,7 @@ export function natureExamLevels() {
     ...extra,
   });
   return [
-    exam(1, 1, "Egzamin: znane zwierzęta i rośliny", only(1)),
+    exam(1, 1, "Egzamin: wyraźne rasy i gatunki", only(1)),
     exam(1, 2, "Egzamin: mieszanka łatwych", upTo(1)),
     exam(1, 3, "Egzamin: powtórka łatwych", upTo(1)),
     exam(2, 1, "Egzamin: nowe gatunki", only(2), { options: 4 }),

@@ -1,18 +1,6 @@
 /* Gatunki do Przyrody. Zdjęcia: assets/nature/, autorzy w nature-credits.js. */
 export const natureItems = [
   {
-    "id": "bez-czarny",
-    "kind": "plant",
-    "module": "drzewa",
-    "name": "bez czarny",
-    "band": 1,
-    "group": "krzew",
-    "like": "lisciaste",
-    "where": "zarośla, przydroża i ogrody",
-    "fact": "Bez czarny ma białe kwiatostany i ciemne owoce.",
-    "photo": "assets/nature/bez-czarny.webp"
-  },
-  {
     "id": "brzoza",
     "kind": "plant",
     "module": "drzewa",
@@ -23,18 +11,6 @@ export const natureItems = [
     "where": "lasy, pola i miasta",
     "fact": "Brzoza ma białą korę z ciemnymi pęknięciami.",
     "photo": "assets/nature/brzoza.webp"
-  },
-  {
-    "id": "buk",
-    "kind": "plant",
-    "module": "drzewa",
-    "name": "buk",
-    "band": 1,
-    "group": "drzewo",
-    "like": "lisciaste",
-    "where": "lasy",
-    "fact": "Buk ma gładką, szarą korę i trójgraniaste orzeszki, czyli bukiew.",
-    "photo": "assets/nature/buk.webp"
   },
   {
     "id": "dab",
@@ -49,30 +25,6 @@ export const natureItems = [
     "photo": "assets/nature/dab.webp"
   },
   {
-    "id": "jesion",
-    "kind": "plant",
-    "module": "drzewa",
-    "name": "jesion",
-    "band": 1,
-    "group": "drzewo",
-    "like": "lisciaste",
-    "where": "lasy i aleje",
-    "fact": "Jesion ma liście złożone z kilku listków i skrzydlate owoce.",
-    "photo": "assets/nature/jesion.webp"
-  },
-  {
-    "id": "jodla",
-    "kind": "plant",
-    "module": "drzewa",
-    "name": "jodła",
-    "band": 1,
-    "group": "drzewo",
-    "like": "iglaste",
-    "where": "lasy górskie",
-    "fact": "Jodła ma płaskie igły, a jej szyszki stoją na gałęziach do góry.",
-    "photo": "assets/nature/jodla.webp"
-  },
-  {
     "id": "kasztanowiec",
     "kind": "plant",
     "module": "drzewa",
@@ -83,30 +35,6 @@ export const natureItems = [
     "where": "parki i aleje",
     "fact": "Kasztanowiec ma duże liście i kolczaste owoce z błyszczącymi kasztanami.",
     "photo": "assets/nature/kasztanowiec.webp"
-  },
-  {
-    "id": "klon",
-    "kind": "plant",
-    "module": "drzewa",
-    "name": "klon",
-    "band": 1,
-    "group": "drzewo",
-    "like": "lisciaste",
-    "where": "lasy, parki i aleje",
-    "fact": "Klon ma liście z ostrymi klapami, a jesienią często żółkną lub czerwienieją.",
-    "photo": "assets/nature/klon.webp"
-  },
-  {
-    "id": "leszczyna",
-    "kind": "plant",
-    "module": "drzewa",
-    "name": "leszczyna",
-    "band": 1,
-    "group": "krzew",
-    "like": "lisciaste",
-    "where": "lasy, zarośla i ogrody",
-    "fact": "Leszczyna kwitnie bardzo wcześnie, a jesienią daje orzechy laskowe.",
-    "photo": "assets/nature/leszczyna.webp"
   },
   {
     "id": "lipa",
@@ -145,76 +73,88 @@ export const natureItems = [
     "photo": "assets/nature/swierk.webp"
   },
   {
-    "id": "bambus",
+    "id": "bez-czarny",
     "kind": "plant",
     "module": "drzewa",
-    "name": "bambus",
+    "name": "bez czarny",
     "band": 2,
-    "group": "drzewo",
-    "like": "trawy",
-    "where": "ciepłe kraje Azji",
-    "fact": "Bambus jest trawą, choć może być wysoki jak drzewo i bardzo szybko rośnie.",
-    "photo": "assets/nature/bambus.webp"
+    "group": "krzew",
+    "like": "lisciaste",
+    "where": "zarośla, przydroża i ogrody",
+    "fact": "Bez czarny ma białe kwiatostany i ciemne owoce.",
+    "photo": "assets/nature/bez-czarny.webp"
   },
   {
-    "id": "baobab",
+    "id": "buk",
     "kind": "plant",
     "module": "drzewa",
-    "name": "baobab",
+    "name": "buk",
     "band": 2,
     "group": "drzewo",
     "like": "lisciaste",
-    "where": "sawanny Afryki",
-    "fact": "Baobab ma bardzo gruby pień, w którym gromadzi wodę.",
-    "photo": "assets/nature/baobab.webp"
+    "where": "lasy",
+    "fact": "Buk ma gładką, szarą korę i trójgraniaste orzeszki, czyli bukiew.",
+    "photo": "assets/nature/buk.webp"
   },
   {
-    "id": "bawelna",
+    "id": "jarzebina",
     "kind": "plant",
     "module": "drzewa",
-    "name": "bawełna",
+    "name": "jarzębina",
     "band": 2,
-    "group": "krzew",
-    "like": "bawelna",
-    "where": "ciepłe pola",
-    "fact": "Z puchu torebek bawełny przędzie się nici na tkaniny.",
-    "photo": "assets/nature/bawelna.webp"
+    "group": "drzewo",
+    "like": "lisciaste",
+    "where": "lasy, parki i przydroża",
+    "fact": "Jarzębina ma czerwone owoce zebrane w baldachy.",
+    "photo": "assets/nature/jarzebina.webp"
   },
   {
-    "id": "cyprys",
+    "id": "jesion",
     "kind": "plant",
     "module": "drzewa",
-    "name": "cyprys",
+    "name": "jesion",
+    "band": 2,
+    "group": "drzewo",
+    "like": "lisciaste",
+    "where": "lasy i aleje",
+    "fact": "Jesion ma liście złożone z kilku listków i skrzydlate owoce.",
+    "photo": "assets/nature/jesion.webp"
+  },
+  {
+    "id": "jodla",
+    "kind": "plant",
+    "module": "drzewa",
+    "name": "jodła",
     "band": 2,
     "group": "drzewo",
     "like": "iglaste",
-    "where": "kraje śródziemnomorskie",
-    "fact": "Cyprys ma wąską, kolumnową koronę i drobne łuskowate igły.",
-    "photo": "assets/nature/cyprys.webp"
+    "where": "lasy górskie",
+    "fact": "Jodła ma płaskie igły, a jej szyszki stoją na gałęziach do góry.",
+    "photo": "assets/nature/jodla.webp"
   },
   {
-    "id": "glog",
+    "id": "klon",
     "kind": "plant",
     "module": "drzewa",
-    "name": "głóg",
+    "name": "klon",
+    "band": 2,
+    "group": "drzewo",
+    "like": "lisciaste",
+    "where": "lasy, parki i aleje",
+    "fact": "Klon ma liście z ostrymi klapami, a jesienią często żółkną lub czerwienieją.",
+    "photo": "assets/nature/klon.webp"
+  },
+  {
+    "id": "leszczyna",
+    "kind": "plant",
+    "module": "drzewa",
+    "name": "leszczyna",
     "band": 2,
     "group": "krzew",
     "like": "lisciaste",
-    "where": "zarośla, miedze i parki",
-    "fact": "Głóg ma ciernie, białe kwiaty i czerwone owoce.",
-    "photo": "assets/nature/glog.webp"
-  },
-  {
-    "id": "herbata",
-    "kind": "plant",
-    "module": "drzewa",
-    "name": "herbata",
-    "band": 2,
-    "group": "krzew",
-    "like": "herbaty",
-    "where": "plantacje w Azji",
-    "fact": "Herbatę robi się z liści krzewu Camellia sinensis.",
-    "photo": "assets/nature/herbata.webp"
+    "where": "lasy, zarośla i ogrody",
+    "fact": "Leszczyna kwitnie bardzo wcześnie, a jesienią daje orzechy laskowe.",
+    "photo": "assets/nature/leszczyna.webp"
   },
   {
     "id": "modrzew",
@@ -277,16 +217,76 @@ export const natureItems = [
     "photo": "assets/nature/wierzba.webp"
   },
   {
-    "id": "cedr",
+    "id": "bambus",
     "kind": "plant",
     "module": "drzewa",
-    "name": "cedr",
+    "name": "bambus",
+    "band": 3,
+    "group": "drzewo",
+    "like": "trawy",
+    "where": "ciepłe kraje Azji",
+    "fact": "Bambus jest trawą, choć może być wysoki jak drzewo i bardzo szybko rośnie.",
+    "photo": "assets/nature/bambus.webp"
+  },
+  {
+    "id": "baobab",
+    "kind": "plant",
+    "module": "drzewa",
+    "name": "baobab",
+    "band": 3,
+    "group": "drzewo",
+    "like": "lisciaste",
+    "where": "sawanny Afryki",
+    "fact": "Baobab ma bardzo gruby pień, w którym gromadzi wodę.",
+    "photo": "assets/nature/baobab.webp"
+  },
+  {
+    "id": "bawelna",
+    "kind": "plant",
+    "module": "drzewa",
+    "name": "bawełna",
+    "band": 3,
+    "group": "krzew",
+    "like": "bawelna",
+    "where": "ciepłe pola",
+    "fact": "Z puchu torebek bawełny przędzie się nici na tkaniny.",
+    "photo": "assets/nature/bawelna.webp"
+  },
+  {
+    "id": "cyprys",
+    "kind": "plant",
+    "module": "drzewa",
+    "name": "cyprys",
     "band": 3,
     "group": "drzewo",
     "like": "iglaste",
-    "where": "góry Libanu i parki",
-    "fact": "Cedr ma igły zebrane w pęczki i duże, stojące szyszki.",
-    "photo": "assets/nature/cedr.webp"
+    "where": "kraje śródziemnomorskie",
+    "fact": "Cyprys ma wąską, kolumnową koronę i drobne łuskowate igły.",
+    "photo": "assets/nature/cyprys.webp"
+  },
+  {
+    "id": "glog",
+    "kind": "plant",
+    "module": "drzewa",
+    "name": "głóg",
+    "band": 3,
+    "group": "krzew",
+    "like": "lisciaste",
+    "where": "zarośla, miedze i parki",
+    "fact": "Głóg ma ciernie, białe kwiaty i czerwone owoce.",
+    "photo": "assets/nature/glog.webp"
+  },
+  {
+    "id": "herbata",
+    "kind": "plant",
+    "module": "drzewa",
+    "name": "herbata",
+    "band": 3,
+    "group": "krzew",
+    "like": "herbaty",
+    "where": "plantacje w Azji",
+    "fact": "Herbatę robi się z liści krzewu Camellia sinensis.",
+    "photo": "assets/nature/herbata.webp"
   },
   {
     "id": "jawor",
@@ -361,16 +361,28 @@ export const natureItems = [
     "photo": "assets/nature/osika.webp"
   },
   {
-    "id": "palma",
+    "id": "palma-daktylowa",
     "kind": "plant",
     "module": "drzewa",
-    "name": "palma",
+    "name": "palma daktylowa",
+    "band": 3,
+    "group": "drzewo",
+    "like": "palmy",
+    "where": "suche, ciepłe kraje",
+    "fact": "Palma daktylowa ma pierzaste liście i rodzi daktyle.",
+    "photo": "assets/nature/palma-daktylowa.webp"
+  },
+  {
+    "id": "palma-kokosowa",
+    "kind": "plant",
+    "module": "drzewa",
+    "name": "palma kokosowa",
     "band": 3,
     "group": "drzewo",
     "like": "palmy",
     "where": "ciepłe wybrzeża",
-    "fact": "Palma kokosowa ma długie liście i rodzi orzechy kokosowe.",
-    "photo": "assets/nature/palma.webp"
+    "fact": "Palma kokosowa ma pierzaste liście i rodzi kokosy.",
+    "photo": "assets/nature/palma-kokosowa.webp"
   },
   {
     "id": "platan",
@@ -421,6 +433,18 @@ export const natureItems = [
     "photo": "assets/nature/wiaz.webp"
   },
   {
+    "id": "cedr",
+    "kind": "plant",
+    "module": "drzewa",
+    "name": "cedr",
+    "band": 4,
+    "group": "drzewo",
+    "like": "iglaste",
+    "where": "góry Libanu i parki",
+    "fact": "Cedr ma igły zebrane w pęczki i duże, stojące szyszki.",
+    "photo": "assets/nature/cedr.webp"
+  },
+  {
     "id": "cis",
     "kind": "plant",
     "module": "drzewa",
@@ -467,18 +491,6 @@ export const natureItems = [
     "where": "lasy",
     "fact": "Grab ma karbowane liście i bardzo twarde drewno.",
     "photo": "assets/nature/grab.webp"
-  },
-  {
-    "id": "jarzebina",
-    "kind": "plant",
-    "module": "drzewa",
-    "name": "jarzębina",
-    "band": 4,
-    "group": "drzewo",
-    "like": "lisciaste",
-    "where": "lasy, parki i przydroża",
-    "fact": "Jarzębina ma czerwone owoce zebrane w baldachy.",
-    "photo": "assets/nature/jarzebina.webp"
   },
   {
     "id": "jalowiec",
@@ -553,18 +565,6 @@ export const natureItems = [
     "photo": "assets/nature/wrzos.webp"
   },
   {
-    "id": "bez",
-    "kind": "plant",
-    "module": "kwiaty",
-    "name": "bez lilak",
-    "band": 1,
-    "group": "kwiat",
-    "like": "bzy",
-    "where": "ogrody i parki",
-    "fact": "Bez lilak kwitnie w maju fioletowymi albo białymi wiechami.",
-    "photo": "assets/nature/bez.webp"
-  },
-  {
     "id": "bratki",
     "kind": "plant",
     "module": "kwiaty",
@@ -575,30 +575,6 @@ export const natureItems = [
     "where": "ogrody i łąki",
     "fact": "Bratek ma kwiat, który często zestawia kilka kolorów naraz.",
     "photo": "assets/nature/bratki.webp"
-  },
-  {
-    "id": "chaber",
-    "kind": "plant",
-    "module": "kwiaty",
-    "name": "chaber",
-    "band": 1,
-    "group": "kwiat",
-    "like": "zlozone",
-    "where": "pola zboża i łąki",
-    "fact": "Chaber bławatek ma intensywnie niebieskie kwiaty.",
-    "photo": "assets/nature/chaber.webp"
-  },
-  {
-    "id": "chryzantema",
-    "kind": "plant",
-    "module": "kwiaty",
-    "name": "chryzantema",
-    "band": 1,
-    "group": "kwiat",
-    "like": "zlozone",
-    "where": "ogrody, kwitnie jesienią",
-    "fact": "Chryzantema kwitnie późno i ma wiele wąskich płatków.",
-    "photo": "assets/nature/chryzantema.webp"
   },
   {
     "id": "koniczyna",
@@ -673,6 +649,54 @@ export const natureItems = [
     "photo": "assets/nature/tulipan.webp"
   },
   {
+    "id": "aksamitka",
+    "kind": "plant",
+    "module": "kwiaty",
+    "name": "aksamitka",
+    "band": 2,
+    "group": "kwiat",
+    "like": "zlozone",
+    "where": "ogrody",
+    "fact": "Aksamitka ma mocny zapach i często sadzi się ją na rabatach.",
+    "photo": "assets/nature/aksamitka.webp"
+  },
+  {
+    "id": "bez",
+    "kind": "plant",
+    "module": "kwiaty",
+    "name": "bez lilak",
+    "band": 2,
+    "group": "kwiat",
+    "like": "bzy",
+    "where": "ogrody i parki",
+    "fact": "Bez lilak kwitnie w maju fioletowymi albo białymi wiechami.",
+    "photo": "assets/nature/bez.webp"
+  },
+  {
+    "id": "chaber",
+    "kind": "plant",
+    "module": "kwiaty",
+    "name": "chaber",
+    "band": 2,
+    "group": "kwiat",
+    "like": "zlozone",
+    "where": "pola zboża i łąki",
+    "fact": "Chaber bławatek ma intensywnie niebieskie kwiaty.",
+    "photo": "assets/nature/chaber.webp"
+  },
+  {
+    "id": "chryzantema",
+    "kind": "plant",
+    "module": "kwiaty",
+    "name": "chryzantema",
+    "band": 2,
+    "group": "kwiat",
+    "like": "zlozone",
+    "where": "ogrody, kwitnie jesienią",
+    "fact": "Chryzantema kwitnie późno i ma wiele wąskich płatków.",
+    "photo": "assets/nature/chryzantema.webp"
+  },
+  {
     "id": "fiolek",
     "kind": "plant",
     "module": "kwiaty",
@@ -731,6 +755,18 @@ export const natureItems = [
     "where": "ogrody",
     "fact": "Hortensja ma duże, kuliste kwiatostany, różowe albo niebieskie.",
     "photo": "assets/nature/hortensja.webp"
+  },
+  {
+    "id": "krokus",
+    "kind": "plant",
+    "module": "kwiaty",
+    "name": "krokus",
+    "band": 2,
+    "group": "kwiat",
+    "like": "cebulowe",
+    "where": "ogrody i górskie łąki",
+    "fact": "Krokus wyrasta z bulwy i kwitnie wczesną wiosną.",
+    "photo": "assets/nature/krokus.webp"
   },
   {
     "id": "lawenda",
@@ -793,6 +829,66 @@ export const natureItems = [
     "photo": "assets/nature/narcyz.webp"
   },
   {
+    "id": "niezapominajka",
+    "kind": "plant",
+    "module": "kwiaty",
+    "name": "niezapominajka",
+    "band": 2,
+    "group": "kwiat",
+    "like": "niezapominajki",
+    "where": "ogrody, łąki i wilgotne miejsca",
+    "fact": "Niezapominajka ma drobne, zwykle błękitne kwiaty z żółtym oczkiem.",
+    "photo": "assets/nature/niezapominajka.webp"
+  },
+  {
+    "id": "pelargonia",
+    "kind": "plant",
+    "module": "kwiaty",
+    "name": "pelargonia",
+    "band": 2,
+    "group": "kwiat",
+    "like": "pelargonie",
+    "where": "balkony i ogrody",
+    "fact": "Pelargonia często zdobi skrzynki na balkonach.",
+    "photo": "assets/nature/pelargonia.webp"
+  },
+  {
+    "id": "przebisnieg",
+    "kind": "plant",
+    "module": "kwiaty",
+    "name": "przebiśnieg",
+    "band": 2,
+    "group": "kwiat",
+    "like": "cebulowe",
+    "where": "lasy i ogrody, wczesną wiosną",
+    "fact": "Przebiśnieg kwitnie, gdy miejscami leży jeszcze śnieg.",
+    "photo": "assets/nature/przebisnieg.webp"
+  },
+  {
+    "id": "rumianek",
+    "kind": "plant",
+    "module": "kwiaty",
+    "name": "rumianek",
+    "band": 2,
+    "group": "kwiat",
+    "like": "zlozone",
+    "where": "pola, przydroża i ogrody",
+    "fact": "Rumianek ma białe płatki, żółty środek i pachnące koszyczki.",
+    "photo": "assets/nature/rumianek.webp"
+  },
+  {
+    "id": "falenopsis",
+    "kind": "plant",
+    "module": "kwiaty",
+    "name": "falenopsis",
+    "band": 3,
+    "group": "kwiat",
+    "like": "storczyki",
+    "where": "lasy tropikalne i uprawa w domu",
+    "fact": "Falenopsis to storczyk o płaskich kwiatach, często hodowany w doniczce.",
+    "photo": "assets/nature/falenopsis.webp"
+  },
+  {
     "id": "grzybien",
     "kind": "plant",
     "module": "kwiaty",
@@ -820,7 +916,7 @@ export const natureItems = [
     "id": "kaktus",
     "kind": "plant",
     "module": "kwiaty",
-    "name": "kaktus",
+    "name": "kaktus saguaro",
     "band": 3,
     "group": "kwiat",
     "like": "kaktusy",
@@ -877,54 +973,6 @@ export const natureItems = [
     "photo": "assets/nature/nasturcja.webp"
   },
   {
-    "id": "niezapominajka",
-    "kind": "plant",
-    "module": "kwiaty",
-    "name": "niezapominajka",
-    "band": 3,
-    "group": "kwiat",
-    "like": "niezapominajki",
-    "where": "ogrody, łąki i wilgotne miejsca",
-    "fact": "Niezapominajka ma drobne, zwykle błękitne kwiaty z żółtym oczkiem.",
-    "photo": "assets/nature/niezapominajka.webp"
-  },
-  {
-    "id": "pelargonia",
-    "kind": "plant",
-    "module": "kwiaty",
-    "name": "pelargonia",
-    "band": 3,
-    "group": "kwiat",
-    "like": "pelargonie",
-    "where": "balkony i ogrody",
-    "fact": "Pelargonia często zdobi skrzynki na balkonach.",
-    "photo": "assets/nature/pelargonia.webp"
-  },
-  {
-    "id": "rumianek",
-    "kind": "plant",
-    "module": "kwiaty",
-    "name": "rumianek",
-    "band": 3,
-    "group": "kwiat",
-    "like": "zlozone",
-    "where": "pola, przydroża i ogrody",
-    "fact": "Rumianek ma białe płatki, żółty środek i pachnące koszyczki.",
-    "photo": "assets/nature/rumianek.webp"
-  },
-  {
-    "id": "aksamitka",
-    "kind": "plant",
-    "module": "kwiaty",
-    "name": "aksamitka",
-    "band": 4,
-    "group": "kwiat",
-    "like": "zlozone",
-    "where": "ogrody",
-    "fact": "Aksamitka ma mocny zapach i często sadzi się ją na rabatach.",
-    "photo": "assets/nature/aksamitka.webp"
-  },
-  {
     "id": "dalia",
     "kind": "plant",
     "module": "kwiaty",
@@ -961,30 +1009,6 @@ export const natureItems = [
     "photo": "assets/nature/konwalia.webp"
   },
   {
-    "id": "krokus",
-    "kind": "plant",
-    "module": "kwiaty",
-    "name": "krokus",
-    "band": 4,
-    "group": "kwiat",
-    "like": "cebulowe",
-    "where": "ogrody i górskie łąki",
-    "fact": "Krokus wyrasta z bulwy i kwitnie wczesną wiosną.",
-    "photo": "assets/nature/krokus.webp"
-  },
-  {
-    "id": "orchidea",
-    "kind": "plant",
-    "module": "kwiaty",
-    "name": "orchidea",
-    "band": 4,
-    "group": "kwiat",
-    "like": "storczyki",
-    "where": "lasy tropikalne i uprawa w domu",
-    "fact": "Storczyki mają kwiaty o niezwykłych kształtach i często rosną na innych roślinach.",
-    "photo": "assets/nature/orchidea.webp"
-  },
-  {
     "id": "piwonia",
     "kind": "plant",
     "module": "kwiaty",
@@ -995,18 +1019,6 @@ export const natureItems = [
     "where": "ogrody",
     "fact": "Piwonia ma duże, pełne kwiaty i kwitnie późną wiosną.",
     "photo": "assets/nature/piwonia.webp"
-  },
-  {
-    "id": "przebisnieg",
-    "kind": "plant",
-    "module": "kwiaty",
-    "name": "przebiśnieg",
-    "band": 4,
-    "group": "kwiat",
-    "like": "cebulowe",
-    "where": "lasy i ogrody, wczesną wiosną",
-    "fact": "Przebiśnieg kwitnie, gdy miejscami leży jeszcze śnieg.",
-    "photo": "assets/nature/przebisnieg.webp"
   },
   {
     "id": "sasanka",
@@ -1033,18 +1045,6 @@ export const natureItems = [
     "photo": "assets/nature/wrzosiec.webp"
   },
   {
-    "id": "agrest",
-    "kind": "plant",
-    "module": "owoce",
-    "name": "agrest",
-    "band": 1,
-    "group": "owoc",
-    "like": "jagody",
-    "where": "ogrody",
-    "fact": "Agrest ma kwaśne owoce i często kolce na pędach.",
-    "photo": "assets/nature/agrest.webp"
-  },
-  {
     "id": "arbuz",
     "kind": "plant",
     "module": "owoce",
@@ -1057,16 +1057,16 @@ export const natureItems = [
     "photo": "assets/nature/arbuz.webp"
   },
   {
-    "id": "borowka",
+    "id": "banan-cavendish",
     "kind": "plant",
     "module": "owoce",
-    "name": "borówka",
+    "name": "banan Cavendish",
     "band": 1,
     "group": "owoc",
-    "like": "jagody",
-    "where": "lasy iglaste",
-    "fact": "Borówka czarna barwi usta i palce na fioletowo.",
-    "photo": "assets/nature/borowka.webp"
+    "like": "banany",
+    "where": "ciepłe kraje",
+    "fact": "Cavendish to zwykły żółty banan ze sklepu. Rośnie w kiściach na bananowcu.",
+    "photo": "assets/nature/banan-cavendish.webp"
   },
   {
     "id": "gruszka",
@@ -1081,28 +1081,40 @@ export const natureItems = [
     "photo": "assets/nature/gruszka.webp"
   },
   {
-    "id": "jablko",
+    "id": "jablko-golden",
     "kind": "plant",
     "module": "owoce",
-    "name": "jabłko",
+    "name": "jabłko Golden",
     "band": 1,
     "group": "owoc",
-    "like": "owoce-pestkowe",
-    "where": "sady i ogrody",
-    "fact": "Jabłko rośnie na jabłoni i ma gniazdo nasienne w środku.",
-    "photo": "assets/nature/jablko.webp"
+    "like": "jablka",
+    "where": "sady",
+    "fact": "Golden Delicious jest żółte i słodkie. Skórka bywa gładka i jasna.",
+    "photo": "assets/nature/jablko-golden.webp"
   },
   {
-    "id": "jezyna",
+    "id": "jablko-granny",
     "kind": "plant",
     "module": "owoce",
-    "name": "jeżyna",
+    "name": "jabłko Granny Smith",
     "band": 1,
     "group": "owoc",
-    "like": "jagody",
-    "where": "zarośla i skraje lasów",
-    "fact": "Jeżyna rośnie na kolczastych pędach i ciemnieje, gdy dojrzeje.",
-    "photo": "assets/nature/jezyna.webp"
+    "like": "jablka",
+    "where": "sady",
+    "fact": "Granny Smith jest zielone i kwaśne. Łatwo je poznać po kolorze skórki.",
+    "photo": "assets/nature/jablko-granny.webp"
+  },
+  {
+    "id": "jablko-szampion",
+    "kind": "plant",
+    "module": "owoce",
+    "name": "jabłko Szampion",
+    "band": 1,
+    "group": "owoc",
+    "like": "jablka",
+    "where": "polskie sady",
+    "fact": "Szampion to popularne polskie jabłko, zwykle czerwono-zielone i słodkie.",
+    "photo": "assets/nature/jablko-szampion.webp"
   },
   {
     "id": "malina",
@@ -1117,18 +1129,6 @@ export const natureItems = [
     "photo": "assets/nature/malina.webp"
   },
   {
-    "id": "mandarynka",
-    "kind": "plant",
-    "module": "owoce",
-    "name": "mandarynka",
-    "band": 1,
-    "group": "owoc",
-    "like": "cytrusy",
-    "where": "ciepłe kraje",
-    "fact": "Mandarynkę łatwo obrać, bo skórka luźno przylega do miąższu.",
-    "photo": "assets/nature/mandarynka.webp"
-  },
-  {
     "id": "truskawka",
     "kind": "plant",
     "module": "owoce",
@@ -1141,40 +1141,100 @@ export const natureItems = [
     "photo": "assets/nature/truskawka.webp"
   },
   {
-    "id": "ananas",
+    "id": "agrest",
     "kind": "plant",
     "module": "owoce",
-    "name": "ananas",
-    "band": 2,
-    "group": "owoc",
-    "like": "ananasy",
-    "where": "kraje tropikalne",
-    "fact": "Ananas ma twardą, łuskowatą skórkę i koronę liści na czubku.",
-    "photo": "assets/nature/ananas.webp"
-  },
-  {
-    "id": "aronia",
-    "kind": "plant",
-    "module": "owoce",
-    "name": "aronia",
+    "name": "agrest",
     "band": 2,
     "group": "owoc",
     "like": "jagody",
-    "where": "ogrody i plantacje",
-    "fact": "Aronia ma ciemne, prawie czarne owoce o cierpkim smaku.",
-    "photo": "assets/nature/aronia.webp"
+    "where": "ogrody",
+    "fact": "Agrest ma kwaśne owoce i często kolce na pędach.",
+    "photo": "assets/nature/agrest.webp"
   },
   {
-    "id": "banan",
+    "id": "banan-czerwony",
     "kind": "plant",
     "module": "owoce",
-    "name": "banan",
+    "name": "banan czerwony",
     "band": 2,
     "group": "owoc",
     "like": "banany",
-    "where": "kraje tropikalne",
-    "fact": "Banany rosną w dużych kiściach na wysokiej roślinie, która nie jest drzewem o zdrewniałym pniu.",
-    "photo": "assets/nature/banan.webp"
+    "where": "ciepłe kraje",
+    "fact": "Banan czerwony ma czerwonawą skórkę i bywa krótszy od żółtego banana.",
+    "photo": "assets/nature/banan-czerwony.webp"
+  },
+  {
+    "id": "borowka",
+    "kind": "plant",
+    "module": "owoce",
+    "name": "borówka",
+    "band": 2,
+    "group": "owoc",
+    "like": "jagody",
+    "where": "lasy iglaste",
+    "fact": "Borówka czarna barwi usta i palce na fioletowo.",
+    "photo": "assets/nature/borowka.webp"
+  },
+  {
+    "id": "brzoskwinia",
+    "kind": "plant",
+    "module": "owoce",
+    "name": "brzoskwinia",
+    "band": 2,
+    "group": "owoc",
+    "like": "pestkowe",
+    "where": "sady",
+    "fact": "Brzoskwinia ma meszek na skórce i dużą, pomarszczoną pestkę.",
+    "photo": "assets/nature/brzoskwinia.webp"
+  },
+  {
+    "id": "czeresnia",
+    "kind": "plant",
+    "module": "owoce",
+    "name": "czereśnia",
+    "band": 2,
+    "group": "owoc",
+    "like": "pestkowe",
+    "where": "sady i lasy",
+    "fact": "Czereśnia jest słodsza od wiśni i też ma jedną pestkę.",
+    "photo": "assets/nature/czeresnia.webp"
+  },
+  {
+    "id": "jablko-red",
+    "kind": "plant",
+    "module": "owoce",
+    "name": "jabłko Red Delicious",
+    "band": 2,
+    "group": "owoc",
+    "like": "jablka",
+    "where": "sady",
+    "fact": "Red Delicious jest ciemnoczerwone i ma wyraźne żebra przy kielichu.",
+    "photo": "assets/nature/jablko-red.webp"
+  },
+  {
+    "id": "jezyna",
+    "kind": "plant",
+    "module": "owoce",
+    "name": "jeżyna",
+    "band": 2,
+    "group": "owoc",
+    "like": "jagody",
+    "where": "zarośla i skraje lasów",
+    "fact": "Jeżyna rośnie na kolczastych pędach i ciemnieje, gdy dojrzeje.",
+    "photo": "assets/nature/jezyna.webp"
+  },
+  {
+    "id": "mandarynka",
+    "kind": "plant",
+    "module": "owoce",
+    "name": "mandarynka",
+    "band": 2,
+    "group": "owoc",
+    "like": "cytrusy",
+    "where": "ciepłe kraje",
+    "fact": "Mandarynkę łatwo obrać, bo skórka luźno przylega do miąższu.",
+    "photo": "assets/nature/mandarynka.webp"
   },
   {
     "id": "melon",
@@ -1187,6 +1247,18 @@ export const natureItems = [
     "where": "ciepłe uprawy",
     "fact": "Melon ma słodki miąższ i nasiona w środku owocu.",
     "photo": "assets/nature/melon.webp"
+  },
+  {
+    "id": "morela",
+    "kind": "plant",
+    "module": "owoce",
+    "name": "morela",
+    "band": 2,
+    "group": "owoc",
+    "like": "pestkowe",
+    "where": "sady w cieplejszym klimacie",
+    "fact": "Morela ma aksamitną skórkę i jedną pestkę.",
+    "photo": "assets/nature/morela.webp"
   },
   {
     "id": "porzeczka",
@@ -1213,16 +1285,28 @@ export const natureItems = [
     "photo": "assets/nature/poziomka.webp"
   },
   {
-    "id": "winogrono",
+    "id": "winogrono-ciemne",
     "kind": "plant",
     "module": "owoce",
-    "name": "winogrono",
+    "name": "winogrono ciemne",
     "band": 2,
     "group": "owoc",
-    "like": "jagody",
+    "like": "winogrona",
     "where": "winnice",
-    "fact": "Winogrona rosną w gronach na pnączu winorośli.",
-    "photo": "assets/nature/winogrono.webp"
+    "fact": "Ciemne winogrona są granatowe albo fioletowe i rosną w gronach.",
+    "photo": "assets/nature/winogrono-ciemne.webp"
+  },
+  {
+    "id": "winogrono-jasne",
+    "kind": "plant",
+    "module": "owoce",
+    "name": "winogrono jasne",
+    "band": 2,
+    "group": "owoc",
+    "like": "winogrona",
+    "where": "winnice",
+    "fact": "Jasne winogrona są zielone albo żółtawe. Też rosną w gronach.",
+    "photo": "assets/nature/winogrono-jasne.webp"
   },
   {
     "id": "wisnia",
@@ -1249,16 +1333,16 @@ export const natureItems = [
     "photo": "assets/nature/sliwka.webp"
   },
   {
-    "id": "awokado",
+    "id": "ananas",
     "kind": "plant",
     "module": "owoce",
-    "name": "awokado",
+    "name": "ananas",
     "band": 3,
     "group": "owoc",
-    "like": "owoce-tropik",
-    "where": "ciepłe kraje",
-    "fact": "Awokado ma dużą pestkę i kremowy, tłusty miąższ.",
-    "photo": "assets/nature/awokado.webp"
+    "like": "ananasy",
+    "where": "kraje tropikalne",
+    "fact": "Ananas ma twardą, łuskowatą skórkę i koronę liści na czubku.",
+    "photo": "assets/nature/ananas.webp"
   },
   {
     "id": "cytryna",
@@ -1297,6 +1381,18 @@ export const natureItems = [
     "photo": "assets/nature/grejpfrut.webp"
   },
   {
+    "id": "kiwi",
+    "kind": "plant",
+    "module": "owoce",
+    "name": "kiwi",
+    "band": 3,
+    "group": "owoc",
+    "like": "owoce-tropik",
+    "where": "ciepłe uprawy, pochodzi z Chin",
+    "fact": "Kiwi ma brązową, owłosioną skórkę i zielony miąższ z czarnymi pestkami.",
+    "photo": "assets/nature/kiwi.webp"
+  },
+  {
     "id": "kokos",
     "kind": "plant",
     "module": "owoce",
@@ -1333,6 +1429,30 @@ export const natureItems = [
     "photo": "assets/nature/mango.webp"
   },
   {
+    "id": "brzoskwinia-nekt",
+    "kind": "plant",
+    "module": "owoce",
+    "name": "nektarynka",
+    "band": 3,
+    "group": "owoc",
+    "like": "pestkowe",
+    "where": "sady",
+    "fact": "Nektarynka jest odmianą brzoskwini o gładkiej skórce.",
+    "photo": "assets/nature/brzoskwinia-nekt.webp"
+  },
+  {
+    "id": "plantan",
+    "kind": "plant",
+    "module": "owoce",
+    "name": "plantan",
+    "band": 3,
+    "group": "owoc",
+    "like": "banany",
+    "where": "ciepłe kraje",
+    "fact": "Plantan jest większy i twardszy od banana deserowego. Często się go gotuje albo smaży.",
+    "photo": "assets/nature/plantan.webp"
+  },
+  {
     "id": "pomarancza",
     "kind": "plant",
     "module": "owoce",
@@ -1357,28 +1477,28 @@ export const natureItems = [
     "photo": "assets/nature/zurawina.webp"
   },
   {
-    "id": "brzoskwinia",
+    "id": "aronia",
     "kind": "plant",
     "module": "owoce",
-    "name": "brzoskwinia",
+    "name": "aronia",
     "band": 4,
     "group": "owoc",
-    "like": "pestkowe",
-    "where": "sady",
-    "fact": "Brzoskwinia ma meszek na skórce i dużą, pomarszczoną pestkę.",
-    "photo": "assets/nature/brzoskwinia.webp"
+    "like": "jagody",
+    "where": "ogrody i plantacje",
+    "fact": "Aronia ma ciemne, prawie czarne owoce o cierpkim smaku.",
+    "photo": "assets/nature/aronia.webp"
   },
   {
-    "id": "czeresnia",
+    "id": "awokado",
     "kind": "plant",
     "module": "owoce",
-    "name": "czereśnia",
+    "name": "awokado",
     "band": 4,
     "group": "owoc",
-    "like": "pestkowe",
-    "where": "sady i lasy",
-    "fact": "Czereśnia jest słodsza od wiśni i też ma jedną pestkę.",
-    "photo": "assets/nature/czeresnia.webp"
+    "like": "owoce-tropik",
+    "where": "ciepłe kraje",
+    "fact": "Awokado ma dużą pestkę i kremowy, tłusty miąższ.",
+    "photo": "assets/nature/awokado.webp"
   },
   {
     "id": "daktyl",
@@ -1417,30 +1537,6 @@ export const natureItems = [
     "photo": "assets/nature/granat.webp"
   },
   {
-    "id": "kiwi",
-    "kind": "plant",
-    "module": "owoce",
-    "name": "kiwi",
-    "band": 4,
-    "group": "owoc",
-    "like": "owoce-tropik",
-    "where": "ciepłe uprawy, pochodzi z Chin",
-    "fact": "Kiwi ma brązową, owłosioną skórkę i zielony miąższ z czarnymi pestkami.",
-    "photo": "assets/nature/kiwi.webp"
-  },
-  {
-    "id": "morela",
-    "kind": "plant",
-    "module": "owoce",
-    "name": "morela",
-    "band": 4,
-    "group": "owoc",
-    "like": "pestkowe",
-    "where": "sady w cieplejszym klimacie",
-    "fact": "Morela ma aksamitną skórkę i jedną pestkę.",
-    "photo": "assets/nature/morela.webp"
-  },
-  {
     "id": "papaja",
     "kind": "plant",
     "module": "owoce",
@@ -1465,28 +1561,40 @@ export const natureItems = [
     "photo": "assets/nature/pigwa.webp"
   },
   {
-    "id": "cebula",
+    "id": "cebula-czerwona",
     "kind": "plant",
     "module": "warzywa",
-    "name": "cebula",
+    "name": "cebula czerwona",
     "band": 1,
     "group": "warzywo",
-    "like": "cebulowe",
-    "where": "warzywniki",
-    "fact": "Cebula to podziemna część rośliny zbudowana z mięsistych łusek.",
-    "photo": "assets/nature/cebula.webp"
+    "like": "cebule",
+    "where": "grządki",
+    "fact": "Cebula czerwona ma fioletową łuskę i ostry smak.",
+    "photo": "assets/nature/cebula-czerwona.webp"
   },
   {
-    "id": "kapusta",
+    "id": "cebula-zolta",
     "kind": "plant",
     "module": "warzywa",
-    "name": "kapusta",
+    "name": "cebula żółta",
     "band": 1,
     "group": "warzywo",
-    "like": "kapustne",
-    "where": "pola i ogrody",
-    "fact": "Główka kapusty to ciasno zwinięte liście.",
-    "photo": "assets/nature/kapusta.webp"
+    "like": "cebule",
+    "where": "grządki",
+    "fact": "Cebula żółta ma złotą łuskę. Po przekrojeniu widać białe warstwy.",
+    "photo": "assets/nature/cebula-zolta.webp"
+  },
+  {
+    "id": "kapusta-biala",
+    "kind": "plant",
+    "module": "warzywa",
+    "name": "kapusta biała",
+    "band": 1,
+    "group": "warzywo",
+    "like": "kapusty",
+    "where": "pola",
+    "fact": "Kapusta biała ma jasnozielone, ciasno zwinięte liście.",
+    "photo": "assets/nature/kapusta-biala.webp"
   },
   {
     "id": "kukurydza",
@@ -1501,40 +1609,64 @@ export const natureItems = [
     "photo": "assets/nature/kukurydza.webp"
   },
   {
-    "id": "marchew",
+    "id": "marchew-pomaranczowa",
     "kind": "plant",
     "module": "warzywa",
-    "name": "marchew",
+    "name": "marchew pomarańczowa",
     "band": 1,
     "group": "warzywo",
-    "like": "korzeniowe",
-    "where": "warzywniki",
-    "fact": "Jadalna część marchwi to korzeń, który rośnie pod ziemią.",
-    "photo": "assets/nature/marchew.webp"
+    "like": "marchwie",
+    "where": "grządki",
+    "fact": "Najczęstsza marchew jest pomarańczowa i słodka. Jadalny jest korzeń.",
+    "photo": "assets/nature/marchew-pomaranczowa.webp"
   },
   {
-    "id": "ogorek",
+    "id": "ogorek-salatkowy",
     "kind": "plant",
     "module": "warzywa",
-    "name": "ogórek",
+    "name": "ogórek sałatkowy",
     "band": 1,
     "group": "warzywo",
-    "like": "dyniowate",
-    "where": "ogrody i szklarnie",
-    "fact": "Ogórek jest owocem rośliny z rodziny dyniowatych.",
-    "photo": "assets/nature/ogorek.webp"
+    "like": "ogorki",
+    "where": "grządki i szklarnie",
+    "fact": "Ogórek sałatkowy jest długi i zielony. Ma cienką skórkę.",
+    "photo": "assets/nature/ogorek-salatkowy.webp"
   },
   {
-    "id": "pomidor",
+    "id": "papryka-czerwona",
     "kind": "plant",
     "module": "warzywa",
-    "name": "pomidor",
+    "name": "papryka czerwona",
     "band": 1,
     "group": "warzywo",
-    "like": "psiankowate",
-    "where": "ogrody i szklarnie",
-    "fact": "Pomidor jest owocem rośliny, choć w kuchni traktujemy go jak warzywo.",
-    "photo": "assets/nature/pomidor.webp"
+    "like": "papryki",
+    "where": "szklarnie i grządki",
+    "fact": "Czerwona papryka jest dojrzała i słodsza od zielonej.",
+    "photo": "assets/nature/papryka-czerwona.webp"
+  },
+  {
+    "id": "papryka-zolta",
+    "kind": "plant",
+    "module": "warzywa",
+    "name": "papryka żółta",
+    "band": 1,
+    "group": "warzywo",
+    "like": "papryki",
+    "where": "szklarnie",
+    "fact": "Żółta papryka ma grubą, słodką ściankę.",
+    "photo": "assets/nature/papryka-zolta.webp"
+  },
+  {
+    "id": "pomidor-koktajlowy",
+    "kind": "plant",
+    "module": "warzywa",
+    "name": "pomidor koktajlowy",
+    "band": 1,
+    "group": "warzywo",
+    "like": "pomidory",
+    "where": "szklarnie i grządki",
+    "fact": "Pomidor koktajlowy jest mały i okrągły. Często rośnie w gronach.",
+    "photo": "assets/nature/pomidor-koktajlowy.webp"
   },
   {
     "id": "pszenica",
@@ -1561,28 +1693,40 @@ export const natureItems = [
     "photo": "assets/nature/rzodkiewka.webp"
   },
   {
-    "id": "salata",
+    "id": "salata-maslowa",
     "kind": "plant",
     "module": "warzywa",
-    "name": "sałata",
+    "name": "sałata masłowa",
     "band": 1,
     "group": "warzywo",
-    "like": "lisciowe",
-    "where": "ogrody",
-    "fact": "Sałatę jemy na surowo, a jej liście tworzą główkę albo rozetę.",
-    "photo": "assets/nature/salata.webp"
+    "like": "salaty",
+    "where": "grządki",
+    "fact": "Sałata masłowa ma miękkie, luźne liście.",
+    "photo": "assets/nature/salata-maslowa.webp"
   },
   {
-    "id": "ziemniak",
+    "id": "ziemniak-zolty",
     "kind": "plant",
     "module": "warzywa",
-    "name": "ziemniak",
+    "name": "ziemniak żółty",
     "band": 1,
     "group": "warzywo",
-    "like": "bulwy",
-    "where": "pola i ogrody",
-    "fact": "Ziemniak to bulwa, czyli zgrubiała część podziemnego pędu.",
-    "photo": "assets/nature/ziemniak.webp"
+    "like": "ziemniaki",
+    "where": "pola",
+    "fact": "Ziemniak żółty ma jasną skórkę i żółty miąższ. Rośnie pod ziemią.",
+    "photo": "assets/nature/ziemniak-zolty.webp"
+  },
+  {
+    "id": "brokul",
+    "kind": "plant",
+    "module": "warzywa",
+    "name": "brokuł",
+    "band": 2,
+    "group": "warzywo",
+    "like": "kapustne",
+    "where": "ogrody i pola",
+    "fact": "Brokuł jest odmianą kapusty, a jemy jego zielone różyczki.",
+    "photo": "assets/nature/brokul.webp"
   },
   {
     "id": "burak",
@@ -1615,7 +1759,7 @@ export const natureItems = [
     "name": "czosnek",
     "band": 2,
     "group": "warzywo",
-    "like": "cebulowe",
+    "like": "cebule",
     "where": "warzywniki",
     "fact": "Czosnek ma ostry zapach i składa się z ząbków.",
     "photo": "assets/nature/czosnek.webp"
@@ -1624,12 +1768,12 @@ export const natureItems = [
     "id": "dynia",
     "kind": "plant",
     "module": "warzywa",
-    "name": "dynia",
+    "name": "dynia zwyczajna",
     "band": 2,
     "group": "warzywo",
     "like": "dyniowate",
     "where": "ogrody i pola",
-    "fact": "Dynia może urosnąć bardzo duża, a w środku ma pestki.",
+    "fact": "Dynia zwyczajna jest okrągła i pomarańczowa. W środku ma miąższ i pestki.",
     "photo": "assets/nature/dynia.webp"
   },
   {
@@ -1657,16 +1801,40 @@ export const natureItems = [
     "photo": "assets/nature/groch.webp"
   },
   {
+    "id": "kalafior",
+    "kind": "plant",
+    "module": "warzywa",
+    "name": "kalafior",
+    "band": 2,
+    "group": "warzywo",
+    "like": "kapustne",
+    "where": "ogrody i pola",
+    "fact": "Kalafior to biała róża kwiatowa tej samej rośliny co kapusta.",
+    "photo": "assets/nature/kalafior.webp"
+  },
+  {
     "id": "kapusta-czerwona",
     "kind": "plant",
     "module": "warzywa",
     "name": "kapusta czerwona",
     "band": 2,
     "group": "warzywo",
-    "like": "kapustne",
+    "like": "kapusty",
     "where": "pola i ogrody",
     "fact": "Kapusta czerwona ma fioletowe liście dzięki barwnikom w soku.",
     "photo": "assets/nature/kapusta-czerwona.webp"
+  },
+  {
+    "id": "kapusta-wloska",
+    "kind": "plant",
+    "module": "warzywa",
+    "name": "kapusta włoska",
+    "band": 2,
+    "group": "warzywo",
+    "like": "kapusty",
+    "where": "pola",
+    "fact": "Kapusta włoska ma pomarszczone, karbowane liście.",
+    "photo": "assets/nature/kapusta-wloska.webp"
   },
   {
     "id": "koper",
@@ -1681,16 +1849,52 @@ export const natureItems = [
     "photo": "assets/nature/koper.webp"
   },
   {
-    "id": "papryka",
+    "id": "korniszon",
     "kind": "plant",
     "module": "warzywa",
-    "name": "papryka",
+    "name": "korniszon",
     "band": 2,
     "group": "warzywo",
-    "like": "psiankowate",
-    "where": "ogrody i szklarnie",
-    "fact": "Papryka jest owocem, a w środku ma nasiona.",
-    "photo": "assets/nature/papryka.webp"
+    "like": "ogorki",
+    "where": "grządki",
+    "fact": "Korniszon to mały ogórek. Ma brodawkowatą skórkę i zbiera się go wcześnie.",
+    "photo": "assets/nature/korniszon.webp"
+  },
+  {
+    "id": "marchew-fioletowa",
+    "kind": "plant",
+    "module": "warzywa",
+    "name": "marchew fioletowa",
+    "band": 2,
+    "group": "warzywo",
+    "like": "marchwie",
+    "where": "grządki",
+    "fact": "Marchew fioletowa ma ciemną skórkę. W środku bywa pomarańczowa albo fioletowa.",
+    "photo": "assets/nature/marchew-fioletowa.webp"
+  },
+  {
+    "id": "marchew-zolta",
+    "kind": "plant",
+    "module": "warzywa",
+    "name": "marchew żółta",
+    "band": 2,
+    "group": "warzywo",
+    "like": "marchwie",
+    "where": "grządki",
+    "fact": "Marchew żółta wygląda jak zwykła marchew, ale korzeń jest żółty, nie pomarańczowy.",
+    "photo": "assets/nature/marchew-zolta.webp"
+  },
+  {
+    "id": "papryka-zielona",
+    "kind": "plant",
+    "module": "warzywa",
+    "name": "papryka zielona",
+    "band": 2,
+    "group": "warzywo",
+    "like": "papryki",
+    "where": "szklarnie i grządki",
+    "fact": "Zielona papryka jest jeszcze niedojrzała, dlatego smakuje ostrzej.",
+    "photo": "assets/nature/papryka-zielona.webp"
   },
   {
     "id": "pietruszka",
@@ -1703,6 +1907,102 @@ export const natureItems = [
     "where": "warzywniki",
     "fact": "Z pietruszki jemy zarówno korzeń, jak i natkę, czyli liście.",
     "photo": "assets/nature/pietruszka.webp"
+  },
+  {
+    "id": "pomidor-malinowy",
+    "kind": "plant",
+    "module": "warzywa",
+    "name": "pomidor malinowy",
+    "band": 2,
+    "group": "warzywo",
+    "like": "pomidory",
+    "where": "grządki",
+    "fact": "Pomidor malinowy ma różowoczerwoną skórkę i miękki miąższ.",
+    "photo": "assets/nature/pomidor-malinowy.webp"
+  },
+  {
+    "id": "por",
+    "kind": "plant",
+    "module": "warzywa",
+    "name": "por",
+    "band": 2,
+    "group": "warzywo",
+    "like": "cebule",
+    "where": "warzywniki",
+    "fact": "Por ma długie, płaskie liście i białą część łodygi.",
+    "photo": "assets/nature/por.webp"
+  },
+  {
+    "id": "salata-lodowa",
+    "kind": "plant",
+    "module": "warzywa",
+    "name": "sałata lodowa",
+    "band": 2,
+    "group": "warzywo",
+    "like": "salaty",
+    "where": "pola",
+    "fact": "Sałata lodowa tworzy twardą, jasną główkę i chrupie.",
+    "photo": "assets/nature/salata-lodowa.webp"
+  },
+  {
+    "id": "salata-rzymska",
+    "kind": "plant",
+    "module": "warzywa",
+    "name": "sałata rzymska",
+    "band": 2,
+    "group": "warzywo",
+    "like": "salaty",
+    "where": "grządki",
+    "fact": "Sałata rzymska ma długie, wyprostowane liście.",
+    "photo": "assets/nature/salata-rzymska.webp"
+  },
+  {
+    "id": "szalotka",
+    "kind": "plant",
+    "module": "warzywa",
+    "name": "szalotka",
+    "band": 2,
+    "group": "warzywo",
+    "like": "cebule",
+    "where": "grządki",
+    "fact": "Szalotka jest mniejsza od cebuli i często rośnie w grupkach cebulek.",
+    "photo": "assets/nature/szalotka.webp"
+  },
+  {
+    "id": "szczypiorek",
+    "kind": "plant",
+    "module": "warzywa",
+    "name": "szczypiorek",
+    "band": 2,
+    "group": "warzywo",
+    "like": "cebule",
+    "where": "ogrody",
+    "fact": "Szczypiorek ma cienkie, rurkowate liście o smaku cebuli.",
+    "photo": "assets/nature/szczypiorek.webp"
+  },
+  {
+    "id": "szpinak",
+    "kind": "plant",
+    "module": "warzywa",
+    "name": "szpinak",
+    "band": 2,
+    "group": "warzywo",
+    "like": "salaty",
+    "where": "ogrody",
+    "fact": "Szpinak ma miękkie liście, które jemy świeże albo gotowane.",
+    "photo": "assets/nature/szpinak.webp"
+  },
+  {
+    "id": "ziemniak-czerwony",
+    "kind": "plant",
+    "module": "warzywa",
+    "name": "ziemniak czerwony",
+    "band": 2,
+    "group": "warzywo",
+    "like": "ziemniaki",
+    "where": "pola",
+    "fact": "Ziemniak czerwony ma czerwoną skórkę. W środku zwykle jest jasny.",
+    "photo": "assets/nature/ziemniak-czerwony.webp"
   },
   {
     "id": "baklazan",
@@ -1753,30 +2053,6 @@ export const natureItems = [
     "photo": "assets/nature/bob.webp"
   },
   {
-    "id": "chrzan",
-    "kind": "plant",
-    "module": "warzywa",
-    "name": "chrzan",
-    "band": 3,
-    "group": "warzywo",
-    "like": "korzeniowe",
-    "where": "ogrody",
-    "fact": "Chrzan ma ostry zapach i smak, a jemy jego korzeń.",
-    "photo": "assets/nature/chrzan.webp"
-  },
-  {
-    "id": "jarmuz",
-    "kind": "plant",
-    "module": "warzywa",
-    "name": "jarmuż",
-    "band": 3,
-    "group": "warzywo",
-    "like": "kapustne",
-    "where": "ogrody",
-    "fact": "Jarmuż nie zwija główki, tylko tworzy kędzierzawe liście.",
-    "photo": "assets/nature/jarmuz.webp"
-  },
-  {
     "id": "kalarepa",
     "kind": "plant",
     "module": "warzywa",
@@ -1789,52 +2065,100 @@ export const natureItems = [
     "photo": "assets/nature/kalarepa.webp"
   },
   {
-    "id": "por",
+    "id": "chili",
     "kind": "plant",
     "module": "warzywa",
-    "name": "por",
+    "name": "papryczka chili",
     "band": 3,
     "group": "warzywo",
-    "like": "cebulowe",
+    "like": "papryki",
+    "where": "ciepłe uprawy",
+    "fact": "Chili jest małe i bardzo ostre. Bywa czerwone, zielone albo żółte.",
+    "photo": "assets/nature/chili.webp"
+  },
+  {
+    "id": "pomidor-bawole",
+    "kind": "plant",
+    "module": "warzywa",
+    "name": "pomidor bawole serce",
+    "band": 3,
+    "group": "warzywo",
+    "like": "pomidory",
+    "where": "grządki",
+    "fact": "Bawole serce jest duże i ma kształt serca. To odmiana sałatkowa.",
+    "photo": "assets/nature/pomidor-bawole.webp"
+  },
+  {
+    "id": "rabarbar",
+    "kind": "plant",
+    "module": "warzywa",
+    "name": "rabarbar",
+    "band": 3,
+    "group": "warzywo",
+    "like": "rabarbar",
+    "where": "ogrody",
+    "fact": "Z rabarbaru jemy ogonki liściowe, a same liście są niejadalne.",
+    "photo": "assets/nature/rabarbar.webp"
+  },
+  {
+    "id": "ryz",
+    "kind": "plant",
+    "module": "warzywa",
+    "name": "ryż",
+    "band": 3,
+    "group": "zboże",
+    "like": "zboza",
+    "where": "pola, często zalane wodą",
+    "fact": "Ryż jest podstawowym zbożem dla ogromnej części ludzi na świecie.",
+    "photo": "assets/nature/ryz.webp"
+  },
+  {
+    "id": "seler",
+    "kind": "plant",
+    "module": "warzywa",
+    "name": "seler",
+    "band": 3,
+    "group": "warzywo",
+    "like": "korzeniowe",
     "where": "warzywniki",
-    "fact": "Por ma długie, płaskie liście i białą część łodygi.",
-    "photo": "assets/nature/por.webp"
+    "fact": "Seler korzeniowy tworzy dużą, kulistą bulwę pod ziemią.",
+    "photo": "assets/nature/seler.webp"
   },
   {
-    "id": "szczypiorek",
+    "id": "szparagi",
     "kind": "plant",
     "module": "warzywa",
-    "name": "szczypiorek",
+    "name": "szparagi",
     "band": 3,
     "group": "warzywo",
-    "like": "cebulowe",
-    "where": "ogrody",
-    "fact": "Szczypiorek ma cienkie, rurkowate liście o smaku cebuli.",
-    "photo": "assets/nature/szczypiorek.webp"
+    "like": "szparagi",
+    "where": "ogrody i pola",
+    "fact": "Jemy młode pędy szparaga, zanim zdążą się rozwinąć.",
+    "photo": "assets/nature/szparagi.webp"
   },
   {
-    "id": "szpinak",
+    "id": "chrzan",
     "kind": "plant",
     "module": "warzywa",
-    "name": "szpinak",
-    "band": 3,
+    "name": "chrzan",
+    "band": 4,
     "group": "warzywo",
-    "like": "lisciowe",
+    "like": "korzeniowe",
     "where": "ogrody",
-    "fact": "Szpinak ma miękkie liście, które jemy świeże albo gotowane.",
-    "photo": "assets/nature/szpinak.webp"
+    "fact": "Chrzan ma ostry zapach i smak, a jemy jego korzeń.",
+    "photo": "assets/nature/chrzan.webp"
   },
   {
-    "id": "brokul",
+    "id": "jarmuz",
     "kind": "plant",
     "module": "warzywa",
-    "name": "brokuł",
+    "name": "jarmuż",
     "band": 4,
     "group": "warzywo",
     "like": "kapustne",
-    "where": "ogrody i pola",
-    "fact": "Brokuł jest odmianą kapusty, a jemy jego zielone różyczki.",
-    "photo": "assets/nature/brokul.webp"
+    "where": "ogrody",
+    "fact": "Jarmuż nie zwija główki, tylko tworzy kędzierzawe liście.",
+    "photo": "assets/nature/jarmuz.webp"
   },
   {
     "id": "dynia-olbrzymia",
@@ -1849,18 +2173,6 @@ export const natureItems = [
     "photo": "assets/nature/dynia-olbrzymia.webp"
   },
   {
-    "id": "kalafior",
-    "kind": "plant",
-    "module": "warzywa",
-    "name": "kalafior",
-    "band": 4,
-    "group": "warzywo",
-    "like": "kapustne",
-    "where": "ogrody i pola",
-    "fact": "Kalafior to biała róża kwiatowa tej samej rośliny co kapusta.",
-    "photo": "assets/nature/kalafior.webp"
-  },
-  {
     "id": "pasternak",
     "kind": "plant",
     "module": "warzywa",
@@ -1873,40 +2185,16 @@ export const natureItems = [
     "photo": "assets/nature/pasternak.webp"
   },
   {
-    "id": "rabarbar",
-    "kind": "plant",
-    "module": "warzywa",
-    "name": "rabarbar",
-    "band": 4,
-    "group": "warzywo",
-    "like": "rabarbar",
-    "where": "ogrody",
-    "fact": "Z rabarbaru jemy ogonki liściowe, a same liście są niejadalne.",
-    "photo": "assets/nature/rabarbar.webp"
-  },
-  {
     "id": "rukola",
     "kind": "plant",
     "module": "warzywa",
     "name": "rukola",
     "band": 4,
     "group": "warzywo",
-    "like": "lisciowe",
+    "like": "salaty",
     "where": "ogrody",
     "fact": "Rukola ma pieprzne liście i należy do kapustowatych.",
     "photo": "assets/nature/rukola.webp"
-  },
-  {
-    "id": "ryz",
-    "kind": "plant",
-    "module": "warzywa",
-    "name": "ryż",
-    "band": 4,
-    "group": "zboże",
-    "like": "zboza",
-    "where": "pola, często zalane wodą",
-    "fact": "Ryż jest podstawowym zbożem dla ogromnej części ludzi na świecie.",
-    "photo": "assets/nature/ryz.webp"
   },
   {
     "id": "rzepa",
@@ -1919,30 +2207,6 @@ export const natureItems = [
     "where": "pola i ogrody",
     "fact": "Rzepa ma okrągły korzeń, biały albo fioletowy u góry.",
     "photo": "assets/nature/rzepa.webp"
-  },
-  {
-    "id": "seler",
-    "kind": "plant",
-    "module": "warzywa",
-    "name": "seler",
-    "band": 4,
-    "group": "warzywo",
-    "like": "korzeniowe",
-    "where": "warzywniki",
-    "fact": "Seler korzeniowy tworzy dużą, kulistą bulwę pod ziemią.",
-    "photo": "assets/nature/seler.webp"
-  },
-  {
-    "id": "szparagi",
-    "kind": "plant",
-    "module": "warzywa",
-    "name": "szparagi",
-    "band": 4,
-    "group": "warzywo",
-    "like": "szparagi",
-    "where": "ogrody i pola",
-    "fact": "Jemy młode pędy szparaga, zanim zdążą się rozwinąć.",
-    "photo": "assets/nature/szparagi.webp"
   },
   {
     "id": "biedronka",
@@ -1969,6 +2233,18 @@ export const natureItems = [
     "photo": "assets/nature/bocian.webp"
   },
   {
+    "id": "dalmatynczyk",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "dalmatyńczyk",
+    "band": 1,
+    "group": "ssak",
+    "like": "psy",
+    "where": "domy",
+    "fact": "Dalmatyńczyk jest biały w czarne albo brązowe cętki. Szczenięta rodzą się całkiem białe.",
+    "photo": "assets/nature/dalmatynczyk.webp"
+  },
+  {
     "id": "dzik",
     "kind": "animal",
     "module": "zwierzeta",
@@ -1993,16 +2269,28 @@ export const natureItems = [
     "photo": "assets/nature/golab.webp"
   },
   {
-    "id": "ges",
+    "id": "husky",
     "kind": "animal",
     "module": "zwierzeta",
-    "name": "gęś",
+    "name": "husky syberyjski",
     "band": 1,
-    "group": "ptak",
-    "like": "kaczkowate",
-    "where": "łąki przy wodzie",
-    "fact": "Gęsi lecą często w kluczu, co ułatwia im długą podróż.",
-    "photo": "assets/nature/ges.webp"
+    "group": "ssak",
+    "like": "psy",
+    "where": "chłodne kraje i zaprzęgi",
+    "fact": "Husky ma gęstą sierść i często jasne oczy. To pies zaprzęgowy, który dobrze znosi mróz.",
+    "photo": "assets/nature/husky.webp"
+  },
+  {
+    "id": "jamnik",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "jamnik",
+    "band": 1,
+    "group": "ssak",
+    "like": "psy",
+    "where": "domy",
+    "fact": "Jamnik ma bardzo długi tułów i krótkie łapy. Dawniej wchodził do nor za zwierzyną.",
+    "photo": "assets/nature/jamnik.webp"
   },
   {
     "id": "jelen",
@@ -2029,88 +2317,136 @@ export const natureItems = [
     "photo": "assets/nature/jez.webp"
   },
   {
-    "id": "kaczka",
+    "id": "kaczka-krzyzowka",
     "kind": "animal",
     "module": "zwierzeta",
-    "name": "kaczka",
+    "name": "kaczka krzyżówka",
     "band": 1,
     "group": "ptak",
-    "like": "kaczkowate",
-    "where": "stawy, jeziora i rzeki",
-    "fact": "Kaczka ma błonę między palcami, która pomaga jej pływać.",
-    "photo": "assets/nature/kaczka.webp"
+    "like": "kaczki",
+    "where": "stawy, rzeki i jeziora",
+    "fact": "Samiec krzyżówki ma zieloną głowę i żółty dziób. To najpospolitsza dzika kaczka w Polsce.",
+    "photo": "assets/nature/kaczka-krzyzowka.webp"
   },
   {
-    "id": "kot",
+    "id": "kot-brytyjski",
     "kind": "animal",
     "module": "zwierzeta",
-    "name": "kot",
+    "name": "kot brytyjski",
     "band": 1,
     "group": "ssak",
-    "like": "kotowate",
-    "where": "przy człowieku, na całym świecie",
-    "fact": "Kot widzi dobrze w słabym świetle, a jego wąsy pomagają ocenić, czy przejdzie przez wąską szczelinę.",
-    "photo": "assets/nature/kot.webp"
+    "like": "koty",
+    "where": "domy",
+    "fact": "Kot brytyjski ma okrągłą buzię i gęste, krótkie futro. Często jest niebieski albo szary.",
+    "photo": "assets/nature/kot-brytyjski.webp"
   },
   {
-    "id": "koza",
+    "id": "kot-perski",
     "kind": "animal",
     "module": "zwierzeta",
-    "name": "koza",
+    "name": "kot perski",
     "band": 1,
     "group": "ssak",
-    "like": "bydlo",
-    "where": "gospodarstwa i skaliste pastwiska",
-    "fact": "Koza dobrze wspina się po stromych zboczach.",
-    "photo": "assets/nature/koza.webp"
+    "like": "koty",
+    "where": "domy",
+    "fact": "Kot perski ma bardzo długie futro i płaski nosek. Futro trzeba często czesać.",
+    "photo": "assets/nature/kot-perski.webp"
   },
   {
-    "id": "kon",
+    "id": "kot-syjamski",
     "kind": "animal",
     "module": "zwierzeta",
-    "name": "koń",
+    "name": "kot syjamski",
     "band": 1,
     "group": "ssak",
-    "like": "koniowate",
-    "where": "łąki, pastwiska i stajnie",
-    "fact": "Koń śpi zarówno na stojąco, jak i na leżąco.",
-    "photo": "assets/nature/kon.webp"
+    "like": "koty",
+    "where": "domy",
+    "fact": "Kot syjamski ma jasne ciało i ciemniejsze uszy, łapy oraz ogon. Oczy ma niebieskie.",
+    "photo": "assets/nature/kot-syjamski.webp"
   },
   {
-    "id": "krowa",
+    "id": "kon-arabski",
     "kind": "animal",
     "module": "zwierzeta",
-    "name": "krowa",
+    "name": "koń arabski",
     "band": 1,
     "group": "ssak",
-    "like": "bydlo",
-    "where": "pastwiska i obory",
-    "fact": "Krowa ma cztery żołądki i przeżuwa pokarm drugi raz.",
-    "photo": "assets/nature/krowa.webp"
+    "like": "konie",
+    "where": "stadniny i pustynie",
+    "fact": "Koń arabski ma wklęsły profil głowy, wysoko osadzony ogon i lekką budowę.",
+    "photo": "assets/nature/kon-arabski.webp"
   },
   {
-    "id": "krolik",
+    "id": "kon-fryzyjski",
     "kind": "animal",
     "module": "zwierzeta",
-    "name": "królik",
+    "name": "koń fryzyjski",
     "band": 1,
     "group": "ssak",
-    "like": "zajacowate",
-    "where": "łąki, nory i klatki",
-    "fact": "Królik ma długie uszy, które pomagają mu wychwycić cichy szelest.",
-    "photo": "assets/nature/krolik.webp"
+    "like": "konie",
+    "where": "Fryzja i stadniny",
+    "fact": "Koń fryzyjski jest cały czarny i ma długą grzywę oraz pióra na nogach.",
+    "photo": "assets/nature/kon-fryzyjski.webp"
   },
   {
-    "id": "kura",
+    "id": "krowa-holsztynska",
     "kind": "animal",
     "module": "zwierzeta",
-    "name": "kura",
+    "name": "krowa holsztyńska",
+    "band": 1,
+    "group": "ssak",
+    "like": "krowy",
+    "where": "obory i pastwiska",
+    "fact": "Krowa holsztyńska jest biała w czarne łaty. To najczęstsza krowa mleczna.",
+    "photo": "assets/nature/krowa-holsztynska.webp"
+  },
+  {
+    "id": "krolik-baran",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "królik baran",
+    "band": 1,
+    "group": "ssak",
+    "like": "kroliki",
+    "where": "domy i hodowle",
+    "fact": "Królik baran ma długie, zwisające uszy, które opadają wzdłuż głowy.",
+    "photo": "assets/nature/krolik-baran.webp"
+  },
+  {
+    "id": "kuc-szetlandzki",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "kuc szetlandzki",
+    "band": 1,
+    "group": "ssak",
+    "like": "konie",
+    "where": "Szetlandy i wybiegi",
+    "fact": "Kuc szetlandzki jest niski i krępy, z gęstą grzywą. Dobrze znosi wiatr i chłód.",
+    "photo": "assets/nature/kuc-szetlandzki.webp"
+  },
+  {
+    "id": "kura-leghorn",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "kura leghorn",
     "band": 1,
     "group": "ptak",
-    "like": "kurowate",
-    "where": "kurniki i podwórka",
-    "fact": "Kura znosi jaja, a kogut często pieje o świcie.",
-    "photo": "assets/nature/kura.webp"
+    "like": "kury",
+    "where": "kurniki",
+    "fact": "Leghorn to smukła, zwykle biała kura z dużym czerwonym grzebieniem. Dobrze znosi jajka.",
+    "photo": "assets/nature/kura-leghorn.webp"
+  },
+  {
+    "id": "labrador",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "labrador",
+    "band": 1,
+    "group": "ssak",
+    "like": "psy",
+    "where": "domy i praca z człowiekiem",
+    "fact": "Labrador ma krótką, gęstą sierść i lubi wodę. Często pomaga ludziom jako pies przewodnik.",
+    "photo": "assets/nature/labrador.webp"
   },
   {
     "id": "lis",
@@ -2125,16 +2461,28 @@ export const natureItems = [
     "photo": "assets/nature/lis.webp"
   },
   {
-    "id": "mysz",
+    "id": "maine-coon",
     "kind": "animal",
     "module": "zwierzeta",
-    "name": "mysz",
+    "name": "maine coon",
     "band": 1,
     "group": "ssak",
-    "like": "gryzonie",
-    "where": "pola, domy i stodoły",
-    "fact": "Mysz jest mała, ale potrafi przecisnąć się przez bardzo wąską szparę.",
-    "photo": "assets/nature/mysz.webp"
+    "like": "koty",
+    "where": "domy",
+    "fact": "Maine coon to jeden z największych kotów domowych. Na uszach ma pędzelki włosów.",
+    "photo": "assets/nature/maine-coon.webp"
+  },
+  {
+    "id": "mops",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "mops",
+    "band": 1,
+    "group": "ssak",
+    "like": "psy",
+    "where": "domy",
+    "fact": "Mops jest mały i ma płaski pyszczek oraz zwinięty ogon. W upał łatwo się przegrzewa.",
+    "photo": "assets/nature/mops.webp"
   },
   {
     "id": "niedzwiedz",
@@ -2149,28 +2497,28 @@ export const natureItems = [
     "photo": "assets/nature/niedzwiedz.webp"
   },
   {
-    "id": "owca",
+    "id": "owca-merynos",
     "kind": "animal",
     "module": "zwierzeta",
-    "name": "owca",
+    "name": "owca merynos",
     "band": 1,
     "group": "ssak",
-    "like": "bydlo",
+    "like": "owce",
     "where": "pastwiska",
-    "fact": "Z wełny owcy robi się ciepłe ubrania.",
-    "photo": "assets/nature/owca.webp"
+    "fact": "Merynos ma bardzo gęstą, karbowaną wełnę. Z tej wełny robi się miękkie ubrania.",
+    "photo": "assets/nature/owca-merynos.webp"
   },
   {
-    "id": "pies",
+    "id": "owczarek-niemiecki",
     "kind": "animal",
     "module": "zwierzeta",
-    "name": "pies",
+    "name": "owczarek niemiecki",
     "band": 1,
     "group": "ssak",
-    "like": "psowate",
-    "where": "przy człowieku, na całym świecie",
-    "fact": "Pies słyszy dźwięki wyższe niż człowiek i potrafi rozróżnić wiele zapachów.",
-    "photo": "assets/nature/pies.webp"
+    "like": "psy",
+    "where": "domy, służby i pastwiska",
+    "fact": "Owczarek niemiecki ma stojące uszy i czarno-podpalaną sierść. Pracuje przy stadzie i w ratownictwie.",
+    "photo": "assets/nature/owczarek-niemiecki.webp"
   },
   {
     "id": "pszczola",
@@ -2257,16 +2605,52 @@ export const natureItems = [
     "photo": "assets/nature/labedz.webp"
   },
   {
-    "id": "swinia",
+    "id": "swinia-wielka-biala",
     "kind": "animal",
     "module": "zwierzeta",
-    "name": "świnia",
+    "name": "świnia wielka biała",
     "band": 1,
     "group": "ssak",
-    "like": "swiniowate",
-    "where": "gospodarstwa",
-    "fact": "Świnia ma bardzo dobry węch i potrafi zapamiętać drogę do jedzenia.",
-    "photo": "assets/nature/swinia.webp"
+    "like": "swinie",
+    "where": "chlewnie",
+    "fact": "Świnia wielka biała ma jasną skórę i duże, lekko opadające uszy.",
+    "photo": "assets/nature/swinia-wielka-biala.webp"
+  },
+  {
+    "id": "zaba",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "żaba",
+    "band": 1,
+    "group": "płaz",
+    "like": "plazy",
+    "where": "stawy, rowy i wilgotne łąki",
+    "fact": "Żaba zaczyna życie jako kijanka w wodzie, a potem wychodzi na ląd.",
+    "photo": "assets/nature/zaba.webp"
+  },
+  {
+    "id": "beagle",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "beagle",
+    "band": 2,
+    "group": "ssak",
+    "like": "psy",
+    "where": "domy i polowania",
+    "fact": "Beagle ma trójbarwną sierść i długie, miękkie uszy. Ma świetny węch.",
+    "photo": "assets/nature/beagle.webp"
+  },
+  {
+    "id": "bernardyn",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "bernardyn",
+    "band": 2,
+    "group": "ssak",
+    "like": "psy",
+    "where": "góry i domy",
+    "fact": "Bernardyn to bardzo duży pies o biało-rudej sierści. W Alpach pomagał szukać ludzi w śniegu.",
+    "photo": "assets/nature/bernardyn.webp"
   },
   {
     "id": "borsuk",
@@ -2281,6 +2665,18 @@ export const natureItems = [
     "photo": "assets/nature/borsuk.webp"
   },
   {
+    "id": "buldog-francuski",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "buldog francuski",
+    "band": 2,
+    "group": "ssak",
+    "like": "psy",
+    "where": "domy",
+    "fact": "Buldog francuski ma wielkie uszy jak nietoperz i krótki pysk. Jest mały, ale krępy.",
+    "photo": "assets/nature/buldog-francuski.webp"
+  },
+  {
     "id": "bobr",
     "kind": "animal",
     "module": "zwierzeta",
@@ -2291,6 +2687,30 @@ export const natureItems = [
     "where": "rzeki i jeziora",
     "fact": "Bóbr ścina drzewa i buduje tamy oraz żeremia.",
     "photo": "assets/nature/bobr.webp"
+  },
+  {
+    "id": "chihuahua",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "chihuahua",
+    "band": 2,
+    "group": "ssak",
+    "like": "psy",
+    "where": "domy",
+    "fact": "Chihuahua to jedna z najmniejszych ras psów. Ma duże uszy i okrągłą głowę.",
+    "photo": "assets/nature/chihuahua.webp"
+  },
+  {
+    "id": "corgi",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "corgi pembroke",
+    "band": 2,
+    "group": "ssak",
+    "like": "psy",
+    "where": "domy i pastwiska",
+    "fact": "Corgi ma krótkie łapy, długi tułów i stojące uszy. W Walii zaganiał bydło.",
+    "photo": "assets/nature/corgi.webp"
   },
   {
     "id": "czapla",
@@ -2317,6 +2737,42 @@ export const natureItems = [
     "photo": "assets/nature/dzieciol.webp"
   },
   {
+    "id": "golden",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "golden retriever",
+    "band": 2,
+    "group": "ssak",
+    "like": "psy",
+    "where": "domy",
+    "fact": "Golden retriever ma długą, złotą sierść. Jest spokojniejszy i bardziej puszysty niż labrador.",
+    "photo": "assets/nature/golden.webp"
+  },
+  {
+    "id": "ges-domowa",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "gęś domowa",
+    "band": 2,
+    "group": "ptak",
+    "like": "gesi",
+    "where": "podwórka i hodowle",
+    "fact": "Gęś domowa jest zwykle większa i bielsza od dzikiej gęgawy.",
+    "photo": "assets/nature/ges-domowa.webp"
+  },
+  {
+    "id": "ges-gegawa",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "gęś gęgawa",
+    "band": 2,
+    "group": "ptak",
+    "like": "gesi",
+    "where": "jeziora, bagna i łąki",
+    "fact": "Gęgawa jest szara i ma pomarańczowy dziób. Od niej pochodzi gęś domowa.",
+    "photo": "assets/nature/ges-gegawa.webp"
+  },
+  {
     "id": "jaskolka",
     "kind": "animal",
     "module": "zwierzeta",
@@ -2341,6 +2797,18 @@ export const natureItems = [
     "photo": "assets/nature/jaszczurka.webp"
   },
   {
+    "id": "kaczka-pizmowa",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "kaczka piżmowa",
+    "band": 2,
+    "group": "ptak",
+    "like": "kaczki",
+    "where": "hodowle i ciepłe kraje",
+    "fact": "Kaczka piżmowa ma czerwone, brodawkowate narośla wokół dzioba.",
+    "photo": "assets/nature/kaczka-pizmowa.webp"
+  },
+  {
     "id": "karp",
     "kind": "animal",
     "module": "zwierzeta",
@@ -2351,6 +2819,78 @@ export const natureItems = [
     "where": "stawy i wolne rzeki",
     "fact": "Karp ma wąsiki przy pysku i często żyje w stawach hodowlanych.",
     "photo": "assets/nature/karp.webp"
+  },
+  {
+    "id": "kot-bengalski",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "kot bengalski",
+    "band": 2,
+    "group": "ssak",
+    "like": "koty",
+    "where": "domy",
+    "fact": "Kot bengalski ma cętki albo rozety jak mały lampart. Jest bardzo ruchliwy.",
+    "photo": "assets/nature/kot-bengalski.webp"
+  },
+  {
+    "id": "kot-szkocki",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "kot szkocki zwisłouchy",
+    "band": 2,
+    "group": "ssak",
+    "like": "koty",
+    "where": "domy",
+    "fact": "Kot szkocki zwisłouchy ma uszy złożone do przodu. Przez to wygląda inaczej niż koty ze stojącymi uszami.",
+    "photo": "assets/nature/kot-szkocki.webp"
+  },
+  {
+    "id": "koza-karlowata",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "koza karłowata",
+    "band": 2,
+    "group": "ssak",
+    "like": "kozy",
+    "where": "zagrody",
+    "fact": "Koza karłowata jest niska i krępa. Często ma krótkie nogi i okrągły tułów.",
+    "photo": "assets/nature/koza-karlowata.webp"
+  },
+  {
+    "id": "kon-fiordzki",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "koń fiordzki",
+    "band": 2,
+    "group": "ssak",
+    "like": "konie",
+    "where": "Norwegia",
+    "fact": "Koń fiordzki ma krótką, stojącą grzywę z ciemnym środkiem. Sierść jest zwykle bułana.",
+    "photo": "assets/nature/kon-fiordzki.webp"
+  },
+  {
+    "id": "kon-huculski",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "koń huculski",
+    "band": 2,
+    "group": "ssak",
+    "like": "konie",
+    "where": "Karpaty",
+    "fact": "Koń huculski to mały, wytrzymały koń górski z Karpat. Często ma myszatą sierść i ciemną pręgę na grzbiecie.",
+    "photo": "assets/nature/kon-huculski.webp"
+  },
+  {
+    "id": "kon-shire",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "koń shire",
+    "band": 2,
+    "group": "ssak",
+    "like": "konie",
+    "where": "Anglia i ciężka praca",
+    "fact": "Shire to ogromny koń zimnokrwisty z długimi piórami na nogach. Dawniej ciągnął ciężkie wozy.",
+    "photo": "assets/nature/kon-shire.webp"
   },
   {
     "id": "kret",
@@ -2365,6 +2905,42 @@ export const natureItems = [
     "photo": "assets/nature/kret.webp"
   },
   {
+    "id": "krowa-hereford",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "krowa hereford",
+    "band": 2,
+    "group": "ssak",
+    "like": "krowy",
+    "where": "pastwiska",
+    "fact": "Krowa hereford ma rude ciało i białą głowę. Hoduje się ją głównie na mięso.",
+    "photo": "assets/nature/krowa-hereford.webp"
+  },
+  {
+    "id": "krowa-highland",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "krowa highland",
+    "band": 2,
+    "group": "ssak",
+    "like": "krowy",
+    "where": "Szkocja i chłodne pastwiska",
+    "fact": "Krowa highland ma długą, kudłatą sierść i szerokie rogi. Dobrze znosi zimno.",
+    "photo": "assets/nature/krowa-highland.webp"
+  },
+  {
+    "id": "krolik-angora",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "królik angora",
+    "band": 2,
+    "group": "ssak",
+    "like": "kroliki",
+    "where": "hodowle",
+    "fact": "Królik angora ma bardzo długą, puszystą sierść. Z tej sierści przędzie się wełnę.",
+    "photo": "assets/nature/krolik-angora.webp"
+  },
+  {
     "id": "kukulka",
     "kind": "animal",
     "module": "zwierzeta",
@@ -2375,6 +2951,30 @@ export const natureItems = [
     "where": "lasy i zarośla",
     "fact": "Kukułka podrzuca jaja do gniazd innych ptaków.",
     "photo": "assets/nature/kukulka.webp"
+  },
+  {
+    "id": "kura-brahma",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "kura brahma",
+    "band": 2,
+    "group": "ptak",
+    "like": "kury",
+    "where": "kurniki",
+    "fact": "Brahma to duża kura z piórami na nogach i małym grzebieniem.",
+    "photo": "assets/nature/kura-brahma.webp"
+  },
+  {
+    "id": "lew",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "lew",
+    "band": 2,
+    "group": "ssak",
+    "like": "kotowate",
+    "where": "sawanny Afryki",
+    "fact": "Lew żyje w stadzie, a samiec często ma gęstą grzywę.",
+    "photo": "assets/nature/lew.webp"
   },
   {
     "id": "mrowka",
@@ -2389,6 +2989,18 @@ export const natureItems = [
     "photo": "assets/nature/mrowka.webp"
   },
   {
+    "id": "mysz-domowa",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "mysz domowa",
+    "band": 2,
+    "group": "ssak",
+    "like": "gryzonie",
+    "where": "domy, stodoły i pola",
+    "fact": "Mysz domowa jest mała, szara i ma długi ogon. Żyje blisko człowieka.",
+    "photo": "assets/nature/mysz-domowa.webp"
+  },
+  {
     "id": "nietoperz",
     "kind": "animal",
     "module": "zwierzeta",
@@ -2399,6 +3011,42 @@ export const natureItems = [
     "where": "dziuple, strychy i jaskinie",
     "fact": "Nietoperz lata nocą i orientuje się za pomocą echa.",
     "photo": "assets/nature/nietoperz.webp"
+  },
+  {
+    "id": "owczarek-podhalanski",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "owczarek podhalański",
+    "band": 2,
+    "group": "ssak",
+    "like": "psy",
+    "where": "Podhale i Tatry",
+    "fact": "Owczarek podhalański jest cały biały i pilnuje owiec w górach. Pasterze łatwo widzieli go nocą.",
+    "photo": "assets/nature/owczarek-podhalanski.webp"
+  },
+  {
+    "id": "panda",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "panda",
+    "band": 2,
+    "group": "ssak",
+    "like": "niedzwiedzie",
+    "where": "górskie lasy Chin",
+    "fact": "Panda wielka je głównie bambus, choć należy do drapieżnych.",
+    "photo": "assets/nature/panda.webp"
+  },
+  {
+    "id": "pingwin",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "pingwin",
+    "band": 2,
+    "group": "ptak",
+    "like": "pingwiny",
+    "where": "Antarktyda i zimne morza południa",
+    "fact": "Pingwin nie lata, ale świetnie pływa i nurkuje.",
+    "photo": "assets/nature/pingwin.webp"
   },
   {
     "id": "puszczyk",
@@ -2473,6 +3121,30 @@ export const natureItems = [
     "photo": "assets/nature/szczupak.webp"
   },
   {
+    "id": "slon",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "słoń",
+    "band": 2,
+    "group": "ssak",
+    "like": "slonie",
+    "where": "sawanny i lasy Afryki",
+    "fact": "Słoń chwyta pokarm trąbą i jest największym żyjącym zwierzęciem lądowym.",
+    "photo": "assets/nature/slon.webp"
+  },
+  {
+    "id": "tygrys",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "tygrys",
+    "band": 2,
+    "group": "ssak",
+    "like": "kotowate",
+    "where": "lasy i zarośla Azji",
+    "fact": "Tygrys ma pręgi, które pomagają mu ukryć się wśród traw i cieni.",
+    "photo": "assets/nature/tygrys.webp"
+  },
+  {
     "id": "wazka",
     "kind": "animal",
     "module": "zwierzeta",
@@ -2521,6 +3193,18 @@ export const natureItems = [
     "photo": "assets/nature/zaskroniec.webp"
   },
   {
+    "id": "zebra",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "zebra",
+    "band": 2,
+    "group": "ssak",
+    "like": "koniowate",
+    "where": "sawanny Afryki",
+    "fact": "Każda zebra ma własny układ pasków, trochę jak odcisk palca.",
+    "photo": "assets/nature/zebra.webp"
+  },
+  {
     "id": "los",
     "kind": "animal",
     "module": "zwierzeta",
@@ -2545,16 +3229,16 @@ export const natureItems = [
     "photo": "assets/nature/slimak.webp"
   },
   {
-    "id": "zaba",
+    "id": "swinia-mangalica",
     "kind": "animal",
     "module": "zwierzeta",
-    "name": "żaba",
+    "name": "świnia mangalica",
     "band": 2,
-    "group": "płaz",
-    "like": "plazy",
-    "where": "stawy, rowy i wilgotne łąki",
-    "fact": "Żaba zaczyna życie jako kijanka w wodzie, a potem wychodzi na ląd.",
-    "photo": "assets/nature/zaba.webp"
+    "group": "ssak",
+    "like": "swinie",
+    "where": "Węgry i hodowle",
+    "fact": "Mangalica ma kręconą, wełnistą sierść. Wygląda trochę jak owca.",
+    "photo": "assets/nature/swinia-mangalica.webp"
   },
   {
     "id": "zmija",
@@ -2591,6 +3275,66 @@ export const natureItems = [
     "where": "bagna i podmokłe łąki",
     "fact": "Żurawie tańczą, podskakując i rozpościerając skrzydła.",
     "photo": "assets/nature/zuraw.webp"
+  },
+  {
+    "id": "zyrafa",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "żyrafa",
+    "band": 2,
+    "group": "ssak",
+    "like": "zyrafy",
+    "where": "sawanny Afryki",
+    "fact": "Żyrafa ma bardzo długą szyję i sięga liści wysoko na drzewach.",
+    "photo": "assets/nature/zyrafa.webp"
+  },
+  {
+    "id": "appaloosa",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "appaloosa",
+    "band": 3,
+    "group": "ssak",
+    "like": "konie",
+    "where": "Ameryka Północna",
+    "fact": "Appaloosa ma cętkowaną sierść, często z białym zadem w ciemne plamy.",
+    "photo": "assets/nature/appaloosa.webp"
+  },
+  {
+    "id": "papuga",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "ara ararauna",
+    "band": 3,
+    "group": "ptak",
+    "like": "papugi",
+    "where": "lasy Ameryki Południowej",
+    "fact": "Ara ma mocny dziób i potrafi naśladować dźwięki.",
+    "photo": "assets/nature/papuga.webp"
+  },
+  {
+    "id": "bokser",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "bokser",
+    "band": 3,
+    "group": "ssak",
+    "like": "psy",
+    "where": "domy",
+    "fact": "Bokser ma krótki pysk, mocną klatkę i zwykle rudą albo pręgowaną sierść.",
+    "photo": "assets/nature/bokser.webp"
+  },
+  {
+    "id": "border-collie",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "border collie",
+    "band": 3,
+    "group": "ssak",
+    "like": "psy",
+    "where": "pastwiska i domy",
+    "fact": "Border collie pasie owce, wpatrując się w stado. Ma zwykle czarno-białą sierść.",
+    "photo": "assets/nature/border-collie.webp"
   },
   {
     "id": "delfin",
@@ -2641,6 +3385,18 @@ export const natureItems = [
     "photo": "assets/nature/goryl.webp"
   },
   {
+    "id": "haflinger",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "haflinger",
+    "band": 3,
+    "group": "ssak",
+    "like": "konie",
+    "where": "Alpy",
+    "fact": "Haflinger jest kasztanowaty i ma jasną, prawie białą grzywę. To koń górski z Alp.",
+    "photo": "assets/nature/haflinger.webp"
+  },
+  {
     "id": "hipopotam",
     "kind": "animal",
     "module": "zwierzeta",
@@ -2689,6 +3445,18 @@ export const natureItems = [
     "photo": "assets/nature/koala.webp"
   },
   {
+    "id": "koza-anglonubijska",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "koza anglonubijska",
+    "band": 3,
+    "group": "ssak",
+    "like": "kozy",
+    "where": "hodowle",
+    "fact": "Koza anglonubijska ma bardzo długie, zwisające uszy i wypukły nos.",
+    "photo": "assets/nature/koza-anglonubijska.webp"
+  },
+  {
     "id": "krokodyl",
     "kind": "animal",
     "module": "zwierzeta",
@@ -2701,6 +3469,30 @@ export const natureItems = [
     "photo": "assets/nature/krokodyl.webp"
   },
   {
+    "id": "krowa-jersey",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "krowa jersey",
+    "band": 3,
+    "group": "ssak",
+    "like": "krowy",
+    "where": "wyspa Jersey i mleczarnie",
+    "fact": "Krowa jersey jest mniejsza i jasnobrązowa. Daje bardzo tłuste mleko.",
+    "photo": "assets/nature/krowa-jersey.webp"
+  },
+  {
+    "id": "kura-jedwabista",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "kura jedwabista",
+    "band": 3,
+    "group": "ptak",
+    "like": "kury",
+    "where": "kurniki",
+    "fact": "Kura jedwabista ma puszyste, włosowate pióra i często czarną skórę.",
+    "photo": "assets/nature/kura-jedwabista.webp"
+  },
+  {
     "id": "lama",
     "kind": "animal",
     "module": "zwierzeta",
@@ -2711,18 +3503,6 @@ export const natureItems = [
     "where": "Andy w Ameryce Południowej",
     "fact": "Lama nosi ładunki w górach i ma gęstą wełnę.",
     "photo": "assets/nature/lama.webp"
-  },
-  {
-    "id": "lew",
-    "kind": "animal",
-    "module": "zwierzeta",
-    "name": "lew",
-    "band": 3,
-    "group": "ssak",
-    "like": "kotowate",
-    "where": "sawanny Afryki",
-    "fact": "Lew żyje w stadzie, a samiec często ma gęstą grzywę.",
-    "photo": "assets/nature/lew.webp"
   },
   {
     "id": "mors",
@@ -2761,28 +3541,16 @@ export const natureItems = [
     "photo": "assets/nature/orka.webp"
   },
   {
-    "id": "panda",
+    "id": "owca-wrzosowka",
     "kind": "animal",
     "module": "zwierzeta",
-    "name": "panda",
+    "name": "owca wrzosówka",
     "band": 3,
     "group": "ssak",
-    "like": "niedzwiedzie",
-    "where": "górskie lasy Chin",
-    "fact": "Panda wielka je głównie bambus, choć należy do drapieżnych.",
-    "photo": "assets/nature/panda.webp"
-  },
-  {
-    "id": "papuga",
-    "kind": "animal",
-    "module": "zwierzeta",
-    "name": "papuga",
-    "band": 3,
-    "group": "ptak",
-    "like": "papugi",
-    "where": "lasy Ameryki Południowej",
-    "fact": "Ara ma mocny dziób i potrafi naśladować dźwięki.",
-    "photo": "assets/nature/papuga.webp"
+    "like": "owce",
+    "where": "Polska, wrzosowiska i łąki",
+    "fact": "Wrzosówka to polska owca o ciemnej, często siwej albo czarnej wełnie.",
+    "photo": "assets/nature/owca-wrzosowka.webp"
   },
   {
     "id": "paw",
@@ -2797,16 +3565,16 @@ export const natureItems = [
     "photo": "assets/nature/paw.webp"
   },
   {
-    "id": "pingwin",
+    "id": "ragdoll",
     "kind": "animal",
     "module": "zwierzeta",
-    "name": "pingwin",
+    "name": "ragdoll",
     "band": 3,
-    "group": "ptak",
-    "like": "pingwiny",
-    "where": "Antarktyda i zimne morza południa",
-    "fact": "Pingwin nie lata, ale świetnie pływa i nurkuje.",
-    "photo": "assets/nature/pingwin.webp"
+    "group": "ssak",
+    "like": "koty",
+    "where": "domy",
+    "fact": "Ragdoll to duży kot o niebieskich oczach i ciemniejszej masce na pyszczku. Nazwa znaczy szmaciana lalka.",
+    "photo": "assets/nature/ragdoll.webp"
   },
   {
     "id": "rekin",
@@ -2819,6 +3587,30 @@ export const natureItems = [
     "where": "oceany",
     "fact": "Rekin ma szkielet z chrząstki, a nie z kości.",
     "photo": "assets/nature/rekin.webp"
+  },
+  {
+    "id": "sfinks",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "sfinks",
+    "band": 3,
+    "group": "ssak",
+    "like": "koty",
+    "where": "domy",
+    "fact": "Sfinks prawie nie ma futra. Skóra jest ciepła, a uszy bardzo duże.",
+    "photo": "assets/nature/sfinks.webp"
+  },
+  {
+    "id": "shiba",
+    "kind": "animal",
+    "module": "zwierzeta",
+    "name": "shiba inu",
+    "band": 3,
+    "group": "ssak",
+    "like": "psy",
+    "where": "domy, pochodzi z Japonii",
+    "fact": "Shiba inu wygląda trochę jak mały lisek. Ma zakręcony ogon i stojące uszy.",
+    "photo": "assets/nature/shiba.webp"
   },
   {
     "id": "strus",
@@ -2845,30 +3637,6 @@ export const natureItems = [
     "photo": "assets/nature/szympans.webp"
   },
   {
-    "id": "slon",
-    "kind": "animal",
-    "module": "zwierzeta",
-    "name": "słoń",
-    "band": 3,
-    "group": "ssak",
-    "like": "slonie",
-    "where": "sawanny i lasy Afryki",
-    "fact": "Słoń chwyta pokarm trąbą i jest największym żyjącym zwierzęciem lądowym.",
-    "photo": "assets/nature/slon.webp"
-  },
-  {
-    "id": "tygrys",
-    "kind": "animal",
-    "module": "zwierzeta",
-    "name": "tygrys",
-    "band": 3,
-    "group": "ssak",
-    "like": "kotowate",
-    "where": "lasy i zarośla Azji",
-    "fact": "Tygrys ma pręgi, które pomagają mu ukryć się wśród traw i cieni.",
-    "photo": "assets/nature/tygrys.webp"
-  },
-  {
     "id": "wielblad",
     "kind": "animal",
     "module": "zwierzeta",
@@ -2893,28 +3661,28 @@ export const natureItems = [
     "photo": "assets/nature/wieloryb.webp"
   },
   {
-    "id": "zebra",
+    "id": "swinia-wietnamska",
     "kind": "animal",
     "module": "zwierzeta",
-    "name": "zebra",
+    "name": "świnia wietnamska",
     "band": 3,
     "group": "ssak",
-    "like": "koniowate",
-    "where": "sawanny Afryki",
-    "fact": "Każda zebra ma własny układ pasków, trochę jak odcisk palca.",
-    "photo": "assets/nature/zebra.webp"
+    "like": "swinie",
+    "where": "hodowle i domy",
+    "fact": "Świnia wietnamska jest mała, ciemna i ma obwisły brzuch.",
+    "photo": "assets/nature/swinia-wietnamska.webp"
   },
   {
-    "id": "zyrafa",
+    "id": "zolw",
     "kind": "animal",
     "module": "zwierzeta",
-    "name": "żyrafa",
+    "name": "żółw",
     "band": 3,
-    "group": "ssak",
-    "like": "zyrafy",
-    "where": "sawanny Afryki",
-    "fact": "Żyrafa ma bardzo długą szyję i sięga liści wysoko na drzewach.",
-    "photo": "assets/nature/zyrafa.webp"
+    "group": "gad",
+    "like": "zolwie",
+    "where": "ciepłe, suche okolice południowej Europy",
+    "fact": "Żółw chowa głowę i nogi do twardej skorupy.",
+    "photo": "assets/nature/zolw.webp"
   },
   {
     "id": "aksolotl",
@@ -3227,18 +3995,6 @@ export const natureItems = [
     "where": "lasy, w Polsce głównie na południowym wschodzie",
     "fact": "Żbik wygląda jak duży bury kot i ma puszysty ogon z ciemnymi pierścieniami.",
     "photo": "assets/nature/zbik.webp"
-  },
-  {
-    "id": "zolw",
-    "kind": "animal",
-    "module": "zwierzeta",
-    "name": "żółw",
-    "band": 4,
-    "group": "gad",
-    "like": "zolwie",
-    "where": "ciepłe, suche okolice południowej Europy",
-    "fact": "Żółw chowa głowę i nogi do twardej skorupy.",
-    "photo": "assets/nature/zolw.webp"
   }
 ];
 

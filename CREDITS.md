@@ -6,187 +6,216 @@ Naklejki w kolekcjach to oryginalne ilustracje tej gry.
 
 Zdjęcia w przedmiocie Przyroda pochodzą z Wikimedia Commons. Każdy plik został przeskalowany i zapisany jako WebP. Ta sama lista jest na ekranie **Autorzy zdjęć** w grze.
 
-- **bez czarny** — Willow, CC BY 2.5. [Źródło](https://commons.wikimedia.org/wiki/File:Sambucus_nigra_004.jpg). przeskalowane i zapisane jako WebP.
 - **brzoza** — Percita at Flickr, CC BY-SA 2.0. [Źródło](https://commons.wikimedia.org/wiki/File:Betula_pendula_Finland.jpg). przeskalowane i zapisane jako WebP.
-- **buk** — GooseCanada, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Fagus-sylvatica-cansiglio-forest-italy.jpg). przeskalowane i zapisane jako WebP.
 - **dąb** — NickShaforostoff, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Quercus_robur.jpg). przeskalowane i zapisane jako WebP.
-- **jesion** — MPF, CC BY 2.5. [Źródło](https://commons.wikimedia.org/wiki/File:Fraxinus_excelsior.jpg). przeskalowane i zapisane jako WebP.
-- **jodła** — Crusier, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Abies_alba_Wis%C5%82a_1.jpg). przeskalowane i zapisane jako WebP.
 - **kasztanowiec** — Marek Ślusarczyk ( Tupungato ) Photo gallery, CC BY 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:10_Pest_damage_-_horse-chestnut_leaf_miner_%28Cameraria_ohridella%29_in_Parma%2C_Italy.jpg). przeskalowane i zapisane jako WebP.
-- **klon** — Martin Bobka (= Martin120 ), CC BY-SA 2.5. [Źródło](https://commons.wikimedia.org/wiki/File:Spitz-Ahorn%28mbo%29.jpg). przeskalowane i zapisane jako WebP.
-- **leszczyna** — Lemmikkipuu, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Corylus_avellana.jpg). przeskalowane i zapisane jako WebP.
 - **lipa** — JoJan, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Tilia-cordata2.JPG). przeskalowane i zapisane jako WebP.
 - **sosna** — Mickaël Delcey ( Silverkey ), CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Skuleskogen_pine.jpg). przeskalowane i zapisane jako WebP.
 - **świerk** — Ivar Leidus, CC BY-SA 3.0 ee. [Źródło](https://commons.wikimedia.org/wiki/File:Kuusk_Keila-Paldiski_rdt_%C3%A4%C3%A4res.jpg). przeskalowane i zapisane jako WebP.
+- **bez czarny** — Willow, CC BY 2.5. [Źródło](https://commons.wikimedia.org/wiki/File:Sambucus_nigra_004.jpg). przeskalowane i zapisane jako WebP.
+- **buk** — GooseCanada, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Fagus-sylvatica-cansiglio-forest-italy.jpg). przeskalowane i zapisane jako WebP.
+- **jarzębina** — Eeno11, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Rowan_tree_20081002b.jpg). przeskalowane i zapisane jako WebP.
+- **jesion** — MPF, CC BY 2.5. [Źródło](https://commons.wikimedia.org/wiki/File:Fraxinus_excelsior.jpg). przeskalowane i zapisane jako WebP.
+- **jodła** — Crusier, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Abies_alba_Wis%C5%82a_1.jpg). przeskalowane i zapisane jako WebP.
+- **klon** — Martin Bobka (= Martin120 ), CC BY-SA 2.5. [Źródło](https://commons.wikimedia.org/wiki/File:Spitz-Ahorn%28mbo%29.jpg). przeskalowane i zapisane jako WebP.
+- **leszczyna** — Lemmikkipuu, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Corylus_avellana.jpg). przeskalowane i zapisane jako WebP.
+- **modrzew** — Dominicus Johannes Bergsma, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:L%27A_de_Bran%2C_%281798_m%29_Val_d%27Anniviers._Europese_larix_%28Larix_decidua%29_01.JPG). przeskalowane i zapisane jako WebP.
+- **orzech włoski** — Thesupermat, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Noyer_centenaire_en_automne.JPG). przeskalowane i zapisane jako WebP.
+- **topola** — MPF, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Populus_nigra_Italica.jpg). przeskalowane i zapisane jako WebP.
+- **tuja** — Spedona, Public domain. [Źródło](https://commons.wikimedia.org/wiki/File:Thuja_occidentalis.jpg). przeskalowane i zapisane jako WebP.
+- **wierzba** — MPF, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Salix_alba_leaves.jpg). przeskalowane i zapisane jako WebP.
 - **bambus** — Kamakura, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Bamboo_forest.jpg). przeskalowane i zapisane jako WebP.
 - **baobab** — Ferdinand Reus from Arnhem, Holland, CC BY-SA 2.0. [Źródło](https://commons.wikimedia.org/wiki/File:Baobab_and_elephant%2C_Tanzania.jpg). przeskalowane i zapisane jako WebP.
 - **bawełna** — H2O-C, Public domain. [Źródło](https://commons.wikimedia.org/wiki/File:CottonPlant.JPG). przeskalowane i zapisane jako WebP.
-- **cyprys** — Andloukakis, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:%CE%95%CE%B8%CE%BD%CE%B9%CE%BA%CF%8C%CF%82_%CE%94%CF%81%CF%85%CE%BC%CF%8C%CF%82_%CE%A3%CE%B1%CE%BC%CE%B1%CF%81%CE%B9%CE%AC%CF%82.jpg). przeskalowane i zapisane jako WebP.
+- **cyprys** — Paulo SP/ Wikimedia, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Alameda_de_ciprestes_no_Cemit%C3%A9rio_de_Santo_Ant%C3%B3nio,_Funchal,_Madeira_-_2014-12-26_-_DSC01367.jpg). przeskalowane i zapisane jako WebP.
 - **głóg** — Elstro, CC BY 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Hawthorn_fruit.JPG). przeskalowane i zapisane jako WebP.
 - **herbata** — AxelBoldt at en.wikipedia, Public domain. [Źródło](https://commons.wikimedia.org/wiki/File:Csinensis.jpg). przeskalowane i zapisane jako WebP.
-- **modrzew** — Dominicus Johannes Bergsma, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:L%27A_de_Bran%2C_%281798_m%29_Val_d%27Anniviers._Europese_larix_%28Larix_decidua%29_01.JPG). przeskalowane i zapisane jako WebP.
-- **orzech włoski** — Thesupermat, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Noyer_centenaire_en_automne.JPG). przeskalowane i zapisane jako WebP.
-- **topola** — Kenraiz, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Populus_nigra_kz1.jpg). przeskalowane i zapisane jako WebP.
-- **tuja** — Spedona, Public domain. [Źródło](https://commons.wikimedia.org/wiki/File:Thuja_occidentalis.jpg). przeskalowane i zapisane jako WebP.
-- **wierzba** — MPF, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Salix_alba_leaves.jpg). przeskalowane i zapisane jako WebP.
-- **cedr** — Olivier BEZES, CC BY 2.5. [Źródło](https://commons.wikimedia.org/wiki/File:C%C3%A8dre_du_Liban_Barouk_2005.jpg). przeskalowane i zapisane jako WebP.
 - **jawor** — Willow, CC BY 2.5. [Źródło](https://commons.wikimedia.org/wiki/File:Acer_pseudoplatanus_005.jpg). przeskalowane i zapisane jako WebP.
 - **kawa** — Marcelo Corrêa, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Coffee_Flowers.JPG). przeskalowane i zapisane jako WebP.
 - **magnolia** — William (Ned) Friedman, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Magnolia_sieboldii_flower_1.jpg). przeskalowane i zapisane jako WebP.
 - **miłorząb** — EecherplazGinkgo06.jpg : Cayambe derivative work: Ginkgotree ( talk ), CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:GINKGOBAUM-2.jpg). przeskalowane i zapisane jako WebP.
 - **oliwka** — en:User:Nickfraser, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Olivesfromjordan.jpg). przeskalowane i zapisane jako WebP.
 - **osika** — Šarūnas Šimkus, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:PopulusTremula001.JPG). przeskalowane i zapisane jako WebP.
-- **palma** — EgorovaSvetlana, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Coconut_palm.jpg). przeskalowane i zapisane jako WebP.
-- **platan** — Richard Croft, CC BY-SA 2.0. [Źródło](https://commons.wikimedia.org/wiki/File:Berkeley_Square_-_geograph.org.uk_-_911963.jpg). przeskalowane i zapisane jako WebP.
+- **palma daktylowa** — המתופף הקטן, Public domain. [Źródło](https://commons.wikimedia.org/wiki/File:Date_palm.jpg). przeskalowane i zapisane jako WebP.
+- **palma kokosowa** — பிருந்தா சுப்ரமணி, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Coconut_palm_tree.jpg). przeskalowane i zapisane jako WebP.
+- **platan** — Taken by Fanghong, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:PlatanusAcerifoliaTrunk.jpg). przeskalowane i zapisane jako WebP.
 - **robinia** — Pollinator at English Wikipedia, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Robina9146.JPG). przeskalowane i zapisane jako WebP.
 - **sekwoja** — Allie_Caulfield from Germany, CC BY 2.0. [Źródło](https://commons.wikimedia.org/wiki/File:Sequoia_sempervirens_Big_Basin_Redwoods_State_Park_4.jpg). przeskalowane i zapisane jako WebP.
-- **wiąz** — Christian Fischer, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:UlmusLaevis1%2B2.jpg). przeskalowane i zapisane jako WebP.
-- **cis** — Didier Descouens, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Taxus_baccata_MHNT.jpg). przeskalowane i zapisane jako WebP.
-- **daglezja** — Walter Siegmund (talk), CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Pseudotsuga_menziesii_4584.JPG). przeskalowane i zapisane jako WebP.
+- **wiąz** — Eric Collin. Original uploader was Ptelea at en.wikipedia, GFDL. [Źródło](https://commons.wikimedia.org/wiki/File:Blismes_elm_2007.jpg). przeskalowane i zapisane jako WebP.
+- **cedr** — Olivier BEZES, CC BY 2.5. [Źródło](https://commons.wikimedia.org/wiki/File:C%C3%A8dre_du_Liban_Barouk_2005.jpg). przeskalowane i zapisane jako WebP.
+- **cis** — Jokot021, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File%3ATaxus_baccata_fruit.jpg). przeskalowane i zapisane jako WebP.
+- **daglezja** — Luis Apiolaza, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Douglas_fir_cone.jpg). przeskalowane i zapisane jako WebP.
 - **eukaliptus** — Ian Brooker and David Kleinig, CC BY 3.0 au. [Źródło](https://commons.wikimedia.org/wiki/File:Eucalyptus_globulus_subsp._maidenii.jpg). przeskalowane i zapisane jako WebP.
 - **grab** — Willow, CC BY 2.5. [Źródło](https://commons.wikimedia.org/wiki/File:Carpinus_betulus_-_Hunsr%C3%BCck_001.jpg). przeskalowane i zapisane jako WebP.
-- **jarzębina** — Eeno11, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Rowan_tree_20081002b.jpg). przeskalowane i zapisane jako WebP.
 - **jałowiec** — Rasbak at Dutch Wikipedia, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Jeneverbes.jpg). przeskalowane i zapisane jako WebP.
 - **limba** — Tigerente at German Wikipedia, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Zirbe01.jpg). przeskalowane i zapisane jako WebP.
 - **mamutowiec** — Mike Murphy ( talk · contribs ), CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Grizzly_Giant_Mariposa_Grove.jpg). przeskalowane i zapisane jako WebP.
 - **morwa** — Emőke Dénes, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Rosales_-_Morus_alba_-_3.jpg). przeskalowane i zapisane jako WebP.
 - **olsza** — AnRo0002, CC0. [Źródło](https://commons.wikimedia.org/wiki/File:20120904Alnus_glutinosa01.jpg). przeskalowane i zapisane jako WebP.
 - **wrzos** — Aqwis ( Aqwis ), CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:CallunaVulgaris.jpg). przeskalowane i zapisane jako WebP.
-- **bez lilak** — Jjron, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Lilac_Flower%26Leaves%2C_SC%2C_Vic%2C_13.10.2007.jpg). przeskalowane i zapisane jako WebP.
 - **bratek** — Tom.k, CC BY-SA 2.5. [Źródło](https://commons.wikimedia.org/wiki/File:Viola_tricolor.jpg). przeskalowane i zapisane jako WebP.
-- **chaber** — Orikrin1998, CC BY 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Centaurea_cyanus_flower_001.jpg). przeskalowane i zapisane jako WebP.
-- **chryzantema** — WXchaser, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Chrysanthemumclose.jpg). przeskalowane i zapisane jako WebP.
 - **koniczyna** — Ivar Leidus, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Trifolium_pratense_-_Keila2.jpg). przeskalowane i zapisane jako WebP.
 - **mniszek** — Steven Pavlov, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Dandelion_flower_head_%282008-05-04_pic02%29.jpg). przeskalowane i zapisane jako WebP.
 - **róża** — Stan Shebs, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Rosa_rubiginosa_1.jpg). przeskalowane i zapisane jako WebP.
 - **stokrotka** — Stefan.lefnaer, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Bellis_perennis_sl1.jpg). przeskalowane i zapisane jako WebP.
 - **słonecznik** — Kor!An (Корзун Андрей), CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Helianthus_annuus_%28cultivar%29_02.jpg). przeskalowane i zapisane jako WebP.
 - **tulipan** — Dina L, CC0. [Źródło](https://commons.wikimedia.org/wiki/File:%D7%A6%D7%91%D7%A2%D7%95%D7%A0%D7%99%D7%9D.JPG). przeskalowane i zapisane jako WebP.
+- **aksamitka** — Ezhuttukari, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Tagetes_erecta_chendumalli_chedi.jpg). przeskalowane i zapisane jako WebP.
+- **bez lilak** — Jjron, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Lilac_Flower%26Leaves%2C_SC%2C_Vic%2C_13.10.2007.jpg). przeskalowane i zapisane jako WebP.
+- **chaber** — Orikrin1998, CC BY 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Centaurea_cyanus_flower_001.jpg). przeskalowane i zapisane jako WebP.
+- **chryzantema** — WXchaser, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Chrysanthemumclose.jpg). przeskalowane i zapisane jako WebP.
 - **fiołek** — Fritz Geller-Grimm, CC BY-SA 2.5. [Źródło](https://commons.wikimedia.org/wiki/File:Viola_odorata_fg01.JPG). przeskalowane i zapisane jako WebP.
 - **forsycja** — Seha bs, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Forsythia_flower.JPG). przeskalowane i zapisane jako WebP.
 - **goździk** — 草花写真館, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:W_carnation4051.jpg). przeskalowane i zapisane jako WebP.
 - **hiacynt** — Plantman, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Hyacinth_flower.jpg). przeskalowane i zapisane jako WebP.
 - **hortensja** — belvedere04, CC BY 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:%28Natural%29_Hydrangea_macrophylla%2C_Iwafune%2C_Isumi%2C_Chiba%2C_Japan_2.jpg). przeskalowane i zapisane jako WebP.
+- **krokus** — Generalrelative, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Crocus_vernus_with_bee.jpg). przeskalowane i zapisane jako WebP.
 - **lawenda** — JLPC, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Lavande_off_FR_2012.jpg). przeskalowane i zapisane jako WebP.
 - **lilia** — Zachi Evenor, CC BY 2.0. [Źródło](https://commons.wikimedia.org/wiki/File:ShoshanTzachor-2-wiki-Zachi-Evenor.jpg). przeskalowane i zapisane jako WebP.
 - **mak** — Kieran Roy Powell, CC BY 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Papaver_rhoeas_Lincolnshire_2026.jpg). przeskalowane i zapisane jako WebP.
 - **nagietek** — Betty Cai, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Calendula_officinalis%2C_pot_marigold.JPG). przeskalowane i zapisane jako WebP.
 - **narcyz** — BerndH, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Narcissus_pseudonarcissus_flower_300303.jpg). przeskalowane i zapisane jako WebP.
+- **niezapominajka** — Kev22, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Myosotis_sylvatica_03.jpg). przeskalowane i zapisane jako WebP.
+- **pelargonia** — Juni from Kyoto, Japan, CC BY 2.0. [Źródło](https://commons.wikimedia.org/wiki/File:Pelargonium_%C3%97_hortorum.jpg). przeskalowane i zapisane jako WebP.
+- **przebiśnieg** — Caroig, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Galanthus_nivalis.jpg). przeskalowane i zapisane jako WebP.
+- **rumianek** — Alvesgaspar, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Matricaria_February_2008-1.jpg). przeskalowane i zapisane jako WebP.
+- **falenopsis** — Rollopack, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File%3APhalaenopsis_cultivars.jpg). przeskalowane i zapisane jako WebP.
 - **grzybienie** — Jacek Halicki, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:2016_Kwiat_grzybieni_bia%C5%82ych_2.jpg). przeskalowane i zapisane jako WebP.
 - **kaczeniec** — Jasper33, Public domain. [Źródło](https://commons.wikimedia.org/wiki/File:Caltha_palustris_plant.JPG). przeskalowane i zapisane jako WebP.
-- **kaktus** — WClarke, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Carnegiea_gigantea_in_Saguaro_National_Park_near_Tucson%2C_Arizona_during_November_%2858%29.jpg). przeskalowane i zapisane jako WebP.
+- **kaktus saguaro** — WClarke, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Carnegiea_gigantea_in_Saguaro_National_Park_near_Tucson%2C_Arizona_during_November_%2858%29.jpg). przeskalowane i zapisane jako WebP.
 - **lotos** — T.Voekler, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Sacred_lotus_Nelumbo_nucifera.jpg). przeskalowane i zapisane jako WebP.
 - **malwa** — PJDespa, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Alcea_rosea_purple.jpg). przeskalowane i zapisane jako WebP.
-- **mieczyk** — Jean-Pol GRANDMONT, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:0_Gladiolus_italicus_-_Samo%C3%ABns_%281%29.JPG). przeskalowane i zapisane jako WebP.
+- **mieczyk** — 3268zauber, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Gartengladiole_apricot.JPG). przeskalowane i zapisane jako WebP.
 - **nasturcja** — George Chernilevsky, Public domain. [Źródło](https://commons.wikimedia.org/wiki/File:Tropaeolum_majus_2005_G1.jpg). przeskalowane i zapisane jako WebP.
-- **niezapominajka** — Kev22, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Myosotis_sylvatica_03.jpg). przeskalowane i zapisane jako WebP.
-- **pelargonia** — Andrew massyn, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Pelargonium_cucullatum_Contour_Path_Rhodes_Mem.JPG). przeskalowane i zapisane jako WebP.
-- **rumianek** — Alvesgaspar, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Matricaria_February_2008-1.jpg). przeskalowane i zapisane jako WebP.
-- **aksamitka** — Ezhuttukari, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Tagetes_erecta_chendumalli_chedi.jpg). przeskalowane i zapisane jako WebP.
 - **dalia** — Marktee1, CC BY 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:3265_ALOHA_%28BRIDGE_VIEW%29.jpg). przeskalowane i zapisane jako WebP.
 - **irys** — User:GinoMM, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Iris_Germanica_2012-2.jpg). przeskalowane i zapisane jako WebP.
 - **konwalia** — Ivar Leidus, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Convallaria_majalis_inflorescence_-_Keila.jpg). przeskalowane i zapisane jako WebP.
-- **krokus** — Generalrelative, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Crocus_vernus_with_bee.jpg). przeskalowane i zapisane jako WebP.
-- **orchidea** — Javier martin, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Phalaenopsis_philippinensis_NationalOrchidGarden-Singapore.jpg). przeskalowane i zapisane jako WebP.
 - **piwonia** — Taken by Fanghong, CC BY 2.5. [Źródło](https://commons.wikimedia.org/wiki/File:PaeoniaSuffruticosa7.jpg). przeskalowane i zapisane jako WebP.
-- **przebiśnieg** — Caroig, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Galanthus_nivalis.jpg). przeskalowane i zapisane jako WebP.
 - **sasanka** — Bernard DUPONT from FRANCE, CC BY-SA 2.0. [Źródło](https://commons.wikimedia.org/wiki/File:Pasque_Flower_%28Pulsatilla_vulgaris%29_%2817022184800%29.jpg). przeskalowane i zapisane jako WebP.
 - **wrzosiec** — Heinz Staudacher, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Schneeheide_%28Erica_herbacea%29_im_Schnee.jpg). przeskalowane i zapisane jako WebP.
-- **agrest** — Factumquintus, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Stachelbeeren.jpg). przeskalowane i zapisane jako WebP.
 - **arbuz** — Fred Hsu ( Wikipedia:User:Fred Hsu on en.wikipedia ), CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Taiwan_2009_Tainan_City_Organic_Farm_Watermelon_FRD_7962.jpg). przeskalowane i zapisane jako WebP.
-- **borówka** — Ilena from Perth, Australia, CC BY-SA 2.0. [Źródło](https://commons.wikimedia.org/wiki/File:Bilberry.jpg). przeskalowane i zapisane jako WebP.
+- **banan Cavendish** — Augustus Binu : flickr, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Cavendish_Banana_DS.jpg). przeskalowane i zapisane jako WebP.
 - **gruszka** — Keith Weller, Public domain. [Źródło](https://commons.wikimedia.org/wiki/File:Pears.jpg). przeskalowane i zapisane jako WebP.
-- **jabłko** — Agricultural Research Service (Research agent of United States Department of Agriculture ), Public domain. [Źródło](https://commons.wikimedia.org/wiki/File:95apple.jpeg). przeskalowane i zapisane jako WebP.
-- **jeżyna** — Ragesoss, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Ripe%2C_ripening%2C_and_green_blackberries.jpg). przeskalowane i zapisane jako WebP.
+- **jabłko Golden** — Ivar Leidus, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Golden_Delicious_apples.jpg). przeskalowane i zapisane jako WebP.
+- **jabłko Granny Smith** — Josheeb, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Granny_Smith_apple.jpg). przeskalowane i zapisane jako WebP.
+- **jabłko Szampion** — User:MarkusHagenlocher, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Malus-Shampion.jpg). przeskalowane i zapisane jako WebP.
 - **malina** — Ivar Leidus, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Raspberries_%28Rubus_idaeus%29.jpg). przeskalowane i zapisane jako WebP.
-- **mandarynka** — 4028mdk09, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Citrus_reticulata_April_2013_Nordbaden.JPG). przeskalowane i zapisane jako WebP.
 - **truskawka** — Ivar Leidus, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Garden_strawberry_%28Fragaria_%C3%97_ananassa%29_single2.jpg). przeskalowane i zapisane jako WebP.
-- **ananas** — Suniltg at Malayalam Wikipedia, CC BY 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:%E0%B4%95%E0%B5%88%E0%B4%A4%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95.jpg). przeskalowane i zapisane jako WebP.
-- **aronia** — manfred.sause@volloeko.de, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Aronia_melanocarpa_cv_Rubina_P1020524.JPG). przeskalowane i zapisane jako WebP.
-- **banan** — TimothyPilgrim, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Bananavarieties.jpg). przeskalowane i zapisane jako WebP.
+- **agrest** — Factumquintus, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Stachelbeeren.jpg). przeskalowane i zapisane jako WebP.
+- **banan czerwony** — Genet, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Musa_acuminata_%28AAA_Group%29_%27Red_Dacca%27_-_red_banana.jpg). przeskalowane i zapisane jako WebP.
+- **borówka** — Ilena from Perth, Australia, CC BY-SA 2.0. [Źródło](https://commons.wikimedia.org/wiki/File:Bilberry.jpg). przeskalowane i zapisane jako WebP.
+- **brzoskwinia** — Jack Dykinga, USDA, Public domain. [Źródło](https://commons.wikimedia.org/wiki/File:Autumn_Red_peaches.jpg). przeskalowane i zapisane jako WebP.
+- **czereśnia** — spurekar, CC BY 2.0. [Źródło](https://commons.wikimedia.org/wiki/File:Cherry_season_%2848216568227%29.jpg). przeskalowane i zapisane jako WebP.
+- **jabłko Red Delicious** — Apple and Pear Australia Ltd, CC BY 2.0. [Źródło](https://commons.wikimedia.org/wiki/File:Red_Delicious_Apple_2008.jpg). przeskalowane i zapisane jako WebP.
+- **jeżyna** — Ragesoss, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Ripe%2C_ripening%2C_and_green_blackberries.jpg). przeskalowane i zapisane jako WebP.
+- **mandarynka** — 4028mdk09, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Citrus_reticulata_April_2013_Nordbaden.JPG). przeskalowane i zapisane jako WebP.
 - **melon** — Seth Vidal, CC BY-SA 2.0. [Źródło](https://commons.wikimedia.org/wiki/File:Muskmelon.jpg). przeskalowane i zapisane jako WebP.
+- **morela** — Fir0002, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Apricots.jpg). przeskalowane i zapisane jako WebP.
 - **porzeczka** — Thue, Public domain. [Źródło](https://commons.wikimedia.org/wiki/File:Ribes_rubrum_1.jpg). przeskalowane i zapisane jako WebP.
 - **poziomka** — Ivar Leidus, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Fragaria_vesca_-_metsmaasikas.jpg). przeskalowane i zapisane jako WebP.
-- **winogrono** — Vyacheslav Argenberg, CC BY 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Grapes%2C_Rostov-on-Don%2C_Russia.jpg). przeskalowane i zapisane jako WebP.
+- **winogrono ciemne** — Liridon, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Black_grape.jpg). przeskalowane i zapisane jako WebP.
+- **winogrono jasne** — nlitement, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Green_grapes.jpg). przeskalowane i zapisane jako WebP.
 - **wiśnia** — Kai-Martin Knaak, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Sauerkirschen.jpg). przeskalowane i zapisane jako WebP.
 - **śliwka** — Ivar Leidus, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Plums_African_Rose_-_whole%2C_halved_and_slice.jpg). przeskalowane i zapisane jako WebP.
-- **awokado** — B.navez, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Persea_americana_fruit_2.JPG). przeskalowane i zapisane jako WebP.
+- **ananas** — Suniltg at Malayalam Wikipedia, CC BY 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:%E0%B4%95%E0%B5%88%E0%B4%A4%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95.jpg). przeskalowane i zapisane jako WebP.
 - **cytryna** — Elena Chochkova, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:P1030323.JPG). przeskalowane i zapisane jako WebP.
 - **czarna porzeczka** — Jerzy Opioła, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Ribes_nigrum_a1.JPG). przeskalowane i zapisane jako WebP.
 - **grejpfrut** — Ivar Leidus, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Grapefruits_-_whole-halved-segments.jpg). przeskalowane i zapisane jako WebP.
+- **kiwi** — André Karwath aka Aka, CC BY-SA 2.5. [Źródło](https://commons.wikimedia.org/wiki/File:Kiwi_aka.jpg). przeskalowane i zapisane jako WebP.
 - **kokos** — Tom Woodward from Richmond, VA, US, CC BY-SA 2.0. [Źródło](https://commons.wikimedia.org/wiki/File:Brokencoconut.jpg). przeskalowane i zapisane jako WebP.
 - **limonka** — Prosthetic Head, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Lime_Blossom.jpg). przeskalowane i zapisane jako WebP.
 - **mango** — Ivar Leidus, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Mangos_-_single_and_halved.jpg). przeskalowane i zapisane jako WebP.
+- **nektarynka** — Martin Möller, CC BY-SA 2.0 de. [Źródło](https://commons.wikimedia.org/wiki/File:Nectarine.jpg). przeskalowane i zapisane jako WebP.
+- **plantan** — Daegis, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File%3APlantains.jpg). przeskalowane i zapisane jako WebP.
 - **pomarańcza** — Ivar Leidus, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Oranges_-_whole-halved-segment.jpg). przeskalowane i zapisane jako WebP.
 - **żurawina** — Photo by Keith Weller, Public domain. [Źródło](https://commons.wikimedia.org/wiki/File:Cranberry_bog.jpg). przeskalowane i zapisane jako WebP.
-- **brzoskwinia** — Jack Dykinga, USDA, Public domain. [Źródło](https://commons.wikimedia.org/wiki/File:Autumn_Red_peaches.jpg). przeskalowane i zapisane jako WebP.
-- **czereśnia** — spurekar, CC BY 2.0. [Źródło](https://commons.wikimedia.org/wiki/File:Cherry_season_%2848216568227%29.jpg). przeskalowane i zapisane jako WebP.
+- **aronia** — manfred.sause@volloeko.de, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Aronia_melanocarpa_cv_Rubina_P1020524.JPG). przeskalowane i zapisane jako WebP.
+- **awokado** — B.navez, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Persea_americana_fruit_2.JPG). przeskalowane i zapisane jako WebP.
 - **daktyl** — Nepenthes, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Dates005.jpg). przeskalowane i zapisane jako WebP.
 - **figa** — Eric Hunt, CC BY-SA 2.5. [Źródło](https://commons.wikimedia.org/wiki/File:Figs.jpg). przeskalowane i zapisane jako WebP.
 - **granat** — Augustus Binu : flickr, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Pomegranate_Juice_%282019%29.jpg). przeskalowane i zapisane jako WebP.
-- **kiwi** — André Karwath aka Aka, CC BY-SA 2.5. [Źródło](https://commons.wikimedia.org/wiki/File:Kiwi_aka.jpg). przeskalowane i zapisane jako WebP.
-- **morela** — Fir0002, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Apricots.jpg). przeskalowane i zapisane jako WebP.
-- **papaja** — Hardyplants, CC0. [Źródło](https://commons.wikimedia.org/wiki/File:Fruit_of_papaya.jpg). przeskalowane i zapisane jako WebP.
+- **papaja** — Maksym Kozlenko, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File%3APapaya_cut_half.jpg). przeskalowane i zapisane jako WebP.
 - **pigwa** — SAplants, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Cydonia_oblonga_%27Portugal%27_5Dsr_2392.jpg). przeskalowane i zapisane jako WebP.
-- **cebula** — Colin, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Mixed_onions.jpg). przeskalowane i zapisane jako WebP.
-- **kapusta** — Bill Tarpenning, Public domain. [Źródło](https://commons.wikimedia.org/wiki/File:Cabbage.jpg). przeskalowane i zapisane jako WebP.
-- **kukurydza** — Kenogenic, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Maize_plant.jpg). przeskalowane i zapisane jako WebP.
-- **marchew** — Evan-Amos, Public domain. [Źródło](https://commons.wikimedia.org/wiki/File:Vegetable-Carrot-Bundle-wStalks.jpg). przeskalowane i zapisane jako WebP.
-- **ogórek** — Stephen Ausmus, USDA ARS, Public domain. [Źródło](https://commons.wikimedia.org/wiki/File:ARS_cucumber.jpg). przeskalowane i zapisane jako WebP.
-- **pomidor** — Softeis, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Tomato_je.jpg). przeskalowane i zapisane jako WebP.
+- **cebula czerwona** — Svklimkin, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Red_onions_11.jpg). przeskalowane i zapisane jako WebP.
+- **cebula żółta** — Jon Sullivan, Public domain. [Źródło](https://commons.wikimedia.org/wiki/File:YellowOnions.jpg). przeskalowane i zapisane jako WebP.
+- **kapusta biała** — Selimee, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File%3AWhite_cabbage.jpg). przeskalowane i zapisane jako WebP.
+- **kukurydza** — The original Uploader was wstoakLL at English Wikipedia, Public domain. [Źródło](https://commons.wikimedia.org/wiki/File%3AVegCorn.jpg). przeskalowane i zapisane jako WebP.
+- **marchew pomarańczowa** — Evan-Amos, Public domain. [Źródło](https://commons.wikimedia.org/wiki/File:Vegetable-Carrot-Bundle-wStalks.jpg). przeskalowane i zapisane jako WebP.
+- **ogórek sałatkowy** — Prathyush Thomas, GFDL 1.2. [Źródło](https://commons.wikimedia.org/wiki/File:Cucumber_BNC.jpg). przeskalowane i zapisane jako WebP.
+- **papryka czerwona** — AntanO, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Red_bell_pepper.jpg). przeskalowane i zapisane jako WebP.
+- **papryka żółta** — Nanjil Bala, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Yellow_bell_pepper.jpg). przeskalowane i zapisane jako WebP.
+- **pomidor koktajlowy** — Luc Viatour, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Tomates_cerises_Luc_Viatour.jpg). przeskalowane i zapisane jako WebP.
 - **pszenica** — kallerna, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Vehn%C3%A4pelto_6.jpg). przeskalowane i zapisane jako WebP.
 - **rzodkiewka** — Self, en:User:Jengod, Public domain. [Źródło](https://commons.wikimedia.org/wiki/File:Radish_3371103037_4ab07db0bf_o.jpg). przeskalowane i zapisane jako WebP.
-- **sałata** — en:User:Geographer, CC BY 1.0. [Źródło](https://commons.wikimedia.org/wiki/File:Iceberg_lettuce_in_SB.jpg). przeskalowane i zapisane jako WebP.
-- **ziemniak** — Scott Bauer, USDA ARS, Public domain. [Źródło](https://commons.wikimedia.org/wiki/File:Patates.jpg). przeskalowane i zapisane jako WebP.
+- **sałata masłowa** — CNEcija12345, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Butterhead_lettuce.jpg). przeskalowane i zapisane jako WebP.
+- **ziemniak żółty** — University of Guelph, CC0. [Źródło](https://commons.wikimedia.org/wiki/File:Yukon-gold-potatoes.jpg). przeskalowane i zapisane jako WebP.
+- **brokuł** — Todayle, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Green_Broccoli_Vegetable_on_Brown_Wooden_Table.jpg). przeskalowane i zapisane jako WebP.
 - **burak** — BriannaWalther, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Detroitdarkredbeets.png). przeskalowane i zapisane jako WebP.
-- **cukinia** — Evan-Amos, Public domain. [Źródło](https://commons.wikimedia.org/wiki/File:CSA-Striped-Zucchini.jpg). przeskalowane i zapisane jako WebP.
+- **cukinia** — Evan-Amos, Public domain. [Źródło](https://commons.wikimedia.org/wiki/File%3AZucchini-Whole.jpg). przeskalowane i zapisane jako WebP.
 - **czosnek** — Billjones94, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:A_garlic_clove_and_its_head.jpg). przeskalowane i zapisane jako WebP.
-- **dynia** — Infrogmation of New Orleans, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:FrenchMarketPumpkinsB.jpg). przeskalowane i zapisane jako WebP.
+- **dynia zwyczajna** — Infrogmation of New Orleans, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:FrenchMarketPumpkinsB.jpg). przeskalowane i zapisane jako WebP.
 - **fasola** — Rasbak, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Snijboon_peulen_Phaseolus_vulgaris.jpg). przeskalowane i zapisane jako WebP.
 - **groch** — Rasbak, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Doperwt_rijserwt_peulen_Pisum_sativum.jpg). przeskalowane i zapisane jako WebP.
+- **kalafior** — Coyau, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Chou-fleur_02.jpg). przeskalowane i zapisane jako WebP.
 - **kapusta czerwona** — KENPEI, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Brassica_oleracea_var_capitata_Rubyball.jpg). przeskalowane i zapisane jako WebP.
-- **koper** — AnRo0002, CC0. [Źródło](https://commons.wikimedia.org/wiki/File:20141003Anethum_graveolens.jpg). przeskalowane i zapisane jako WebP.
-- **papryka** — Kham Tran - www.khamtran.com, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Green-Yellow-Red-Pepper-2009.jpg). przeskalowane i zapisane jako WebP.
+- **kapusta włoska** — Evelyn Gunn, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Savoy_Cabbage.jpg). przeskalowane i zapisane jako WebP.
+- **koper** — Nikolaos, Public domain. [Źródło](https://commons.wikimedia.org/wiki/File:Dill.jpg). przeskalowane i zapisane jako WebP.
+- **korniszon** — Schlaghecken Josef, CC BY 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Gurken_Freiland_Einlegegurken-Josef_Schlaghecken.jpg). przeskalowane i zapisane jako WebP.
+- **marchew fioletowa** — ProjectManhattan, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Purple_carots.jpg). przeskalowane i zapisane jako WebP.
+- **marchew żółta** — MOs810, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Yellow_carrot_from_Poznan.jpg). przeskalowane i zapisane jako WebP.
+- **papryka zielona** — Flixtey, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Green_Pepper.jpg). przeskalowane i zapisane jako WebP.
 - **pietruszka** — Tharish, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Parsley100.jpg). przeskalowane i zapisane jako WebP.
+- **pomidor malinowy** — David.moreno72, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Brandywine-Tomato.jpg). przeskalowane i zapisane jako WebP.
+- **por** — Björn König, CC0. [Źródło](https://commons.wikimedia.org/wiki/File:Leek.jpg). przeskalowane i zapisane jako WebP.
+- **sałata lodowa** — Rasbak 13:13, 20 May 2007 (UTC), CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Iceberg_lettuce_%28IJssla_krop%29.jpg). przeskalowane i zapisane jako WebP.
+- **sałata rzymska** — Rainer Zenz, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File%3ARomaine_lettuce.jpg). przeskalowane i zapisane jako WebP.
+- **szalotka** — Amuzujoe, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Shallot.jpg). przeskalowane i zapisane jako WebP.
+- **szczypiorek** — Hampus Nilsson, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Chives.jpg). przeskalowane i zapisane jako WebP.
+- **szpinak** — Nillerdk, CC BY 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Spinach_leaves.jpg). przeskalowane i zapisane jako WebP.
+- **ziemniak czerwony** — Albertinon, CC BY 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Red_potatoes.jpg). przeskalowane i zapisane jako WebP.
 - **bakłażan** — Joydeep, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Solanum_melongena_24_08_2012_%281%29.JPG). przeskalowane i zapisane jako WebP.
 - **batat** — Llez, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Ipomoea_batatas_006.JPG). przeskalowane i zapisane jako WebP.
 - **brukselka** — Eric Hunt, CC BY 2.5. [Źródło](https://commons.wikimedia.org/wiki/File:Brussels_sprout_closeup.jpg). przeskalowane i zapisane jako WebP.
-- **bób** — Honeyhuyue, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Vicia_faba.jpg). przeskalowane i zapisane jako WebP.
-- **chrzan** — Pethan, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Armoracia_rusticana.jpg). przeskalowane i zapisane jako WebP.
-- **jarmuż** — Rasbak, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Boerenkool.jpg). przeskalowane i zapisane jako WebP.
+- **bób** — Kamalimaddy, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Broad_beans.jpg). przeskalowane i zapisane jako WebP.
 - **kalarepa** — Unknown, CC0. [Źródło](https://commons.wikimedia.org/wiki/File:Brassica_oleracea_var._gongylodes_%28kohlrabi%29.jpg). przeskalowane i zapisane jako WebP.
-- **por** — Amada44, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Leek_on_white_background_-_0947.jpg). przeskalowane i zapisane jako WebP.
-- **szczypiorek** — Ivar Leidus, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Allium_schoenoprasum_-_Bombus_lapidarius_-_Tootsi.jpg). przeskalowane i zapisane jako WebP.
-- **szpinak** — Rasbak, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Spinacia_oleracea_Spinazie_bloeiend.jpg). przeskalowane i zapisane jako WebP.
-- **brokuł** — Rasbak, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Broccoli_bloem.jpg). przeskalowane i zapisane jako WebP.
-- **kabaczek** — BetacommandBot, Public domain. [Źródło](https://commons.wikimedia.org/wiki/File:PetitPanSquash.jpg). przeskalowane i zapisane jako WebP.
-- **kalafior** — Coyau, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Chou-fleur_02.jpg). przeskalowane i zapisane jako WebP.
-- **pasternak** — Skogkatten, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Parsnip_flowering_second_year%2C_June_2016.jpg). przeskalowane i zapisane jako WebP.
+- **papryczka chili** — Ashoka Jegroo, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File%3AA_Fat_Red_Cayenne_Pepper.jpg). przeskalowane i zapisane jako WebP.
+- **pomidor bawole serce** — KVDP, Public domain. [Źródło](https://commons.wikimedia.org/wiki/File%3ACoeurDeBoeuf_Tomato.JPG). przeskalowane i zapisane jako WebP.
 - **rabarbar** — Dieter Weber ( User:Uellue ), CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Rheum_rhabarbarum.2006-04-27.uellue.jpg). przeskalowane i zapisane jako WebP.
-- **rukola** — Whut, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Eruca_sativa.jpg). przeskalowane i zapisane jako WebP.
 - **ryż** — China News Service, CC BY 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:20201102.Hengnan.Hybrid_rice_Sanyou-1.6.jpg). przeskalowane i zapisane jako WebP.
-- **rzepa** — thebittenword.com, CC BY 2.0. [Źródło](https://commons.wikimedia.org/wiki/File:Turnip_2622027.jpg). przeskalowane i zapisane jako WebP.
 - **seler** — DocteurCosmos, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:C%C3%A9leri-rave-fendu.jpg). przeskalowane i zapisane jako WebP.
 - **szparagi** — Evan-Amos, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Asparagus-Bundle.jpg). przeskalowane i zapisane jako WebP.
+- **chrzan** — Fructibus, CC0. [Źródło](https://commons.wikimedia.org/wiki/File:Horseradish_A.jpg). przeskalowane i zapisane jako WebP.
+- **jarmuż** — Rasbak, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Boerenkool.jpg). przeskalowane i zapisane jako WebP.
+- **kabaczek** — Renee Comet, Public domain. [Źródło](https://commons.wikimedia.org/wiki/File:Yellow_squash.jpg). przeskalowane i zapisane jako WebP.
+- **pasternak** — Tiia Monto, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Parsnip.jpg). przeskalowane i zapisane jako WebP.
+- **rukola** — Photo by Eric Bear Albrecht, Public domain. [Źródło](https://commons.wikimedia.org/wiki/File:Arugula.jpg). przeskalowane i zapisane jako WebP.
+- **rzepa** — thebittenword.com, CC BY 2.0. [Źródło](https://commons.wikimedia.org/wiki/File:Turnip_2622027.jpg). przeskalowane i zapisane jako WebP.
 - **biedronka** — Photographer: Dominik Stodulski Graphic Processing: User:MathKnight, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:7-Spotted-Ladybug-Coccinella-septempunctata-sq1.jpg). przeskalowane i zapisane jako WebP.
 - **bocian** — Charles J. Sharp, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:White_stork_%28Ciconia_ciconia%29_Bia%C5%82owieza.jpg). przeskalowane i zapisane jako WebP.
+- **dalmatyńczyk** — Bradlien, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Sun_Dog_Dalmatian.jpg). przeskalowane i zapisane jako WebP.
 - **dzik** — Valentin Panzirsch, CC BY-SA 3.0 at. [Źródło](https://commons.wikimedia.org/wiki/File:Wildschwein%2C_N%C3%A4he_Pulverstampftor_%28cropped%29.jpg). przeskalowane i zapisane jako WebP.
 - **gołąb** — william_stephens, CC BY 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Columba_livia_%28Rock_Dove%2C_wild%29%2C_Duncansby_Head%2C_Caithness%2C_Scotland_1.jpg). przeskalowane i zapisane jako WebP.
-- **gęś** — Diliff, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Greylag_Goose_-_St_James%27s_Park%2C_London_-_Nov_2006.jpg). przeskalowane i zapisane jako WebP.
+- **husky syberyjski** — xJaM ( talk · contribs ), CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Husky_L.jpg). przeskalowane i zapisane jako WebP.
+- **jamnik** — Katemil94, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:%EB%8B%A5%EC%8A%A4%ED%9B%88%ED%8A%B8%28%EB%8B%A8%EB%AA%A8%EC%A2%85%29_%28Dachshund_%28Short%29%29.jpg). przeskalowane i zapisane jako WebP.
 - **jeleń** — Lviatour, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Cervus_elaphus_Luc_Viatour_6.jpg). przeskalowane i zapisane jako WebP.
 - **jeż** — Jörg Hempel, CC BY-SA 2.0 de. [Źródło](https://commons.wikimedia.org/wiki/File:Erinaceus_europaeus_LC0119.jpg). przeskalowane i zapisane jako WebP.
-- **kaczka** — This picture was realized by Richard Bartz by using a Canon EF 70-300mm f/4-5.6 IS USM Lens, CC BY-SA 2.5. [Źródło](https://commons.wikimedia.org/wiki/File:Anas_platyrhynchos_male_female_quadrat.jpg). przeskalowane i zapisane jako WebP.
-- **kot** — Karin Langner-Bahmann , upload von Martin Bahmann, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Siam_lilacpoint.jpg). przeskalowane i zapisane jako WebP.
-- **koza** — Kuebi = Armin Kübelbeck, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Hausziege_04.jpg). przeskalowane i zapisane jako WebP.
-- **koń** — Nokota_Horses.jpg : François Marchal derivative work: Dana boomer ( talk ), CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Nokota_Horses_cropped.jpg). przeskalowane i zapisane jako WebP.
-- **krowa** — Kim Hansen, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Cow_%28Fleckvieh_breed%29_Oeschinensee_Slaunger_2009-07-07.jpg). przeskalowane i zapisane jako WebP.
-- **królik** — euqirneto, CC BY 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Oryctolagus_cuniculus_-_euqirneto_-_419737670_%28cropped%29.jpeg). przeskalowane i zapisane jako WebP.
-- **kura** — Andrei Niemimäki from Turku, Finland, CC BY-SA 2.0. [Źródło](https://commons.wikimedia.org/wiki/File:Male_and_female_chicken_sitting_together.jpg). przeskalowane i zapisane jako WebP.
+- **kaczka krzyżówka** — This picture was realized by Richard Bartz by using a Canon EF 70-300mm f/4-5.6 IS USM Lens, CC BY-SA 2.5. [Źródło](https://commons.wikimedia.org/wiki/File:Anas_platyrhynchos_male_female_quadrat.jpg). przeskalowane i zapisane jako WebP.
+- **kot brytyjski** — BritishEmpire, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Mystica_from_British_Empire_Cattery.jpg). przeskalowane i zapisane jako WebP.
+- **kot perski** — The original uploader was Lajoma at Finnish Wikipedia ., CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Persialainen.jpg). przeskalowane i zapisane jako WebP.
+- **kot syjamski** — Meekahoo, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Siamese_cat_Vaillante.JPG). przeskalowane i zapisane jako WebP.
+- **koń arabski** — Ealdgyth, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Halterstandingshotarabianone.jpg). przeskalowane i zapisane jako WebP.
+- **koń fryzyjski** — Larissa Allen, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Friesian_Horse_Side_View_3.jpg). przeskalowane i zapisane jako WebP.
+- **krowa holsztyńska** — Hayden Soloviev, CC BY 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Holstein-Friesian_in_Dundee%2C_Quebec.jpg). przeskalowane i zapisane jako WebP.
+- **królik baran** — Vanillakirsty, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Holland_Lop.jpg). przeskalowane i zapisane jako WebP.
+- **kuc szetlandzki** — paddy patterson, CC BY 2.0. [Źródło](https://commons.wikimedia.org/wiki/File:Shetland_pony.jpg). przeskalowane i zapisane jako WebP.
+- **kura leghorn** — Bodlina, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Leghorn_cockerel_and_hen.jpg). przeskalowane i zapisane jako WebP.
+- **labrador** — Skansken, CC BY 3.0. [Źródło](https://commons.wikimedia.org/wiki/File%3ALabrador_Retriever_-_Yellow.JPG). przeskalowane i zapisane jako WebP.
 - **lis** — ClaudiaTen, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Portrait_of_a_red_fox_in_Rautas_fj%C3%A4llurskog_%284%C3%973%29.jpg). przeskalowane i zapisane jako WebP.
-- **mysz** — Unknown author Unknown author (original) / Ilmari Karonen (editing), Public domain. [Źródło](https://commons.wikimedia.org/wiki/File:Mouse_white_background.jpg). przeskalowane i zapisane jako WebP.
+- **maine coon** — Alix devil, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:M%C3%A2le_Black_Silver_Blotched_Tabby.jpeg). przeskalowane i zapisane jako WebP.
+- **mops** — Xidrep, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Mops-duke-mopszucht-vom-maegdebrunnen.jpg). przeskalowane i zapisane jako WebP.
 - **niedźwiedź** — Yathin S Krishnappa, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:2010-kodiak-bear-1.jpg). przeskalowane i zapisane jako WebP.
-- **owca** — Keith Weller, Public domain. [Źródło](https://commons.wikimedia.org/wiki/File:Flock_of_sheep.jpg). przeskalowane i zapisane jako WebP.
-- **pies** — Crkuberan, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Lengthy_body_Kanni.jpg). przeskalowane i zapisane jako WebP.
+- **owca merynos** — 663highland, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:251017_Rokkosan_Pasture_Kobe_Japan07s3.jpg). przeskalowane i zapisane jako WebP.
+- **owczarek niemiecki** — gomagoti, CC BY-SA 2.5. [Źródło](https://commons.wikimedia.org/wiki/File:German_Shepherd_-_DSC_0346_%2810096362833%29.jpg). przeskalowane i zapisane jako WebP.
 - **pszczoła** — Andreas Trepte, CC BY-SA 2.5. [Źródło](https://commons.wikimedia.org/wiki/File:Apis_mellifera_Western_honey_bee.jpg). przeskalowane i zapisane jako WebP.
 - **sarna** — Charles J. Sharp, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Roe_deer_%28Capreolus_capreolus%29_young_male_Cumnor.jpg). przeskalowane i zapisane jako WebP.
 - **wiewiórka** — Peter Trimming, CC BY 2.0. [Źródło](https://commons.wikimedia.org/wiki/File:Squirrel_posing.jpg). przeskalowane i zapisane jako WebP.
@@ -194,61 +223,96 @@ Zdjęcia w przedmiocie Przyroda pochodzą z Wikimedia Commons. Każdy plik zosta
 - **wróbel** — Rhododendrites, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:House_sparrow_male_in_Prospect_Park_%2853532%29.jpg). przeskalowane i zapisane jako WebP.
 - **zając** — Nagusb, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:European_hare_%28_Lepus_europaeus%29.jpg). przeskalowane i zapisane jako WebP.
 - **łabędź** — Sanchezn, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:CygneVaires.jpg). przeskalowane i zapisane jako WebP.
-- **świnia** — kallerna, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Pig_farm_Vampula_1.jpg). przeskalowane i zapisane jako WebP.
+- **świnia wielka biała** — Palmount45, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Large_white_pig_in_wallow.jpg). przeskalowane i zapisane jako WebP.
+- **żaba** — Richard Bartz , Munich aka Makro Freak Image:MFB.jpg, CC BY-SA 2.5. [Źródło](https://commons.wikimedia.org/wiki/File:European_Common_Frog_Rana_temporaria.jpg). przeskalowane i zapisane jako WebP.
+- **beagle** — Brodo, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Beagle_600.jpg). przeskalowane i zapisane jako WebP.
+- **bernardyn** — Blanky, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Hummel_Vedor_vd_Robandahoeve.jpg). przeskalowane i zapisane jako WebP.
 - **borsuk** — Charles J. Sharp, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:European_badger_%28Meles_meles_taxus%29_Drenthe.jpg). przeskalowane i zapisane jako WebP.
+- **buldog francuski** — Ildar Sagdejev ( Specious ), CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:2008-07-28_Dog_at_Frolick_Field.jpg). przeskalowane i zapisane jako WebP.
 - **bóbr** — Per Harald Olsen, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Beaver_pho34.jpg). przeskalowane i zapisane jako WebP.
+- **chihuahua** — Bonnie van den Born, http://www.bonfoto.nl . The original uploader was Cwazi at Dutch Wikipedia ., CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Chihuahua1_bvdb.jpg). przeskalowane i zapisane jako WebP.
+- **corgi pembroke** — Dog breed facts, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Welsh_Pembroke_Corgi.jpg). przeskalowane i zapisane jako WebP.
 - **czapla** — Giacomo Cimino ( foto.giacomocimino.workers.dev · @giacomociminoph ), CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Il_pescatore_solitario.jpg). przeskalowane i zapisane jako WebP.
 - **dzięcioł** — Charles J. Sharp, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Great_spotted_woodpecker_%28Dendrocopos_major%29_male_Drenthe.jpg). przeskalowane i zapisane jako WebP.
+- **golden retriever** — Dukedestiny01.jpg : "Janneke Vreugdenhil" derivative work: Anka Friedrich ([[User talk:Ankaaswe Trix Friedrich| talk ]]), Public domain. [Źródło](https://commons.wikimedia.org/wiki/File:Golden_Retriever_Dukedestiny01_drvd.jpg). przeskalowane i zapisane jako WebP.
+- **gęś domowa** — JJ Harrison, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Domestic_Goose.jpg). przeskalowane i zapisane jako WebP.
+- **gęś gęgawa** — Diliff, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Greylag_Goose_-_St_James%27s_Park%2C_London_-_Nov_2006.jpg). przeskalowane i zapisane jako WebP.
 - **jaskółka** — Andreas Trepte, CC BY-SA 2.5. [Źródło](https://commons.wikimedia.org/wiki/File:Rauchschwalbe_Hirundo_rustica.jpg). przeskalowane i zapisane jako WebP.
 - **jaszczurka** — George Chernilevsky, Public domain. [Źródło](https://commons.wikimedia.org/wiki/File:Lacerta_agilis_male_2014_G1.jpg). przeskalowane i zapisane jako WebP.
+- **kaczka piżmowa** — Gmhogervorst, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:MuscovyDuck.jpg). przeskalowane i zapisane jako WebP.
 - **karp** — George Chernilevsky, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Cyprinus_carpio_2008_G1_%28cropped%29.jpg). przeskalowane i zapisane jako WebP.
+- **kot bengalski** — User:Lightburst, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Paintedcats_Red_Star_standing.jpg). przeskalowane i zapisane jako WebP.
+- **kot szkocki zwisłouchy** — Steve Jurvetson from Menlo Park, USA, CC BY 2.0. [Źródło](https://commons.wikimedia.org/wiki/File:Scottish_Fold.jpg). przeskalowane i zapisane jako WebP.
+- **koza karłowata** — ZooFari at en.wikipedia, Public domain. [Źródło](https://commons.wikimedia.org/wiki/File:Pygmy_Goat_At_Las_Vegas_Zoo.JPG). przeskalowane i zapisane jako WebP.
+- **koń fiordzki** — Plasma at French Wikipedia, Public domain. [Źródło](https://commons.wikimedia.org/wiki/File:Cheval_fjord_00003.jpg). przeskalowane i zapisane jako WebP.
+- **koń huculski** — The original uploader was PavelMachek at English Wikipedia., CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File%3AHucul_Pony%2C_Brix.jpg). przeskalowane i zapisane jako WebP.
+- **koń shire** — Anthony Appleyard at English Wikipedia, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Aa_shirehorse.jpg). przeskalowane i zapisane jako WebP.
 - **kret** — bristolian, CC BY 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Talpa_europaea_I.jpg). przeskalowane i zapisane jako WebP.
+- **krowa hereford** — Hayden Soloviev, CC BY 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Hereford_cow%2C_Souris%2C_Prince_Edward_Island.jpg). przeskalowane i zapisane jako WebP.
+- **krowa highland** — Nilfanion, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Cow_on_Pupers.jpg). przeskalowane i zapisane jako WebP.
+- **królik angora** — Ross Little, CC BY-SA 2.0. [Źródło](https://commons.wikimedia.org/wiki/File:Fluffy_white_bunny_rabbit.jpg). przeskalowane i zapisane jako WebP.
 - **kukułka** — Andy Morffew from Itchen Abbas, Hampshire, UK, CC BY 2.0. [Źródło](https://commons.wikimedia.org/wiki/File:Cuckoo_%2851169010335%29.jpg). przeskalowane i zapisane jako WebP.
+- **kura brahma** — Timo Kösters, Public domain. [Źródło](https://commons.wikimedia.org/wiki/File:Brahmahahn_%28cropped%29.png). przeskalowane i zapisane jako WebP.
+- **lew** — Giles Laurent, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg). przeskalowane i zapisane jako WebP.
 - **mrówka** — Richard Bartz, Munich Makro Freak, CC BY-SA 2.5. [Źródło](https://commons.wikimedia.org/wiki/File:A_Formica_rufa_sideview.jpg). przeskalowane i zapisane jako WebP.
+- **mysz domowa** — Unknown author Unknown author (original) / Ilmari Karonen (editing), Public domain. [Źródło](https://commons.wikimedia.org/wiki/File:Mouse_white_background.jpg). przeskalowane i zapisane jako WebP.
 - **nietoperz** — Drahkrub, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Pipistrellus_female-1.jpg). przeskalowane i zapisane jako WebP.
+- **owczarek podhalański** — Svenfischer, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Podhalaner_Sven_Fischer.jpg). przeskalowane i zapisane jako WebP.
+- **panda** — J. Patrick Fischer, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Grosser_Panda.JPG). przeskalowane i zapisane jako WebP.
+- **pingwin** — Ian Duffy from UK, CC BY 2.0. [Źródło](https://commons.wikimedia.org/wiki/File:Aptenodytes_forsteri_-Snow_Hill_Island%2C_Antarctica_-adults_and_juvenile-8.jpg). przeskalowane i zapisane jako WebP.
 - **puszczyk** — Martin Mecnarowski ( http://www.photomecan.eu/ ), CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Strix_aluco_3_%28Martin_Mecnarowski%29.jpg). przeskalowane i zapisane jako WebP.
 - **ropucha** — Tythatguy1312, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Common_Toad_Cornwall.jpeg). przeskalowane i zapisane jako WebP.
 - **ryś** — Aconcagua ( talk ), CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Lynx_Nationalpark_Bayerischer_Wald_01.jpg). przeskalowane i zapisane jako WebP.
 - **sikora** — Frank Vassen from Brussels, Belgium, CC BY 2.0. [Źródło](https://commons.wikimedia.org/wiki/File:Great_tit_%28Parus_major%29%2C_Parc_du_Rouge-Cloitre%2C_For%C3%AAt_de_Soignes%2C_Brussels_%2826194636951%29.jpg). przeskalowane i zapisane jako WebP.
 - **sroka** — Alexis Lours, CC BY 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Eurasian_magpie_2024_03_03_02.jpg). przeskalowane i zapisane jako WebP.
 - **szczupak** — Jik jik, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Esox_lucius_ZOO_1.jpg). przeskalowane i zapisane jako WebP.
+- **słoń** — Giles Laurent, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg). przeskalowane i zapisane jako WebP.
+- **tygrys** — Charles J. Sharp, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Bengal_tiger_%28Panthera_tigris_tigris%29_female_3_crop.jpg). przeskalowane i zapisane jako WebP.
 - **ważka** — Quartl, CC BY 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Anax_imperator_qtl2.jpg). przeskalowane i zapisane jako WebP.
 - **wrona** — Chuck Homler d/b/a Focus On Wildlife, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Hooded_Crow_%28Corvus_cornix%29_City_Park%2C_Skopje%2C_North_Macedonia.jpg). przeskalowane i zapisane jako WebP.
 - **wydra** — Bernard Landgraf, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Fischotter%2C_Lutra_Lutra.JPG). przeskalowane i zapisane jako WebP.
 - **zaskroniec** — Charles J. Sharp, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Grass_snake_%28Natrix_natrix%29_Pieniny.jpg). przeskalowane i zapisane jako WebP.
+- **zebra** — Yathin S Krishnappa, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Equus_quagga_burchellii_-_Etosha%2C_2014.jpg). przeskalowane i zapisane jako WebP.
 - **łoś** — Paxson Woelber, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Alaska_moose.jpg). przeskalowane i zapisane jako WebP.
 - **ślimak** — Waugsberg, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Helix_pomatia_89a.jpg). przeskalowane i zapisane jako WebP.
-- **żaba** — Richard Bartz , Munich aka Makro Freak Image:MFB.jpg, CC BY-SA 2.5. [Źródło](https://commons.wikimedia.org/wiki/File:European_Common_Frog_Rana_temporaria.jpg). przeskalowane i zapisane jako WebP.
+- **świnia mangalica** — Csiga67 at Hungarian Wikipedia, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Mangalica.jpg). przeskalowane i zapisane jako WebP.
 - **żmija** — Charles J. Sharp, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Common_European_viper_%28Vipera_berus%29_female_Pieniny.jpg). przeskalowane i zapisane jako WebP.
 - **żubr** — Charles J. Sharp, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:European_bison_%28Bison_bonasus%29_male_Bia%C5%82owieza.jpg). przeskalowane i zapisane jako WebP.
 - **żuraw** — Andreas Trepte, CC BY-SA 2.5. [Źródło](https://commons.wikimedia.org/wiki/File:Common_crane_grus_grus.jpg). przeskalowane i zapisane jako WebP.
+- **żyrafa** — Charles J. Sharp, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Angolan_giraffe_%28Giraffa_camelopardalis_angolensis%29_female_with_young_2_months.jpg). przeskalowane i zapisane jako WebP.
+- **appaloosa** — WarX, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File%3AAppaloosa.jpg). przeskalowane i zapisane jako WebP.
+- **ara ararauna** — Luc Viatour, CC BY 2.0. [Źródło](https://commons.wikimedia.org/wiki/File:Ara_ararauna_Luc_Viatour.jpg). przeskalowane i zapisane jako WebP.
+- **bokser** — Mood210, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Male_fawn_Boxer_undocked.jpg). przeskalowane i zapisane jako WebP.
+- **border collie** — Sannse, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Border_Collie_600.jpg). przeskalowane i zapisane jako WebP.
 - **delfin** — NASA, Public domain. [Źródło](https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01-cropped.jpg). przeskalowane i zapisane jako WebP.
 - **flaming** — Giles Laurent, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:010_Greater_flamingos_male_and_female_in_the_Camargue_during_mating_season_Photo_by_Giles_Laurent.jpg). przeskalowane i zapisane jako WebP.
 - **foka** — Charles J. Sharp, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Common_seal_%28Phoca_vitulina%29_2.jpg). przeskalowane i zapisane jako WebP.
 - **goryl** — Brocken Inaglory, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Male_gorilla_in_SF_zoo.jpg). przeskalowane i zapisane jako WebP.
+- **haflinger** — Matthias Walther, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Haflinger_Westfalensonne_und_Almfee.JPG). przeskalowane i zapisane jako WebP.
 - **hipopotam** — Muhammad Mahdi Karim, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Portrait_Hippopotamus_in_the_water.jpg). przeskalowane i zapisane jako WebP.
 - **kameleon** — Charles J. Sharp, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Mediterranean_chameleon_%28Chamaeleo_chamaeleon_recticrista%29.jpg). przeskalowane i zapisane jako WebP.
 - **kangur** — Bidgee, CC BY 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Female_Red_Kangaroo_%28Macropus_rufus%29.jpg). przeskalowane i zapisane jako WebP.
 - **koala** — Diliff, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Koala_climbing_tree.jpg). przeskalowane i zapisane jako WebP.
+- **koza anglonubijska** — 4028mdk09, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Anglo-Nubier_Ziege_%28cropped%29.JPG). przeskalowane i zapisane jako WebP.
 - **krokodyl** — Dewet, CC BY-SA 2.0. [Źródło](https://commons.wikimedia.org/wiki/File:NileCrocodile.jpg). przeskalowane i zapisane jako WebP.
+- **krowa jersey** — Man vyi, Public domain. [Źródło](https://commons.wikimedia.org/wiki/File:Bou%C3%ABts_d%27J%C3%A8rri_%C3%8Agypte_5_J%C3%A8rri_Mai_2009.jpg). przeskalowane i zapisane jako WebP.
+- **kura jedwabista** — Benjamint444, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Silky_bantam.jpg). przeskalowane i zapisane jako WebP.
 - **lama** — Andrija12345678, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Llamas%2C_Vernagt-Stausee%2C_Italy.jpg). przeskalowane i zapisane jako WebP.
-- **lew** — Giles Laurent, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg). przeskalowane i zapisane jako WebP.
 - **mors** — Nixette, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Walrus_in_the_Russian_Arctic_National_Park%2C_Novaya_Zemlya_2015-2.jpg). przeskalowane i zapisane jako WebP.
 - **nosorożec** — Giles Laurent, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:109_Male_White_rhinoceros_walking_in_the_Kalahari_Desert_of_Namibia_Photo_by_Giles_Laurent.jpg). przeskalowane i zapisane jako WebP.
 - **orka** — Robert Pittman, Public domain. [Źródło](https://commons.wikimedia.org/wiki/File:Killerwhales_jumping.jpg). przeskalowane i zapisane jako WebP.
-- **panda** — J. Patrick Fischer, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Grosser_Panda.JPG). przeskalowane i zapisane jako WebP.
-- **papuga** — Luc Viatour, CC BY 2.0. [Źródło](https://commons.wikimedia.org/wiki/File:Ara_ararauna_Luc_Viatour.jpg). przeskalowane i zapisane jako WebP.
+- **owca wrzosówka** — Hasznalt, Public domain. [Źródło](https://commons.wikimedia.org/wiki/File:Owca_wrzos%C3%B3wka.jpg). przeskalowane i zapisane jako WebP.
 - **paw** — Kandukuru Nagarjun from Bangalore, India, CC BY 2.0. [Źródło](https://commons.wikimedia.org/wiki/File:Peacock_on_tree_%2852077240794%29.jpg). przeskalowane i zapisane jako WebP.
-- **pingwin** — Ian Duffy from UK, CC BY 2.0. [Źródło](https://commons.wikimedia.org/wiki/File:Aptenodytes_forsteri_-Snow_Hill_Island%2C_Antarctica_-adults_and_juvenile-8.jpg). przeskalowane i zapisane jako WebP.
+- **ragdoll** — Simone Johnsson, CC BY-SA 2.0. [Źródło](https://commons.wikimedia.org/wiki/File:Ragdoll_from_Gatil_Ragbelas.jpg). przeskalowane i zapisane jako WebP.
 - **rekin** — Pterantula (Terry Goss) at en.wikipedia, CC BY 2.5. [Źródło](https://commons.wikimedia.org/wiki/File:White_shark.jpg). przeskalowane i zapisane jako WebP.
+- **sfinks** — Dmitry Makeev, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Sphynx_-_cat._img_031.jpg). przeskalowane i zapisane jako WebP.
+- **shiba inu** — Takashiba at English Wikipedia, Public domain. [Źródło](https://commons.wikimedia.org/wiki/File:Taka_Shiba.jpg). przeskalowane i zapisane jako WebP.
 - **struś** — Yathin S Krishnappa, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Struthio_camelus_-_Etosha_2014_%283%29.jpg). przeskalowane i zapisane jako WebP.
 - **szympans** — Giles Laurent, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:015_Chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.jpg). przeskalowane i zapisane jako WebP.
-- **słoń** — Giles Laurent, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg). przeskalowane i zapisane jako WebP.
-- **tygrys** — Charles J. Sharp, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Bengal_tiger_%28Panthera_tigris_tigris%29_female_3_crop.jpg). przeskalowane i zapisane jako WebP.
 - **wielbłąd** — Florian Prischl, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Camelus_dromedarius_in_Nuweiba.jpg). przeskalowane i zapisane jako WebP.
 - **wieloryb** — Juan Cruzado Cortés, CC BY 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Humpback_whale_breaching_off_Cabo_San_Lucas.jpg). przeskalowane i zapisane jako WebP.
-- **zebra** — Yathin S Krishnappa, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Equus_quagga_burchellii_-_Etosha%2C_2014.jpg). przeskalowane i zapisane jako WebP.
-- **żyrafa** — Charles J. Sharp, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Angolan_giraffe_%28Giraffa_camelopardalis_angolensis%29_female_with_young_2_months.jpg). przeskalowane i zapisane jako WebP.
+- **świnia wietnamska** — Hector Garcia from Barcelona, Catalonia, Spain, CC BY-SA 2.0. [Źródło](https://commons.wikimedia.org/wiki/File:L%E1%BB%A3n_%E1%BB%89_%28cropped%29.jpg). przeskalowane i zapisane jako WebP.
+- **żółw** — Delta3051, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Tortue_d%27Hermann_2026.jpg). przeskalowane i zapisane jako WebP.
 - **aksolotl** — LoKiLeCh, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Axolotl_ganz.jpg). przeskalowane i zapisane jako WebP.
 - **albatros** — JJ Harrison ( https://www.jjharrison.com.au/ ), CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Diomedea_exulans_-_SE_Tasmania.jpg). przeskalowane i zapisane jako WebP.
 - **daniel** — Dietmar Rabich, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:D%C3%BClmen%2C_Wildpark_--_2018_--_3762.jpg). przeskalowane i zapisane jako WebP.
@@ -275,4 +339,3 @@ Zdjęcia w przedmiocie Przyroda pochodzą z Wikimedia Commons. Każdy plik zosta
 - **tapir** — Charles J. Sharp, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:South_American_tapir_%28Tapirus_terrestris%29.JPG). przeskalowane i zapisane jako WebP.
 - **tukan** — Giles Laurent, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:006_Toco_toucan_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent_%28cropped%29.jpg). przeskalowane i zapisane jako WebP.
 - **żbik** — Lviatour, CC BY-SA 3.0. [Źródło](https://commons.wikimedia.org/wiki/File:Felis_silvestris_silvestris_Luc_Viatour.jpg). przeskalowane i zapisane jako WebP.
-- **żółw** — Delta3051, CC BY-SA 4.0. [Źródło](https://commons.wikimedia.org/wiki/File:Tortue_d%27Hermann_2026.jpg). przeskalowane i zapisane jako WebP.

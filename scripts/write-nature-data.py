@@ -25,14 +25,7 @@ for raw in catalog:
         "photo": f"assets/nature/{raw['id']}.webp",
     })
 
-# Równe pasma, żeby każdy podpoziom miał dość zdjęć. Znane gatunki zostają na łatwym.
-for module in ["zwierzeta", "drzewa", "kwiaty", "warzywa", "owoce"]:
-    group = [item for item in items if item["module"] == module]
-    group.sort(key=lambda item: (item["band"], item["name"]))
-    size = len(group)
-    for index, item in enumerate(group):
-        item["band"] = min(4, index * 4 // size + 1)
-
+# Pasma pochodzą z katalogu: łatwy pas to wyraźne rasy i gatunki, nie najbardziej oczywiste nazwy.
 items.sort(key=lambda item: (item["module"], item["band"], item["name"]))
 credit_rows = []
 for item in items:
@@ -64,6 +57,21 @@ credits_js = (
 )
 (ROOT / "js" / "data" / "nature.js").write_text(nature_js)
 (ROOT / "js" / "data" / "nature-credits.js").write_text(credits_js)
+credits_md = [
+    "# Ilustracje kolekcji",
+    "",
+    "Naklejki w kolekcjach to oryginalne ilustracje tej gry.",
+    "",
+    "## Zdjęcia przyrody",
+    "",
+    "Zdjęcia w przedmiocie Przyroda pochodzą z Wikimedia Commons. Każdy plik został przeskalowany i zapisany jako WebP. Ta sama lista jest na ekranie **Autorzy zdjęć** w grze.",
+    "",
+]
+for row in credit_rows:
+    credits_md.append(
+        f"- **{row['name']}** — {row['author']}, {row['license']}. [Źródło]({row['source']}). {row['change']}."
+    )
+(ROOT / "CREDITS.md").write_text("\n".join(credits_md) + "\n")
 from collections import Counter
 print(len(items), Counter(item["module"] for item in items))
 print(Counter((item["module"], item["band"]) for item in items))

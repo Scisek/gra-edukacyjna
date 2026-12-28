@@ -1,27 +1,11 @@
 /* Autorzy zdjęć przyrody. Pliki przeskalowano i zapisano jako WebP. */
 export const natureCredits = [
   {
-    "id": "bez-czarny",
-    "name": "bez czarny",
-    "author": "Willow",
-    "license": "CC BY 2.5",
-    "source": "https://commons.wikimedia.org/wiki/File:Sambucus_nigra_004.jpg",
-    "change": "przeskalowane i zapisane jako WebP"
-  },
-  {
     "id": "brzoza",
     "name": "brzoza",
     "author": "Percita at Flickr",
     "license": "CC BY-SA 2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Betula_pendula_Finland.jpg",
-    "change": "przeskalowane i zapisane jako WebP"
-  },
-  {
-    "id": "buk",
-    "name": "buk",
-    "author": "GooseCanada",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Fagus-sylvatica-cansiglio-forest-italy.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -33,43 +17,11 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "jesion",
-    "name": "jesion",
-    "author": "MPF",
-    "license": "CC BY 2.5",
-    "source": "https://commons.wikimedia.org/wiki/File:Fraxinus_excelsior.jpg",
-    "change": "przeskalowane i zapisane jako WebP"
-  },
-  {
-    "id": "jodla",
-    "name": "jodła",
-    "author": "Crusier",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Abies_alba_Wis%C5%82a_1.jpg",
-    "change": "przeskalowane i zapisane jako WebP"
-  },
-  {
     "id": "kasztanowiec",
     "name": "kasztanowiec",
     "author": "Marek Ślusarczyk ( Tupungato ) Photo gallery",
     "license": "CC BY 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:10_Pest_damage_-_horse-chestnut_leaf_miner_%28Cameraria_ohridella%29_in_Parma%2C_Italy.jpg",
-    "change": "przeskalowane i zapisane jako WebP"
-  },
-  {
-    "id": "klon",
-    "name": "klon",
-    "author": "Martin Bobka (= Martin120 )",
-    "license": "CC BY-SA 2.5",
-    "source": "https://commons.wikimedia.org/wiki/File:Spitz-Ahorn%28mbo%29.jpg",
-    "change": "przeskalowane i zapisane jako WebP"
-  },
-  {
-    "id": "leszczyna",
-    "name": "leszczyna",
-    "author": "Lemmikkipuu",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Corylus_avellana.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -94,6 +46,102 @@ export const natureCredits = [
     "author": "Ivar Leidus",
     "license": "CC BY-SA 3.0 ee",
     "source": "https://commons.wikimedia.org/wiki/File:Kuusk_Keila-Paldiski_rdt_%C3%A4%C3%A4res.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "bez-czarny",
+    "name": "bez czarny",
+    "author": "Willow",
+    "license": "CC BY 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Sambucus_nigra_004.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "buk",
+    "name": "buk",
+    "author": "GooseCanada",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fagus-sylvatica-cansiglio-forest-italy.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "jarzebina",
+    "name": "jarzębina",
+    "author": "Eeno11",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Rowan_tree_20081002b.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "jesion",
+    "name": "jesion",
+    "author": "MPF",
+    "license": "CC BY 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Fraxinus_excelsior.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "jodla",
+    "name": "jodła",
+    "author": "Crusier",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Abies_alba_Wis%C5%82a_1.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "klon",
+    "name": "klon",
+    "author": "Martin Bobka (= Martin120 )",
+    "license": "CC BY-SA 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Spitz-Ahorn%28mbo%29.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "leszczyna",
+    "name": "leszczyna",
+    "author": "Lemmikkipuu",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Corylus_avellana.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "modrzew",
+    "name": "modrzew",
+    "author": "Dominicus Johannes Bergsma",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:L%27A_de_Bran%2C_%281798_m%29_Val_d%27Anniviers._Europese_larix_%28Larix_decidua%29_01.JPG",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "orzech",
+    "name": "orzech włoski",
+    "author": "Thesupermat",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Noyer_centenaire_en_automne.JPG",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "topola",
+    "name": "topola",
+    "author": "MPF",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Populus_nigra_Italica.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "tuja",
+    "name": "tuja",
+    "author": "Spedona",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Thuja_occidentalis.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "wierzba",
+    "name": "wierzba",
+    "author": "MPF",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Salix_alba_leaves.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -123,9 +171,9 @@ export const natureCredits = [
   {
     "id": "cyprys",
     "name": "cyprys",
-    "author": "Andloukakis",
+    "author": "Paulo SP/ Wikimedia",
     "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:%CE%95%CE%B8%CE%BD%CE%B9%CE%BA%CF%8C%CF%82_%CE%94%CF%81%CF%85%CE%BC%CF%8C%CF%82_%CE%A3%CE%B1%CE%BC%CE%B1%CF%81%CE%B9%CE%AC%CF%82.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Alameda_de_ciprestes_no_Cemit%C3%A9rio_de_Santo_Ant%C3%B3nio,_Funchal,_Madeira_-_2014-12-26_-_DSC01367.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -142,54 +190,6 @@ export const natureCredits = [
     "author": "AxelBoldt at en.wikipedia",
     "license": "Public domain",
     "source": "https://commons.wikimedia.org/wiki/File:Csinensis.jpg",
-    "change": "przeskalowane i zapisane jako WebP"
-  },
-  {
-    "id": "modrzew",
-    "name": "modrzew",
-    "author": "Dominicus Johannes Bergsma",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:L%27A_de_Bran%2C_%281798_m%29_Val_d%27Anniviers._Europese_larix_%28Larix_decidua%29_01.JPG",
-    "change": "przeskalowane i zapisane jako WebP"
-  },
-  {
-    "id": "orzech",
-    "name": "orzech włoski",
-    "author": "Thesupermat",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Noyer_centenaire_en_automne.JPG",
-    "change": "przeskalowane i zapisane jako WebP"
-  },
-  {
-    "id": "topola",
-    "name": "topola",
-    "author": "Kenraiz",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Populus_nigra_kz1.jpg",
-    "change": "przeskalowane i zapisane jako WebP"
-  },
-  {
-    "id": "tuja",
-    "name": "tuja",
-    "author": "Spedona",
-    "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Thuja_occidentalis.jpg",
-    "change": "przeskalowane i zapisane jako WebP"
-  },
-  {
-    "id": "wierzba",
-    "name": "wierzba",
-    "author": "MPF",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Salix_alba_leaves.jpg",
-    "change": "przeskalowane i zapisane jako WebP"
-  },
-  {
-    "id": "cedr",
-    "name": "cedr",
-    "author": "Olivier BEZES",
-    "license": "CC BY 2.5",
-    "source": "https://commons.wikimedia.org/wiki/File:C%C3%A8dre_du_Liban_Barouk_2005.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -241,19 +241,27 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "palma",
-    "name": "palma",
-    "author": "EgorovaSvetlana",
+    "id": "palma-daktylowa",
+    "name": "palma daktylowa",
+    "author": "המתופף הקטן",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Date_palm.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "palma-kokosowa",
+    "name": "palma kokosowa",
+    "author": "பிருந்தா சுப்ரமணி",
     "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Coconut_palm.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Coconut_palm_tree.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
     "id": "platan",
     "name": "platan",
-    "author": "Richard Croft",
-    "license": "CC BY-SA 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Berkeley_Square_-_geograph.org.uk_-_911963.jpg",
+    "author": "Taken by Fanghong",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:PlatanusAcerifoliaTrunk.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -275,25 +283,33 @@ export const natureCredits = [
   {
     "id": "wiaz",
     "name": "wiąz",
-    "author": "Christian Fischer",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:UlmusLaevis1%2B2.jpg",
+    "author": "Eric Collin. Original uploader was Ptelea at en.wikipedia",
+    "license": "GFDL",
+    "source": "https://commons.wikimedia.org/wiki/File:Blismes_elm_2007.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "cedr",
+    "name": "cedr",
+    "author": "Olivier BEZES",
+    "license": "CC BY 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:C%C3%A8dre_du_Liban_Barouk_2005.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
     "id": "cis",
     "name": "cis",
-    "author": "Didier Descouens",
+    "author": "Jokot021",
     "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Taxus_baccata_MHNT.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3ATaxus_baccata_fruit.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
     "id": "daglezja",
     "name": "daglezja",
-    "author": "Walter Siegmund (talk)",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Pseudotsuga_menziesii_4584.JPG",
+    "author": "Luis Apiolaza",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Douglas_fir_cone.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -310,14 +326,6 @@ export const natureCredits = [
     "author": "Willow",
     "license": "CC BY 2.5",
     "source": "https://commons.wikimedia.org/wiki/File:Carpinus_betulus_-_Hunsr%C3%BCck_001.jpg",
-    "change": "przeskalowane i zapisane jako WebP"
-  },
-  {
-    "id": "jarzebina",
-    "name": "jarzębina",
-    "author": "Eeno11",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Rowan_tree_20081002b.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -369,35 +377,11 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "bez",
-    "name": "bez lilak",
-    "author": "Jjron",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Lilac_Flower%26Leaves%2C_SC%2C_Vic%2C_13.10.2007.jpg",
-    "change": "przeskalowane i zapisane jako WebP"
-  },
-  {
     "id": "bratki",
     "name": "bratek",
     "author": "Tom.k",
     "license": "CC BY-SA 2.5",
     "source": "https://commons.wikimedia.org/wiki/File:Viola_tricolor.jpg",
-    "change": "przeskalowane i zapisane jako WebP"
-  },
-  {
-    "id": "chaber",
-    "name": "chaber",
-    "author": "Orikrin1998",
-    "license": "CC BY 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Centaurea_cyanus_flower_001.jpg",
-    "change": "przeskalowane i zapisane jako WebP"
-  },
-  {
-    "id": "chryzantema",
-    "name": "chryzantema",
-    "author": "WXchaser",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Chrysanthemumclose.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -449,6 +433,38 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
+    "id": "aksamitka",
+    "name": "aksamitka",
+    "author": "Ezhuttukari",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tagetes_erecta_chendumalli_chedi.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "bez",
+    "name": "bez lilak",
+    "author": "Jjron",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lilac_Flower%26Leaves%2C_SC%2C_Vic%2C_13.10.2007.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "chaber",
+    "name": "chaber",
+    "author": "Orikrin1998",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Centaurea_cyanus_flower_001.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "chryzantema",
+    "name": "chryzantema",
+    "author": "WXchaser",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chrysanthemumclose.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
     "id": "fiolek",
     "name": "fiołek",
     "author": "Fritz Geller-Grimm",
@@ -486,6 +502,14 @@ export const natureCredits = [
     "author": "belvedere04",
     "license": "CC BY 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:%28Natural%29_Hydrangea_macrophylla%2C_Iwafune%2C_Isumi%2C_Chiba%2C_Japan_2.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "krokus",
+    "name": "krokus",
+    "author": "Generalrelative",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Crocus_vernus_with_bee.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -529,6 +553,46 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
+    "id": "niezapominajka",
+    "name": "niezapominajka",
+    "author": "Kev22",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Myosotis_sylvatica_03.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "pelargonia",
+    "name": "pelargonia",
+    "author": "Juni from Kyoto, Japan",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pelargonium_%C3%97_hortorum.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "przebisnieg",
+    "name": "przebiśnieg",
+    "author": "Caroig",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Galanthus_nivalis.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "rumianek",
+    "name": "rumianek",
+    "author": "Alvesgaspar",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Matricaria_February_2008-1.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "falenopsis",
+    "name": "falenopsis",
+    "author": "Rollopack",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3APhalaenopsis_cultivars.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
     "id": "grzybien",
     "name": "grzybienie",
     "author": "Jacek Halicki",
@@ -546,7 +610,7 @@ export const natureCredits = [
   },
   {
     "id": "kaktus",
-    "name": "kaktus",
+    "name": "kaktus saguaro",
     "author": "WClarke",
     "license": "CC BY-SA 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Carnegiea_gigantea_in_Saguaro_National_Park_near_Tucson%2C_Arizona_during_November_%2858%29.jpg",
@@ -571,9 +635,9 @@ export const natureCredits = [
   {
     "id": "mieczyk",
     "name": "mieczyk",
-    "author": "Jean-Pol GRANDMONT",
+    "author": "3268zauber",
     "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:0_Gladiolus_italicus_-_Samo%C3%ABns_%281%29.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Gartengladiole_apricot.JPG",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -582,38 +646,6 @@ export const natureCredits = [
     "author": "George Chernilevsky",
     "license": "Public domain",
     "source": "https://commons.wikimedia.org/wiki/File:Tropaeolum_majus_2005_G1.jpg",
-    "change": "przeskalowane i zapisane jako WebP"
-  },
-  {
-    "id": "niezapominajka",
-    "name": "niezapominajka",
-    "author": "Kev22",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Myosotis_sylvatica_03.jpg",
-    "change": "przeskalowane i zapisane jako WebP"
-  },
-  {
-    "id": "pelargonia",
-    "name": "pelargonia",
-    "author": "Andrew massyn",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Pelargonium_cucullatum_Contour_Path_Rhodes_Mem.JPG",
-    "change": "przeskalowane i zapisane jako WebP"
-  },
-  {
-    "id": "rumianek",
-    "name": "rumianek",
-    "author": "Alvesgaspar",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Matricaria_February_2008-1.jpg",
-    "change": "przeskalowane i zapisane jako WebP"
-  },
-  {
-    "id": "aksamitka",
-    "name": "aksamitka",
-    "author": "Ezhuttukari",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Tagetes_erecta_chendumalli_chedi.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -641,35 +673,11 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "krokus",
-    "name": "krokus",
-    "author": "Generalrelative",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Crocus_vernus_with_bee.jpg",
-    "change": "przeskalowane i zapisane jako WebP"
-  },
-  {
-    "id": "orchidea",
-    "name": "orchidea",
-    "author": "Javier martin",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Phalaenopsis_philippinensis_NationalOrchidGarden-Singapore.jpg",
-    "change": "przeskalowane i zapisane jako WebP"
-  },
-  {
     "id": "piwonia",
     "name": "piwonia",
     "author": "Taken by Fanghong",
     "license": "CC BY 2.5",
     "source": "https://commons.wikimedia.org/wiki/File:PaeoniaSuffruticosa7.jpg",
-    "change": "przeskalowane i zapisane jako WebP"
-  },
-  {
-    "id": "przebisnieg",
-    "name": "przebiśnieg",
-    "author": "Caroig",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Galanthus_nivalis.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -689,14 +697,6 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "agrest",
-    "name": "agrest",
-    "author": "Factumquintus",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Stachelbeeren.jpg",
-    "change": "przeskalowane i zapisane jako WebP"
-  },
-  {
     "id": "arbuz",
     "name": "arbuz",
     "author": "Fred Hsu ( Wikipedia:User:Fred Hsu on en.wikipedia )",
@@ -705,11 +705,11 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "borowka",
-    "name": "borówka",
-    "author": "Ilena from Perth, Australia",
-    "license": "CC BY-SA 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Bilberry.jpg",
+    "id": "banan-cavendish",
+    "name": "banan Cavendish",
+    "author": "Augustus Binu : flickr",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cavendish_Banana_DS.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -721,19 +721,27 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "jablko",
-    "name": "jabłko",
-    "author": "Agricultural Research Service (Research agent of United States Department of Agriculture )",
-    "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:95apple.jpeg",
+    "id": "jablko-golden",
+    "name": "jabłko Golden",
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Golden_Delicious_apples.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "jezyna",
-    "name": "jeżyna",
-    "author": "Ragesoss",
+    "id": "jablko-granny",
+    "name": "jabłko Granny Smith",
+    "author": "Josheeb",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Granny_Smith_apple.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "jablko-szampion",
+    "name": "jabłko Szampion",
+    "author": "User:MarkusHagenlocher",
     "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Ripe%2C_ripening%2C_and_green_blackberries.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Malus-Shampion.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -745,14 +753,6 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "mandarynka",
-    "name": "mandarynka",
-    "author": "4028mdk09",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Citrus_reticulata_April_2013_Nordbaden.JPG",
-    "change": "przeskalowane i zapisane jako WebP"
-  },
-  {
     "id": "truskawka",
     "name": "truskawka",
     "author": "Ivar Leidus",
@@ -761,27 +761,67 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "ananas",
-    "name": "ananas",
-    "author": "Suniltg at Malayalam Wikipedia",
-    "license": "CC BY 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:%E0%B4%95%E0%B5%88%E0%B4%A4%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95.jpg",
+    "id": "agrest",
+    "name": "agrest",
+    "author": "Factumquintus",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Stachelbeeren.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "aronia",
-    "name": "aronia",
-    "author": "manfred.sause@volloeko.de",
+    "id": "banan-czerwony",
+    "name": "banan czerwony",
+    "author": "Genet",
     "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Aronia_melanocarpa_cv_Rubina_P1020524.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Musa_acuminata_%28AAA_Group%29_%27Red_Dacca%27_-_red_banana.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "banan",
-    "name": "banan",
-    "author": "TimothyPilgrim",
+    "id": "borowka",
+    "name": "borówka",
+    "author": "Ilena from Perth, Australia",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bilberry.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "brzoskwinia",
+    "name": "brzoskwinia",
+    "author": "Jack Dykinga, USDA",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Autumn_Red_peaches.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "czeresnia",
+    "name": "czereśnia",
+    "author": "spurekar",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cherry_season_%2848216568227%29.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "jablko-red",
+    "name": "jabłko Red Delicious",
+    "author": "Apple and Pear Australia Ltd",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Red_Delicious_Apple_2008.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "jezyna",
+    "name": "jeżyna",
+    "author": "Ragesoss",
     "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Bananavarieties.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ripe%2C_ripening%2C_and_green_blackberries.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "mandarynka",
+    "name": "mandarynka",
+    "author": "4028mdk09",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Citrus_reticulata_April_2013_Nordbaden.JPG",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -790,6 +830,14 @@ export const natureCredits = [
     "author": "Seth Vidal",
     "license": "CC BY-SA 2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Muskmelon.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "morela",
+    "name": "morela",
+    "author": "Fir0002",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Apricots.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -809,11 +857,19 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "winogrono",
-    "name": "winogrono",
-    "author": "Vyacheslav Argenberg",
-    "license": "CC BY 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Grapes%2C_Rostov-on-Don%2C_Russia.jpg",
+    "id": "winogrono-ciemne",
+    "name": "winogrono ciemne",
+    "author": "Liridon",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_grape.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "winogrono-jasne",
+    "name": "winogrono jasne",
+    "author": "nlitement",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Green_grapes.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -833,11 +889,11 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "awokado",
-    "name": "awokado",
-    "author": "B.navez",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Persea_americana_fruit_2.JPG",
+    "id": "ananas",
+    "name": "ananas",
+    "author": "Suniltg at Malayalam Wikipedia",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E0%B4%95%E0%B5%88%E0%B4%A4%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B4%95%E0%B5%8D%E0%B4%95.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -865,6 +921,14 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
+    "id": "kiwi",
+    "name": "kiwi",
+    "author": "André Karwath aka Aka",
+    "license": "CC BY-SA 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Kiwi_aka.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
     "id": "kokos",
     "name": "kokos",
     "author": "Tom Woodward from Richmond, VA, US",
@@ -889,6 +953,22 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
+    "id": "brzoskwinia-nekt",
+    "name": "nektarynka",
+    "author": "Martin Möller",
+    "license": "CC BY-SA 2.0 de",
+    "source": "https://commons.wikimedia.org/wiki/File:Nectarine.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "plantan",
+    "name": "plantan",
+    "author": "Daegis",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3APlantains.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
     "id": "pomarancza",
     "name": "pomarańcza",
     "author": "Ivar Leidus",
@@ -905,19 +985,19 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "brzoskwinia",
-    "name": "brzoskwinia",
-    "author": "Jack Dykinga, USDA",
-    "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Autumn_Red_peaches.jpg",
+    "id": "aronia",
+    "name": "aronia",
+    "author": "manfred.sause@volloeko.de",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aronia_melanocarpa_cv_Rubina_P1020524.JPG",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "czeresnia",
-    "name": "czereśnia",
-    "author": "spurekar",
-    "license": "CC BY 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Cherry_season_%2848216568227%29.jpg",
+    "id": "awokado",
+    "name": "awokado",
+    "author": "B.navez",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Persea_americana_fruit_2.JPG",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -945,27 +1025,11 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "kiwi",
-    "name": "kiwi",
-    "author": "André Karwath aka Aka",
-    "license": "CC BY-SA 2.5",
-    "source": "https://commons.wikimedia.org/wiki/File:Kiwi_aka.jpg",
-    "change": "przeskalowane i zapisane jako WebP"
-  },
-  {
-    "id": "morela",
-    "name": "morela",
-    "author": "Fir0002",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Apricots.jpg",
-    "change": "przeskalowane i zapisane jako WebP"
-  },
-  {
     "id": "papaja",
     "name": "papaja",
-    "author": "Hardyplants",
-    "license": "CC0",
-    "source": "https://commons.wikimedia.org/wiki/File:Fruit_of_papaya.jpg",
+    "author": "Maksym Kozlenko",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3APapaya_cut_half.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -977,51 +1041,75 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "cebula",
-    "name": "cebula",
-    "author": "Colin",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Mixed_onions.jpg",
+    "id": "cebula-czerwona",
+    "name": "cebula czerwona",
+    "author": "Svklimkin",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Red_onions_11.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "kapusta",
-    "name": "kapusta",
-    "author": "Bill Tarpenning",
+    "id": "cebula-zolta",
+    "name": "cebula żółta",
+    "author": "Jon Sullivan",
     "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Cabbage.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:YellowOnions.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "kapusta-biala",
+    "name": "kapusta biała",
+    "author": "Selimee",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AWhite_cabbage.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
     "id": "kukurydza",
     "name": "kukurydza",
-    "author": "Kenogenic",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Maize_plant.jpg",
+    "author": "The original Uploader was wstoakLL at English Wikipedia",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File%3AVegCorn.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "marchew",
-    "name": "marchew",
+    "id": "marchew-pomaranczowa",
+    "name": "marchew pomarańczowa",
     "author": "Evan-Amos",
     "license": "Public domain",
     "source": "https://commons.wikimedia.org/wiki/File:Vegetable-Carrot-Bundle-wStalks.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "ogorek",
-    "name": "ogórek",
-    "author": "Stephen Ausmus, USDA ARS",
-    "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:ARS_cucumber.jpg",
+    "id": "ogorek-salatkowy",
+    "name": "ogórek sałatkowy",
+    "author": "Prathyush Thomas",
+    "license": "GFDL 1.2",
+    "source": "https://commons.wikimedia.org/wiki/File:Cucumber_BNC.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "pomidor",
-    "name": "pomidor",
-    "author": "Softeis",
+    "id": "papryka-czerwona",
+    "name": "papryka czerwona",
+    "author": "AntanO",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Red_bell_pepper.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "papryka-zolta",
+    "name": "papryka żółta",
+    "author": "Nanjil Bala",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Yellow_bell_pepper.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "pomidor-koktajlowy",
+    "name": "pomidor koktajlowy",
+    "author": "Luc Viatour",
     "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Tomato_je.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tomates_cerises_Luc_Viatour.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -1041,19 +1129,27 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "salata",
-    "name": "sałata",
-    "author": "en:User:Geographer",
-    "license": "CC BY 1.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Iceberg_lettuce_in_SB.jpg",
+    "id": "salata-maslowa",
+    "name": "sałata masłowa",
+    "author": "CNEcija12345",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Butterhead_lettuce.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "ziemniak",
-    "name": "ziemniak",
-    "author": "Scott Bauer, USDA ARS",
-    "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Patates.jpg",
+    "id": "ziemniak-zolty",
+    "name": "ziemniak żółty",
+    "author": "University of Guelph",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Yukon-gold-potatoes.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "brokul",
+    "name": "brokuł",
+    "author": "Todayle",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Green_Broccoli_Vegetable_on_Brown_Wooden_Table.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -1069,7 +1165,7 @@ export const natureCredits = [
     "name": "cukinia",
     "author": "Evan-Amos",
     "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:CSA-Striped-Zucchini.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AZucchini-Whole.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -1082,7 +1178,7 @@ export const natureCredits = [
   },
   {
     "id": "dynia",
-    "name": "dynia",
+    "name": "dynia zwyczajna",
     "author": "Infrogmation of New Orleans",
     "license": "CC BY-SA 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:FrenchMarketPumpkinsB.jpg",
@@ -1105,6 +1201,14 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
+    "id": "kalafior",
+    "name": "kalafior",
+    "author": "Coyau",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chou-fleur_02.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
     "id": "kapusta-czerwona",
     "name": "kapusta czerwona",
     "author": "KENPEI",
@@ -1113,19 +1217,51 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "koper",
-    "name": "koper",
-    "author": "AnRo0002",
-    "license": "CC0",
-    "source": "https://commons.wikimedia.org/wiki/File:20141003Anethum_graveolens.jpg",
+    "id": "kapusta-wloska",
+    "name": "kapusta włoska",
+    "author": "Evelyn Gunn",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Savoy_Cabbage.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "papryka",
-    "name": "papryka",
-    "author": "Kham Tran - www.khamtran.com",
+    "id": "koper",
+    "name": "koper",
+    "author": "Nikolaos",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Dill.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "korniszon",
+    "name": "korniszon",
+    "author": "Schlaghecken Josef",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gurken_Freiland_Einlegegurken-Josef_Schlaghecken.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "marchew-fioletowa",
+    "name": "marchew fioletowa",
+    "author": "ProjectManhattan",
     "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Green-Yellow-Red-Pepper-2009.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Purple_carots.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "marchew-zolta",
+    "name": "marchew żółta",
+    "author": "MOs810",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Yellow_carrot_from_Poznan.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "papryka-zielona",
+    "name": "papryka zielona",
+    "author": "Flixtey",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Green_Pepper.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -1134,6 +1270,70 @@ export const natureCredits = [
     "author": "Tharish",
     "license": "CC BY-SA 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Parsley100.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "pomidor-malinowy",
+    "name": "pomidor malinowy",
+    "author": "David.moreno72",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Brandywine-Tomato.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "por",
+    "name": "por",
+    "author": "Björn König",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Leek.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "salata-lodowa",
+    "name": "sałata lodowa",
+    "author": "Rasbak 13:13, 20 May 2007 (UTC)",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Iceberg_lettuce_%28IJssla_krop%29.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "salata-rzymska",
+    "name": "sałata rzymska",
+    "author": "Rainer Zenz",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3ARomaine_lettuce.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "szalotka",
+    "name": "szalotka",
+    "author": "Amuzujoe",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Shallot.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "szczypiorek",
+    "name": "szczypiorek",
+    "author": "Hampus Nilsson",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chives.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "szpinak",
+    "name": "szpinak",
+    "author": "Nillerdk",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Spinach_leaves.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "ziemniak-czerwony",
+    "name": "ziemniak czerwony",
+    "author": "Albertinon",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Red_potatoes.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -1163,25 +1363,9 @@ export const natureCredits = [
   {
     "id": "bob",
     "name": "bób",
-    "author": "Honeyhuyue",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Vicia_faba.jpg",
-    "change": "przeskalowane i zapisane jako WebP"
-  },
-  {
-    "id": "chrzan",
-    "name": "chrzan",
-    "author": "Pethan",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Armoracia_rusticana.jpg",
-    "change": "przeskalowane i zapisane jako WebP"
-  },
-  {
-    "id": "jarmuz",
-    "name": "jarmuż",
-    "author": "Rasbak",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Boerenkool.jpg",
+    "author": "Kamalimaddy",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Broad_beans.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -1193,59 +1377,19 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "por",
-    "name": "por",
-    "author": "Amada44",
+    "id": "chili",
+    "name": "papryczka chili",
+    "author": "Ashoka Jegroo",
     "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Leek_on_white_background_-_0947.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3AA_Fat_Red_Cayenne_Pepper.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "szczypiorek",
-    "name": "szczypiorek",
-    "author": "Ivar Leidus",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Allium_schoenoprasum_-_Bombus_lapidarius_-_Tootsi.jpg",
-    "change": "przeskalowane i zapisane jako WebP"
-  },
-  {
-    "id": "szpinak",
-    "name": "szpinak",
-    "author": "Rasbak",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Spinacia_oleracea_Spinazie_bloeiend.jpg",
-    "change": "przeskalowane i zapisane jako WebP"
-  },
-  {
-    "id": "brokul",
-    "name": "brokuł",
-    "author": "Rasbak",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Broccoli_bloem.jpg",
-    "change": "przeskalowane i zapisane jako WebP"
-  },
-  {
-    "id": "dynia-olbrzymia",
-    "name": "kabaczek",
-    "author": "BetacommandBot",
+    "id": "pomidor-bawole",
+    "name": "pomidor bawole serce",
+    "author": "KVDP",
     "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:PetitPanSquash.jpg",
-    "change": "przeskalowane i zapisane jako WebP"
-  },
-  {
-    "id": "kalafior",
-    "name": "kalafior",
-    "author": "Coyau",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Chou-fleur_02.jpg",
-    "change": "przeskalowane i zapisane jako WebP"
-  },
-  {
-    "id": "pasternak",
-    "name": "pasternak",
-    "author": "Skogkatten",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Parsnip_flowering_second_year%2C_June_2016.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3ACoeurDeBoeuf_Tomato.JPG",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -1257,27 +1401,11 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "rukola",
-    "name": "rukola",
-    "author": "Whut",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Eruca_sativa.jpg",
-    "change": "przeskalowane i zapisane jako WebP"
-  },
-  {
     "id": "ryz",
     "name": "ryż",
     "author": "China News Service",
     "license": "CC BY 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:20201102.Hengnan.Hybrid_rice_Sanyou-1.6.jpg",
-    "change": "przeskalowane i zapisane jako WebP"
-  },
-  {
-    "id": "rzepa",
-    "name": "rzepa",
-    "author": "thebittenword.com",
-    "license": "CC BY 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Turnip_2622027.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -1297,6 +1425,54 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
+    "id": "chrzan",
+    "name": "chrzan",
+    "author": "Fructibus",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Horseradish_A.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "jarmuz",
+    "name": "jarmuż",
+    "author": "Rasbak",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Boerenkool.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "dynia-olbrzymia",
+    "name": "kabaczek",
+    "author": "Renee Comet",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Yellow_squash.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "pasternak",
+    "name": "pasternak",
+    "author": "Tiia Monto",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Parsnip.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "rukola",
+    "name": "rukola",
+    "author": "Photo by Eric Bear Albrecht",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Arugula.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "rzepa",
+    "name": "rzepa",
+    "author": "thebittenword.com",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Turnip_2622027.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
     "id": "biedronka",
     "name": "biedronka",
     "author": "Photographer: Dominik Stodulski Graphic Processing: User:MathKnight",
@@ -1310,6 +1486,14 @@ export const natureCredits = [
     "author": "Charles J. Sharp",
     "license": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:White_stork_%28Ciconia_ciconia%29_Bia%C5%82owieza.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "dalmatynczyk",
+    "name": "dalmatyńczyk",
+    "author": "Bradlien",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sun_Dog_Dalmatian.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -1329,11 +1513,19 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "ges",
-    "name": "gęś",
-    "author": "Diliff",
+    "id": "husky",
+    "name": "husky syberyjski",
+    "author": "xJaM ( talk · contribs )",
     "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Greylag_Goose_-_St_James%27s_Park%2C_London_-_Nov_2006.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Husky_L.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "jamnik",
+    "name": "jamnik",
+    "author": "Katemil94",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%EB%8B%A5%EC%8A%A4%ED%9B%88%ED%8A%B8%28%EB%8B%A8%EB%AA%A8%EC%A2%85%29_%28Dachshund_%28Short%29%29.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -1353,59 +1545,91 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "kaczka",
-    "name": "kaczka",
+    "id": "kaczka-krzyzowka",
+    "name": "kaczka krzyżówka",
     "author": "This picture was realized by Richard Bartz by using a Canon EF 70-300mm f/4-5.6 IS USM Lens",
     "license": "CC BY-SA 2.5",
     "source": "https://commons.wikimedia.org/wiki/File:Anas_platyrhynchos_male_female_quadrat.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "kot",
-    "name": "kot",
-    "author": "Karin Langner-Bahmann , upload von Martin Bahmann",
+    "id": "kot-brytyjski",
+    "name": "kot brytyjski",
+    "author": "BritishEmpire",
     "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Siam_lilacpoint.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mystica_from_British_Empire_Cattery.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "koza",
-    "name": "koza",
-    "author": "Kuebi = Armin Kübelbeck",
+    "id": "kot-perski",
+    "name": "kot perski",
+    "author": "The original uploader was Lajoma at Finnish Wikipedia .",
     "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Hausziege_04.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Persialainen.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "kon",
-    "name": "koń",
-    "author": "Nokota_Horses.jpg : François Marchal derivative work: Dana boomer ( talk )",
+    "id": "kot-syjamski",
+    "name": "kot syjamski",
+    "author": "Meekahoo",
     "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Nokota_Horses_cropped.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Siamese_cat_Vaillante.JPG",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "krowa",
-    "name": "krowa",
-    "author": "Kim Hansen",
+    "id": "kon-arabski",
+    "name": "koń arabski",
+    "author": "Ealdgyth",
     "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Cow_%28Fleckvieh_breed%29_Oeschinensee_Slaunger_2009-07-07.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Halterstandingshotarabianone.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "krolik",
-    "name": "królik",
-    "author": "euqirneto",
+    "id": "kon-fryzyjski",
+    "name": "koń fryzyjski",
+    "author": "Larissa Allen",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Friesian_Horse_Side_View_3.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "krowa-holsztynska",
+    "name": "krowa holsztyńska",
+    "author": "Hayden Soloviev",
     "license": "CC BY 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Oryctolagus_cuniculus_-_euqirneto_-_419737670_%28cropped%29.jpeg",
+    "source": "https://commons.wikimedia.org/wiki/File:Holstein-Friesian_in_Dundee%2C_Quebec.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "kura",
-    "name": "kura",
-    "author": "Andrei Niemimäki from Turku, Finland",
-    "license": "CC BY-SA 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Male_and_female_chicken_sitting_together.jpg",
+    "id": "krolik-baran",
+    "name": "królik baran",
+    "author": "Vanillakirsty",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Holland_Lop.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "kuc-szetlandzki",
+    "name": "kuc szetlandzki",
+    "author": "paddy patterson",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Shetland_pony.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "kura-leghorn",
+    "name": "kura leghorn",
+    "author": "Bodlina",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Leghorn_cockerel_and_hen.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "labrador",
+    "name": "labrador",
+    "author": "Skansken",
+    "license": "CC BY 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3ALabrador_Retriever_-_Yellow.JPG",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -1417,11 +1641,19 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "mysz",
-    "name": "mysz",
-    "author": "Unknown author Unknown author (original) / Ilmari Karonen (editing)",
-    "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Mouse_white_background.jpg",
+    "id": "maine-coon",
+    "name": "maine coon",
+    "author": "Alix devil",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:M%C3%A2le_Black_Silver_Blotched_Tabby.jpeg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "mops",
+    "name": "mops",
+    "author": "Xidrep",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mops-duke-mopszucht-vom-maegdebrunnen.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -1433,19 +1665,19 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "owca",
-    "name": "owca",
-    "author": "Keith Weller",
-    "license": "Public domain",
-    "source": "https://commons.wikimedia.org/wiki/File:Flock_of_sheep.jpg",
+    "id": "owca-merynos",
+    "name": "owca merynos",
+    "author": "663highland",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:251017_Rokkosan_Pasture_Kobe_Japan07s3.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "pies",
-    "name": "pies",
-    "author": "Crkuberan",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Lengthy_body_Kanni.jpg",
+    "id": "owczarek-niemiecki",
+    "name": "owczarek niemiecki",
+    "author": "gomagoti",
+    "license": "CC BY-SA 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:German_Shepherd_-_DSC_0346_%2810096362833%29.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -1505,11 +1737,35 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "swinia",
-    "name": "świnia",
-    "author": "kallerna",
+    "id": "swinia-wielka-biala",
+    "name": "świnia wielka biała",
+    "author": "Palmount45",
     "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Pig_farm_Vampula_1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Large_white_pig_in_wallow.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "zaba",
+    "name": "żaba",
+    "author": "Richard Bartz , Munich aka Makro Freak Image:MFB.jpg",
+    "license": "CC BY-SA 2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:European_Common_Frog_Rana_temporaria.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "beagle",
+    "name": "beagle",
+    "author": "Brodo",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Beagle_600.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "bernardyn",
+    "name": "bernardyn",
+    "author": "Blanky",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hummel_Vedor_vd_Robandahoeve.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -1521,11 +1777,35 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
+    "id": "buldog-francuski",
+    "name": "buldog francuski",
+    "author": "Ildar Sagdejev ( Specious )",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:2008-07-28_Dog_at_Frolick_Field.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
     "id": "bobr",
     "name": "bóbr",
     "author": "Per Harald Olsen",
     "license": "CC BY-SA 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Beaver_pho34.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "chihuahua",
+    "name": "chihuahua",
+    "author": "Bonnie van den Born, http://www.bonfoto.nl . The original uploader was Cwazi at Dutch Wikipedia .",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chihuahua1_bvdb.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "corgi",
+    "name": "corgi pembroke",
+    "author": "Dog breed facts",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Welsh_Pembroke_Corgi.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -1545,6 +1825,30 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
+    "id": "golden",
+    "name": "golden retriever",
+    "author": "Dukedestiny01.jpg : \"Janneke Vreugdenhil\" derivative work: Anka Friedrich ([[User talk:Ankaaswe Trix Friedrich| talk ]])",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Golden_Retriever_Dukedestiny01_drvd.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "ges-domowa",
+    "name": "gęś domowa",
+    "author": "JJ Harrison",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Domestic_Goose.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "ges-gegawa",
+    "name": "gęś gęgawa",
+    "author": "Diliff",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Greylag_Goose_-_St_James%27s_Park%2C_London_-_Nov_2006.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
     "id": "jaskolka",
     "name": "jaskółka",
     "author": "Andreas Trepte",
@@ -1561,11 +1865,67 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
+    "id": "kaczka-pizmowa",
+    "name": "kaczka piżmowa",
+    "author": "Gmhogervorst",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:MuscovyDuck.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
     "id": "karp",
     "name": "karp",
     "author": "George Chernilevsky",
     "license": "CC BY-SA 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Cyprinus_carpio_2008_G1_%28cropped%29.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "kot-bengalski",
+    "name": "kot bengalski",
+    "author": "User:Lightburst",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Paintedcats_Red_Star_standing.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "kot-szkocki",
+    "name": "kot szkocki zwisłouchy",
+    "author": "Steve Jurvetson from Menlo Park, USA",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Scottish_Fold.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "koza-karlowata",
+    "name": "koza karłowata",
+    "author": "ZooFari at en.wikipedia",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Pygmy_Goat_At_Las_Vegas_Zoo.JPG",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "kon-fiordzki",
+    "name": "koń fiordzki",
+    "author": "Plasma at French Wikipedia",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Cheval_fjord_00003.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "kon-huculski",
+    "name": "koń huculski",
+    "author": "The original uploader was PavelMachek at English Wikipedia.",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AHucul_Pony%2C_Brix.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "kon-shire",
+    "name": "koń shire",
+    "author": "Anthony Appleyard at English Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aa_shirehorse.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -1577,11 +1937,51 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
+    "id": "krowa-hereford",
+    "name": "krowa hereford",
+    "author": "Hayden Soloviev",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hereford_cow%2C_Souris%2C_Prince_Edward_Island.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "krowa-highland",
+    "name": "krowa highland",
+    "author": "Nilfanion",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Cow_on_Pupers.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "krolik-angora",
+    "name": "królik angora",
+    "author": "Ross Little",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Fluffy_white_bunny_rabbit.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
     "id": "kukulka",
     "name": "kukułka",
     "author": "Andy Morffew from Itchen Abbas, Hampshire, UK",
     "license": "CC BY 2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Cuckoo_%2851169010335%29.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "kura-brahma",
+    "name": "kura brahma",
+    "author": "Timo Kösters",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Brahmahahn_%28cropped%29.png",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "lew",
+    "name": "lew",
+    "author": "Giles Laurent",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -1593,11 +1993,43 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
+    "id": "mysz-domowa",
+    "name": "mysz domowa",
+    "author": "Unknown author Unknown author (original) / Ilmari Karonen (editing)",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Mouse_white_background.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
     "id": "nietoperz",
     "name": "nietoperz",
     "author": "Drahkrub",
     "license": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Pipistrellus_female-1.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "owczarek-podhalanski",
+    "name": "owczarek podhalański",
+    "author": "Svenfischer",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Podhalaner_Sven_Fischer.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "panda",
+    "name": "panda",
+    "author": "J. Patrick Fischer",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Grosser_Panda.JPG",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "pingwin",
+    "name": "pingwin",
+    "author": "Ian Duffy from UK",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Aptenodytes_forsteri_-Snow_Hill_Island%2C_Antarctica_-adults_and_juvenile-8.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -1649,6 +2081,22 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
+    "id": "slon",
+    "name": "słoń",
+    "author": "Giles Laurent",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "tygrys",
+    "name": "tygrys",
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bengal_tiger_%28Panthera_tigris_tigris%29_female_3_crop.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
     "id": "wazka",
     "name": "ważka",
     "author": "Quartl",
@@ -1681,6 +2129,14 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
+    "id": "zebra",
+    "name": "zebra",
+    "author": "Yathin S Krishnappa",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Equus_quagga_burchellii_-_Etosha%2C_2014.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
     "id": "los",
     "name": "łoś",
     "author": "Paxson Woelber",
@@ -1697,11 +2153,11 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "zaba",
-    "name": "żaba",
-    "author": "Richard Bartz , Munich aka Makro Freak Image:MFB.jpg",
-    "license": "CC BY-SA 2.5",
-    "source": "https://commons.wikimedia.org/wiki/File:European_Common_Frog_Rana_temporaria.jpg",
+    "id": "swinia-mangalica",
+    "name": "świnia mangalica",
+    "author": "Csiga67 at Hungarian Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mangalica.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -1726,6 +2182,46 @@ export const natureCredits = [
     "author": "Andreas Trepte",
     "license": "CC BY-SA 2.5",
     "source": "https://commons.wikimedia.org/wiki/File:Common_crane_grus_grus.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "zyrafa",
+    "name": "żyrafa",
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Angolan_giraffe_%28Giraffa_camelopardalis_angolensis%29_female_with_young_2_months.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "appaloosa",
+    "name": "appaloosa",
+    "author": "WarX",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAppaloosa.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "papuga",
+    "name": "ara ararauna",
+    "author": "Luc Viatour",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ara_ararauna_Luc_Viatour.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "bokser",
+    "name": "bokser",
+    "author": "Mood210",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Male_fawn_Boxer_undocked.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "border-collie",
+    "name": "border collie",
+    "author": "Sannse",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Border_Collie_600.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -1761,6 +2257,14 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
+    "id": "haflinger",
+    "name": "haflinger",
+    "author": "Matthias Walther",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Haflinger_Westfalensonne_und_Almfee.JPG",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
     "id": "hipopotam",
     "name": "hipopotam",
     "author": "Muhammad Mahdi Karim",
@@ -1793,6 +2297,14 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
+    "id": "koza-anglonubijska",
+    "name": "koza anglonubijska",
+    "author": "4028mdk09",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Anglo-Nubier_Ziege_%28cropped%29.JPG",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
     "id": "krokodyl",
     "name": "krokodyl",
     "author": "Dewet",
@@ -1801,19 +2313,27 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
+    "id": "krowa-jersey",
+    "name": "krowa jersey",
+    "author": "Man vyi",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Bou%C3%ABts_d%27J%C3%A8rri_%C3%8Agypte_5_J%C3%A8rri_Mai_2009.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "kura-jedwabista",
+    "name": "kura jedwabista",
+    "author": "Benjamint444",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Silky_bantam.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
     "id": "lama",
     "name": "lama",
     "author": "Andrija12345678",
     "license": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Llamas%2C_Vernagt-Stausee%2C_Italy.jpg",
-    "change": "przeskalowane i zapisane jako WebP"
-  },
-  {
-    "id": "lew",
-    "name": "lew",
-    "author": "Giles Laurent",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -1841,19 +2361,11 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "panda",
-    "name": "panda",
-    "author": "J. Patrick Fischer",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Grosser_Panda.JPG",
-    "change": "przeskalowane i zapisane jako WebP"
-  },
-  {
-    "id": "papuga",
-    "name": "papuga",
-    "author": "Luc Viatour",
-    "license": "CC BY 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Ara_ararauna_Luc_Viatour.jpg",
+    "id": "owca-wrzosowka",
+    "name": "owca wrzosówka",
+    "author": "Hasznalt",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Owca_wrzos%C3%B3wka.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -1865,11 +2377,11 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "pingwin",
-    "name": "pingwin",
-    "author": "Ian Duffy from UK",
-    "license": "CC BY 2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Aptenodytes_forsteri_-Snow_Hill_Island%2C_Antarctica_-adults_and_juvenile-8.jpg",
+    "id": "ragdoll",
+    "name": "ragdoll",
+    "author": "Simone Johnsson",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ragdoll_from_Gatil_Ragbelas.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -1878,6 +2390,22 @@ export const natureCredits = [
     "author": "Pterantula (Terry Goss) at en.wikipedia",
     "license": "CC BY 2.5",
     "source": "https://commons.wikimedia.org/wiki/File:White_shark.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "sfinks",
+    "name": "sfinks",
+    "author": "Dmitry Makeev",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sphynx_-_cat._img_031.jpg",
+    "change": "przeskalowane i zapisane jako WebP"
+  },
+  {
+    "id": "shiba",
+    "name": "shiba inu",
+    "author": "Takashiba at English Wikipedia",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Taka_Shiba.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -1897,22 +2425,6 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "slon",
-    "name": "słoń",
-    "author": "Giles Laurent",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg",
-    "change": "przeskalowane i zapisane jako WebP"
-  },
-  {
-    "id": "tygrys",
-    "name": "tygrys",
-    "author": "Charles J. Sharp",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Bengal_tiger_%28Panthera_tigris_tigris%29_female_3_crop.jpg",
-    "change": "przeskalowane i zapisane jako WebP"
-  },
-  {
     "id": "wielblad",
     "name": "wielbłąd",
     "author": "Florian Prischl",
@@ -1929,19 +2441,19 @@ export const natureCredits = [
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "zebra",
-    "name": "zebra",
-    "author": "Yathin S Krishnappa",
-    "license": "CC BY-SA 3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Equus_quagga_burchellii_-_Etosha%2C_2014.jpg",
+    "id": "swinia-wietnamska",
+    "name": "świnia wietnamska",
+    "author": "Hector Garcia from Barcelona, Catalonia, Spain",
+    "license": "CC BY-SA 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:L%E1%BB%A3n_%E1%BB%89_%28cropped%29.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
-    "id": "zyrafa",
-    "name": "żyrafa",
-    "author": "Charles J. Sharp",
+    "id": "zolw",
+    "name": "żółw",
+    "author": "Delta3051",
     "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Angolan_giraffe_%28Giraffa_camelopardalis_angolensis%29_female_with_young_2_months.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tortue_d%27Hermann_2026.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   },
   {
@@ -2150,14 +2662,6 @@ export const natureCredits = [
     "author": "Lviatour",
     "license": "CC BY-SA 3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Felis_silvestris_silvestris_Luc_Viatour.jpg",
-    "change": "przeskalowane i zapisane jako WebP"
-  },
-  {
-    "id": "zolw",
-    "name": "żółw",
-    "author": "Delta3051",
-    "license": "CC BY-SA 4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Tortue_d%27Hermann_2026.jpg",
     "change": "przeskalowane i zapisane jako WebP"
   }
 ];
